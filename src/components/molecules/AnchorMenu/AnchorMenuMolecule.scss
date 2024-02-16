@@ -1,0 +1,15 @@
+.AnchorMenu {
+    display: inline-flex;
+    padding: 36px 211px;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+    border-radius: 50px;
+    background: var(--Third-Color, #EBEBEB);
+}
+
+.Buttons {
+    display: flex;
+    align-items: flex-end;
+    gap: 62px;
+}
