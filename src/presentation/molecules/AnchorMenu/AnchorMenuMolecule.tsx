@@ -1,12 +1,13 @@
 import './AnchorMenuMolecule.scss';
 import TextButtonAtom from '../../atoms/TextButton/TextButtonAtom';
+import ButtonData from '../../../entities/ButtonData';
 
 interface Props {
-    buttons: String[];
+    buttons: ButtonData[];
 }
 
 function AnchorMenuMolecule(props: Props) {
-    let buttons = props.buttons.map((value: String) => <TextButtonAtom key={value.toString()}>{value}</TextButtonAtom>);
+    let buttons = props.buttons.map((value: ButtonData) => <TextButtonAtom key={value.label.toString()} onClicked={value.onClicked}>{value.label}</TextButtonAtom>);
     return (
         <div className='AnchorMenu'>
             <div className='Buttons'>
