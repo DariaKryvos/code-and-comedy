@@ -1,3 +1,4 @@
+import './DividerAtom.scss'
 import { Separator } from '@radix-ui/themes';
 
 interface Props {

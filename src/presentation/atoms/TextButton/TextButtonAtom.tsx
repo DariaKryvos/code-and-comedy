@@ -1,4 +1,5 @@
-import { Button } from '@radix-ui/themes';
+import "./TextButtonAtom.scss";
+import { Button } from "@radix-ui/themes";
 
 interface Props {
   children: String;

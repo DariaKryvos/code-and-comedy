@@ -1,10 +1,12 @@
+import styles from './Label.module.scss';
+
 interface Props {
-    children: String;
+    children: string;
 }
 
 function LabelAtom(props: Props) {
     return (
-        <p className="label">{props.children}</p>
+        <p className={styles.label}>{props.children}</p>
     );
 }
 

@@ -1,10 +1,12 @@
+import styles from './SubLabel.module.scss';
+
 interface Props {
-  children: String;
+  children: string;
 }
 
 function SubLabelAtom(props: Props) {
   return (
-    <p className="subLabel">{props.children}</p>
+    <p className={styles.subLabel}>{props.children}</p>
   );
 }
 
