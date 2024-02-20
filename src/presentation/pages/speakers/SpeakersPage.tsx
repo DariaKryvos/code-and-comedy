@@ -6,9 +6,9 @@ function SpeakersPage() {
       <header>
         <HeaderOrganism />
       </header>
-      <body>
+      <div>
         Speakers
-      </body>
+      </div>
     </div>
   );
 }

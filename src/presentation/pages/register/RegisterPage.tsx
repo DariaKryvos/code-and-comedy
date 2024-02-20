@@ -6,9 +6,9 @@ function RegisterPage() {
       <header>
         <HeaderOrganism />
       </header>
-      <body>
+      <div>
         Register
-      </body>
+      </div>
     </div>
   );
 }

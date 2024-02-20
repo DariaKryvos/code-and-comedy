@@ -6,9 +6,9 @@ function WorkshopsPage() {
       <header>
         <HeaderOrganism />
       </header>
-      <body>
+      <div>
         Workshops
-      </body>
+      </div>
     </div>
   );
 }
