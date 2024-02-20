@@ -1,6 +1,7 @@
 import LabelAtom from '../../atoms/Label/Label';
 import SubLabelAtom from '../../atoms/SubLabel/SubLabel';
 import styles from './ProgramElement.module.scss';
+import ProgramImage from "../../atoms/ProgramImage/ProgramImage.tsx";
 
 interface Props {
     title: string;
@@ -12,11 +13,20 @@ function ProgramElement(props: Props) {
     return (
         <div className={styles.programElement}>
             <div className={styles.time}>
-                <LabelAtom>{props.time}</LabelAtom>
+                <SubLabelAtom>{props.time}</SubLabelAtom>
             </div>
-            <div className={styles.content}>
-                <LabelAtom>{props.title}</LabelAtom>
-                <SubLabelAtom>{props.location}</SubLabelAtom>
+            <div className={styles.info}>
+                <div className={styles.infoData}>
+                    <SubLabelAtom>Workshop</SubLabelAtom>
+                    <LabelAtom>{props.title}</LabelAtom>
+                </div>
+                <div className={styles.infoData}>
+                    <SubLabelAtom>Location</SubLabelAtom>
+                    <LabelAtom>{props.location}</LabelAtom>
+                </div>
+            </div>
+            <div className={styles.programImage}>
+                <ProgramImage/>
             </div>
         </div>
     );

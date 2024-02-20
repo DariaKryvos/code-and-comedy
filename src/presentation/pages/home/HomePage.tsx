@@ -4,11 +4,11 @@ import HeaderOrganism from "../../organisms/Header/HeaderOrganism.tsx";
 function HomePage() {
   return (
     <div>
-      <header>
-        <HeaderOrganism/>
-      </header>
+      {/*<header>*/}
+      {/*  <HeaderOrganism/>*/}
+      {/*</header>*/}
       <div className="content">
-        <ProgramOrganism/>
+        <ProgramOrganism />
       </div>
     </div>
   );
