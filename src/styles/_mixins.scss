@@ -1,4 +1,9 @@
-@import 'variables.scss';
+$phone: 520px;
+$phone-landscape: 520px;
+$tablet-portrait: 768px;
+$tablet-landscape: 1024px;
+$laptop: 1280px;
+$desktop: 1640px;
 
 @mixin breakpoint-up($breakpoint) {
   @if $breakpoint == phone {
@@ -14,5 +19,4 @@
   } @else if $breakpoint == desktop {
     @media (min-width: $desktop) { @content; }
   }
-
 }
