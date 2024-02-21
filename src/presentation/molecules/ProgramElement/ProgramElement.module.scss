@@ -5,6 +5,13 @@
     justify-content: space-between;
 }
 
+@media (max-width: 1025px) {
+    .programElement {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
 .time {
     min-width: 200px;
     max-width: 384px;

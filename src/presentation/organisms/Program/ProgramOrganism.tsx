@@ -40,9 +40,11 @@ export default function ProgramOrganism() {
   return (
     <section className={styles.program}>
       <span>Program</span>
-      {ProgramContent.map((item, i) => (
-        <ProgramElement key={i} title={item.title} location={item.location} time={item.time} type={item.type} />
-      ))}
+      <div className={styles.elements}>
+        {ProgramContent.map((item, i) => (
+          <ProgramElement key={i} title={item.title} location={item.location} time={item.time} type={item.type} />
+        ))}
+      </div>
     </section>
   );
 }
