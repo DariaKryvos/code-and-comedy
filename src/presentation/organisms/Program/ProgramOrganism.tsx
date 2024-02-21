@@ -1,5 +1,6 @@
 import styles from './ProgramOrganism.module.scss';
 import ProgramElement from "../../molecules/ProgramElement/ProgramElement.tsx";
+import PageHeader from "../../atoms/PageHeader/PageHeader.tsx";
 
 const ProgramContent = [
   {
@@ -39,12 +40,12 @@ export default function ProgramOrganism() {
 
   return (
     <section className={styles.program}>
-      <span className={styles.pageHeader}>Program</span>
+      <PageHeader subject="Program" />
       <div className={styles.elements}>
         {ProgramContent.map((item, i) => (
           <ProgramElement key={i} title={item.title} location={item.location} time={item.time} type={item.type} />
         ))}
-      </div>
+      </div>s
     </section>
   );
 }
