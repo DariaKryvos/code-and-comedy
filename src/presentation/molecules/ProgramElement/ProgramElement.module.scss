@@ -33,6 +33,10 @@
         flex-flow: row;
         flex-grow: 1;
     }
+
+    .host {
+        display: flex;
+    }
 }
 
 .programImageWrapper {

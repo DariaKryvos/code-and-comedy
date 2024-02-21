@@ -2,6 +2,8 @@ import LabelAtom from '../../atoms/Label/Label';
 import SubLabelAtom from '../../atoms/SubLabel/SubLabel';
 import styles from './ProgramElement.module.scss';
 import ProgramImage from "../../atoms/ProgramImage/ProgramImage.tsx";
+import HostImage from "../../atoms/HostImage/HostImage.tsx";
+import DividerAtom from "../../atoms/Divider/DividerAtom.tsx";
 
 interface Props {
     title: string;
@@ -30,9 +32,18 @@ function ProgramElement(props: Props) {
                     <SubLabelAtom>Location</SubLabelAtom>
                     <LabelAtom>{props.location}</LabelAtom>
                 </div>
+                {props.host && (
+                    <div className={styles.hostContainer}>
+                        <DividerAtom />
+                        <div className={styles.host}>
+                            <HostImage imageUrl={props.host.image} altText={props.host.name} />
+                            <LabelAtom>{props.host.name}</LabelAtom>
+                        </div>
+                    </div>
+                )}
             </div>
             <div className={styles.programImageWrapper}>
-                <ProgramImage imageUrl={props.programImage} />
+                <ProgramImage imageUrl={props.programImage} altText={props.title} />
             </div>
         </div>
     );
