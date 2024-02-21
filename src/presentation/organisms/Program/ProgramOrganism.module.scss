@@ -1,6 +1,18 @@
+.program {
+    display: flex;
+    flex-direction: column;
+}
+
+.pageHeader {
+    font-size: 1.25rem;
+    color: var(--pageHeaderColor);
+    margin-bottom: 1rem;
+    font-weight: bold;
+}
+
 .elements {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 1rem;
+    gap: .4rem;
 }
