@@ -19,7 +19,7 @@ const ProgramContent = [
     programImage: 'https://via.placeholder.com/150',
     host: {
         name: 'John Doe',
-        image: 'public/fallback-avatar.jpg'
+        image: '/fallback-avatar.jpg'
     },
   },
   {
@@ -30,7 +30,7 @@ const ProgramContent = [
     programImage: 'https://via.placeholder.com/150',
     host: {
         name: 'Jane Doe',
-        image: 'public/fallback-avatar.jpg'
+        image: '/fallback-avatar.jpg'
     }
   },
   {
@@ -41,7 +41,7 @@ const ProgramContent = [
     programImage: 'https://via.placeholder.com/150',
     host: {
         name: 'John van der Doe',
-        image: 'public/fallback-avatar.jpg'
+        image: '/fallback-avatar.jpg'
     }
   },
   {
