@@ -21,11 +21,9 @@ interface Props {
 function ProgramElement(props: Props) {
     return (
         <div className={styles.programElement}>
-            <div>
-                <Badge size="2" variant="soft" radius="small" color="gray">
-                    12:30 - 13.40
-                </Badge>
-            </div>
+            <Badge size="2" variant="soft" radius="small" color="gray">
+                <span className={styles.time}>{props.time}</span>
+            </Badge>
 
             <div className={styles.info}>
                 <div>
