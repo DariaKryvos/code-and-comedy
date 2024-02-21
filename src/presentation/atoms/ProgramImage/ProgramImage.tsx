@@ -1,8 +1,12 @@
 
-export default function ProgramImage() {
-  return (
-    <div>
-      <img src="https://via.placeholder.com/150" alt="program" />
-    </div>
-  );
+interface Props {
+    imageUrl: string;
+}
+
+export default function ProgramImage(props: Props) {
+    return (
+        <div>
+          <img src={props.imageUrl} alt="program" />
+        </div>
+    );
 }

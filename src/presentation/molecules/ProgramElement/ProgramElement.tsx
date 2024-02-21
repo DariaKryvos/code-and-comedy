@@ -8,6 +8,11 @@ interface Props {
     type: string;
     location: string;
     time: string;
+    programImage: string;
+    host: {
+        name: string;
+        image: string;
+    } | null;
 }
 
 function ProgramElement(props: Props) {
@@ -26,8 +31,8 @@ function ProgramElement(props: Props) {
                     <LabelAtom>{props.location}</LabelAtom>
                 </div>
             </div>
-            <div className={styles.programImage}>
-                <ProgramImage/>
+            <div className={styles.programImageWrapper}>
+                <ProgramImage imageUrl={props.programImage} />
             </div>
         </div>
     );

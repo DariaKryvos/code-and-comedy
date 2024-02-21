@@ -33,11 +33,15 @@
         flex-flow: row;
         flex-grow: 1;
     }
-
 }
 
-.programImage {
+.programImageWrapper {
     background-color: greenyellow;
     flex-grow: 0;
     flex-shrink: 0;
+    display: none;
+
+    @include breakpoint-up(tablet-portrait) {
+        display: flex;
+    }
 }
