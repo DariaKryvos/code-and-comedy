@@ -1,4 +1,5 @@
 import styles from './Label.module.scss';
+import {Text} from "@radix-ui/themes";
 
 interface Props {
     children: string;
@@ -6,7 +7,7 @@ interface Props {
 
 function LabelAtom(props: Props) {
     return (
-        <p className={styles.label}>{props.children}</p>
+        <Text size="5" as="p" weight="bold" className={styles.margin}>{props.children}</Text>
     );
 }
 

@@ -1,11 +1,11 @@
-import './LogoIcon.scss';
+import styles from './LogoIcon.module.scss';
 
 interface Props {
 }
 
 function LogoIcon(_: Props) {
     return (
-        <p>
+        <p className={styles.logoIcon}>
             {"code&\ncomedy"}
         </p>
     );

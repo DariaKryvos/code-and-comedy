@@ -3,7 +3,7 @@ import SubLabelAtom from '../../atoms/SubLabel/SubLabel';
 import styles from './ProgramElement.module.scss';
 import ProgramImage from "../../atoms/ProgramImage/ProgramImage.tsx";
 import HostImage from "../../atoms/HostImage/HostImage.tsx";
-import DividerAtom from "../../atoms/Divider/DividerAtom.tsx";
+import {Badge, Text} from "@radix-ui/themes";
 
 interface Props {
     title: string;
@@ -20,31 +20,34 @@ interface Props {
 function ProgramElement(props: Props) {
     return (
         <div className={styles.programElement}>
-            <div className={styles.time}>
-                <SubLabelAtom>{props.time}</SubLabelAtom>
-            </div>
+            <Badge size="2" variant="soft" radius="small" color="gray">
+                12:30 - 13.40
+            </Badge>
+
             <div className={styles.info}>
-                <div className={styles.infoData}>
-                    <SubLabelAtom>{props.type}</SubLabelAtom>
+                <div>
+                    <Badge size="1" variant="soft" color="orange" radius="medium">{props.type}</Badge>
+                </div>
+                <div className={styles.programContainer}>
                     <LabelAtom>{props.title}</LabelAtom>
                 </div>
-                <div className={styles.infoData}>
-                    <SubLabelAtom>Location</SubLabelAtom>
-                    <LabelAtom>{props.location}</LabelAtom>
+                <div className={styles.locationContainer}>
+                    <SubLabelAtom>{props.location}</SubLabelAtom>
                 </div>
-                {props.host && (
-                    <div className={styles.hostContainer}>
-                        <DividerAtom />
-                        <div className={styles.host}>
-                            <HostImage imageUrl={props.host.image} altText={props.host.name} />
-                            <LabelAtom>{props.host.name}</LabelAtom>
-                        </div>
-                    </div>
-                )}
             </div>
             <div className={styles.programImageWrapper}>
                 <ProgramImage imageUrl={props.programImage} altText={props.title} />
             </div>
+
+            {props.host && (
+                <div className={styles.hostWrapper}>
+                    {/*<DividerAtom />*/}
+                    <HostImage imageUrl={props.host.image} altText={props.host.name} />
+                    <SubLabelAtom>{props.host.name}</SubLabelAtom>
+                    {/*<LabelAtom>{props.host.name}</LabelAtom>*/}
+                </div>
+            )}
+
         </div>
     );
 }

@@ -6,7 +6,7 @@ interface Props {
 
 function SubLabelAtom(props: Props) {
   return (
-    <p className={styles.subLabel}>{props.children}</p>
+    <span className={styles.subLabel}>{props.children}</span>
   );
 }
 

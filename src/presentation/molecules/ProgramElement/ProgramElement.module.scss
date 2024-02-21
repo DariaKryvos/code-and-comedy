@@ -1,21 +1,23 @@
+$sidePadding: 1.4rem;
+
 .programElement {
     display: flex;
     width: 100%;
     background-color: #f5f5f5;
     justify-content: space-between;
     flex-direction: column;
-    align-items: center;
+    align-items: flex-start;
     border-radius: .4rem;
 
     @include breakpoint-up(tablet-portrait) {
         flex-direction: row;
+        align-items: center;
     }
 }
 
 .time {
-    min-width: 200px;
-    max-width: 384px;
-    text-align: left;
+    background-color: #e6e6ec;
+    text-align: center;
     //flex-grow: 1;
     font-weight: bold;
     font-size: larger;
@@ -25,19 +27,40 @@
 }
 
 .info {
+    padding: 1rem $sidePadding;
     display: flex;
+    align-content: flex-start;
+    justify-content: flex-start;
     flex-direction: column;
     flex-grow: 2;
+    gap: .3rem;
 
-    .infoData {
+    .programContainer {
         display: flex;
         flex-flow: row;
         flex-grow: 1;
     }
 
-    .host {
+    .locationContainer {
         display: flex;
+        flex-flow: row;
+        flex-grow: 1;
+
+        .Description {
+            display: flex;
+            flex-flow: column;
+            justify-content: center;
+            flex-grow: 1;
+        }
     }
+}
+
+.hostWrapper {
+    background-color: gold;
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    padding: .6rem $sidePadding;
 }
 
 .programImageWrapper {
