@@ -21,6 +21,8 @@ const ProgramContent = [
         name: 'John Doe',
         image: '/fallback-avatar.jpg'
     },
+    slug: 'dealing-with-funny-bugs-in-my-code',
+    description: 'This workshop will teach you how to deal with funny bugs in your code. It will make you laugh, cry and laugh again.'
   },
   {
     title: 'Coming up with funny jokes in code reviews',
@@ -31,7 +33,9 @@ const ProgramContent = [
     host: {
         name: 'Jane Doe',
         image: '/fallback-avatar.jpg'
-    }
+    },
+    slug: 'coming-up-with-funny-jokes-in-code-reviews',
+    description: 'This workshop will teach you how to come up with funny jokes in code reviews. It will make you laugh, cry and laugh again.'
   },
   {
     title: 'The funniest speech',
@@ -42,7 +46,9 @@ const ProgramContent = [
     host: {
         name: 'John van der Doe',
         image: '/fallback-avatar.jpg'
-    }
+    },
+    slug: 'the-funniest-speech',
+    description: 'This is the funniest speech you will ever hear. It will make you laugh, cry and laugh again.'
   },
   {
     title: 'Drinks and music',
@@ -51,7 +57,6 @@ const ProgramContent = [
     time: '17:00 - 18:30',
     programImage: 'https://via.placeholder.com/150',
     host: null,
-    slug: 'drinks-and-music'
   },
 ];
 

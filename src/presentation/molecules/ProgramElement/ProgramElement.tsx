@@ -47,7 +47,6 @@ function ProgramElement(props: Props) {
                 )}
             </div>
 
-
             <div className={styles.programImageWrapper}>
                 <ProgramImage imageUrl={props.programImage} altText={props.title} />
             </div>
