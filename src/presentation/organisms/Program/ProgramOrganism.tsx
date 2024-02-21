@@ -8,7 +8,7 @@ const ProgramContent = [
     type: 'Kickoff',
     location: 'Place - Ground F',
     time: '12:00 - 13:00',
-    programImage: 'https://via.placeholder.com/150',
+    programImage: '/start_250x250.jpeg',
     host: null,
   },
   {
@@ -16,10 +16,10 @@ const ProgramContent = [
     type: 'Workshop',
     location: 'Place - Ground F',
     time: '13:00 - 14:00',
-    programImage: 'https://via.placeholder.com/150',
+    programImage: '/comedian_250x250.jpg',
     host: {
         name: 'John Doe',
-        image: '/fallback-avatar.jpg'
+        image: '/avatar_250x250.jpeg'
     },
     slug: 'dealing-with-funny-bugs-in-my-code',
     description: 'This workshop will teach you how to deal with funny bugs in your code. It will make you laugh, cry and laugh again.'
@@ -29,7 +29,7 @@ const ProgramContent = [
     type: 'Workshop',
     location: 'Place - Ground F',
     time: '14:00 - 15:00',
-    programImage: 'https://via.placeholder.com/150',
+    programImage: '/comedian_2_250x250.jpg',
     host: {
         name: 'Jane Doe',
         image: '/fallback-avatar.jpg'
@@ -42,7 +42,7 @@ const ProgramContent = [
     type: 'Keynote',
     location: 'Place - Ground F',
     time: '15:00 - 17:00',
-    programImage: 'https://via.placeholder.com/150',
+    programImage: 'keynote_250x250.jpeg',
     host: {
         name: 'John van der Doe',
         image: '/fallback-avatar.jpg'
@@ -55,7 +55,7 @@ const ProgramContent = [
     type: 'Closing',
     location: 'Place - Ground F',
     time: '17:00 - 18:30',
-    programImage: 'https://via.placeholder.com/150',
+    programImage: '/drinks_250x250.jpeg',
     host: null,
   },
 ];

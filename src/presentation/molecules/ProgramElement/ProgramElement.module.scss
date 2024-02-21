@@ -66,12 +66,9 @@ $sidePadding: 1.4rem;
 }
 
 .programImageWrapper {
-    flex-grow: 0;
-    flex-shrink: 0;
     display: none;
 
     @include breakpoint-up(tablet-portrait) {
-        background-color: #61dafb;
         display: flex;
         justify-content: center;
         align-items: center;

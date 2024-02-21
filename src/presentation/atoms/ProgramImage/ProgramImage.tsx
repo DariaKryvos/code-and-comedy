@@ -8,7 +8,7 @@ interface Props {
 export default function ProgramImage(props: Props) {
     return (
         <div className={styles.container}>
-          <img src={props.imageUrl} alt={props.altText} />
+          <img src={props.imageUrl} alt={props.altText} className={styles.image} />
         </div>
     );
 }
