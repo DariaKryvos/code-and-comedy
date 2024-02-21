@@ -5,6 +5,7 @@ import ProgramImage from "../../atoms/ProgramImage/ProgramImage.tsx";
 
 interface Props {
     title: string;
+    type: string;
     location: string;
     time: string;
 }
@@ -17,7 +18,7 @@ function ProgramElement(props: Props) {
             </div>
             <div className={styles.info}>
                 <div className={styles.infoData}>
-                    <SubLabelAtom>Workshop</SubLabelAtom>
+                    <SubLabelAtom>{props.type}</SubLabelAtom>
                     <LabelAtom>{props.title}</LabelAtom>
                 </div>
                 <div className={styles.infoData}>

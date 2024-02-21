@@ -3,29 +3,35 @@ import ProgramElement from "../../molecules/ProgramElement/ProgramElement.tsx";
 
 const ProgramContent = [
   {
-    title: 'Jokes and fun',
-    location: 'Amsterdam',
-    time: '15-6-2024'
+    title: 'Walk In',
+    type: 'Progress',
+    location: 'Place - Ground F',
+    time: '12:00 - 13:00'
   },
   {
-    title: 'Not so funny jokes',
-    location: 'Amsterdam',
-    time: '15-6-2024'
+    title: 'Dealing with funny bugs in my code',
+    type: 'Workshop',
+    location: 'Place - Ground F',
+    time: '13:00 - 14:00'
+
+},
+  {
+    title: 'Coming up with funny jokes in code reviews',
+    type: 'Workshop',
+    location: 'Place - Ground F',
+    time: '14:00 - 15:00'
   },
   {
-    title: 'Hello world',
-    location: 'Utrecht',
-    time: '15-6-2024'
+    title: 'The funniest speech',
+    type: 'Keynote',
+    location: 'Place - Ground F',
+    time: '15:00 - 17:00'
   },
   {
-    title: 'Allesgoed',
-    location: 'Den Haag',
-    time: '15-6-2024'
-  },
-  {
-    title: 'Turtles and stuff',
-    location: 'Utrecht',
-    time: '15-6-2024'
+    title: 'Closing and borrel',
+    type: 'Progress',
+    location: 'Place - Ground F',
+    time: '17:00 - 18:30'
   },
 ];
 
@@ -33,9 +39,9 @@ export default function ProgramOrganism() {
 
   return (
     <section className={styles.program}>
-      <h1>Program</h1>
+      <span>Program</span>
       {ProgramContent.map((item, i) => (
-        <ProgramElement key={i} title={item.title} location={item.location} time={item.time} />
+        <ProgramElement key={i} title={item.title} location={item.location} time={item.time} type={item.type} />
       ))}
     </section>
   );
