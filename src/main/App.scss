@@ -28,8 +28,12 @@
   color: #61dafb;
 }
 
-.page-margin {
-  margin: 3.5rem;
+.app-margin {
+  margin: 0;
+
+  @include breakpoint-up(tablet-portrait) {
+    margin: var(--desktop-page-margin);
+  }
 }
 
 @keyframes App-logo-spin {

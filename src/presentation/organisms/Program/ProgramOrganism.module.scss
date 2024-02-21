@@ -1,6 +1,11 @@
 .program {
     display: flex;
     flex-direction: column;
+    margin: var(--mobile-page-margin);
+
+    @include breakpoint-up(tablet-portrait) {
+        margin: 0;
+    }
 }
 
 .elements {

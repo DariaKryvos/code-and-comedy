@@ -1,4 +1,4 @@
-import './App.css';
+import './App.scss';
 import {createBrowserRouter, RouterProvider} from "react-router-dom";
 import HomePage from "../presentation/pages/home/HomePage.tsx";
 import SpeakersPage from "../presentation/pages/speakers/SpeakersPage.tsx";
@@ -32,7 +32,7 @@ const router = createBrowserRouter([
 
 function App() {
   return (
-    <div className="page-margin">
+    <div className="app-margin">
       <RouterProvider router={router} />
     </div>
   );
