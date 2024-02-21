@@ -37,22 +37,22 @@ function ProgramElement(props: Props) {
                 <div className={styles.locationContainer}>
                     <SubLabelAtom>{props.location}</SubLabelAtom>
                 </div>
+
+                {props.host && (
+                    <div className={styles.hostWrapper}>
+                        <DividerAtom />
+                        <div className={styles.hostInfo}>
+                            <HostImage imageUrl={props.host.image} altText={props.host.name} />
+                            <SubLabelAtom size="3">{props.host.name}</SubLabelAtom>
+                        </div>
+                    </div>
+                )}
             </div>
+
 
             <div className={styles.programImageWrapper}>
                 <ProgramImage imageUrl={props.programImage} altText={props.title} />
             </div>
-
-            {props.host && (
-                <div className={styles.hostWrapper}>
-                    <DividerAtom />
-                    <div className={styles.hostInfo}>
-                        <HostImage imageUrl={props.host.image} altText={props.host.name} />
-                        <SubLabelAtom size="3">{props.host.name}</SubLabelAtom>
-                    </div>
-                </div>
-            )}
-
         </div>
     );
 }

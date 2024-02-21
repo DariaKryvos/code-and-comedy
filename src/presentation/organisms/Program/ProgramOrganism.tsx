@@ -45,13 +45,12 @@ const ProgramContent = [
     }
   },
   {
-    title: 'Closing and borrel',
-    type: 'Progress',
+    title: 'Drinks and music',
+    type: 'Closing',
     location: 'Place - Ground F',
     time: '17:00 - 18:30',
     programImage: 'https://via.placeholder.com/150',
     host: null,
-
   },
 ];
 

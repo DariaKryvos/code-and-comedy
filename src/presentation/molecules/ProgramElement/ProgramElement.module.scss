@@ -34,6 +34,7 @@ $sidePadding: 1.4rem;
     flex-direction: column;
     flex-grow: 2;
     gap: .3rem;
+    width: 100%;
 
     .programContainer {
         display: flex;
@@ -59,10 +60,9 @@ $sidePadding: 1.4rem;
     display: flex;
     width: 100%;
     flex-direction: column;
-    padding: 0 $sidePadding;
 
     .hostInfo {
-        padding: 1rem 0;
+        padding-top: 1rem;
         display: flex;
         width: 100%;
         gap: 1.4rem;
@@ -70,12 +70,14 @@ $sidePadding: 1.4rem;
 }
 
 .programImageWrapper {
-    background-color: greenyellow;
     flex-grow: 0;
     flex-shrink: 0;
     display: none;
 
     @include breakpoint-up(tablet-portrait) {
+        background-color: #61dafb;
         display: flex;
+        justify-content: center;
+        align-items: center;
     }
 }
