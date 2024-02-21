@@ -1,13 +1,14 @@
 import styles from './HostImage.module.scss';
+import {Avatar} from "@radix-ui/themes";
 interface Props {
-    imageUrl: string | null;
+    imageUrl: string;
     altText: string;
 }
 
 export default function HostImage(props: Props) {
     return (
         <div className={styles.container}>
-          <img src={props.imageUrl ? props.imageUrl : "https://via.placeholder.com/150"} alt={props.altText} />
+          <Avatar size="4" variant="soft" radius="small" src={props.imageUrl} fallback="public/fallback-avatar.png" />
         </div>
     );
 }

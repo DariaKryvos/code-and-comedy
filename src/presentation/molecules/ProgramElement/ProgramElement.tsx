@@ -3,7 +3,8 @@ import SubLabelAtom from '../../atoms/SubLabel/SubLabel';
 import styles from './ProgramElement.module.scss';
 import ProgramImage from "../../atoms/ProgramImage/ProgramImage.tsx";
 import HostImage from "../../atoms/HostImage/HostImage.tsx";
-import {Badge, Text} from "@radix-ui/themes";
+import {Badge} from "@radix-ui/themes";
+import DividerAtom from "../../atoms/Divider/DividerAtom.tsx";
 
 interface Props {
     title: string;
@@ -20,9 +21,11 @@ interface Props {
 function ProgramElement(props: Props) {
     return (
         <div className={styles.programElement}>
-            <Badge size="2" variant="soft" radius="small" color="gray">
-                12:30 - 13.40
-            </Badge>
+            <div>
+                <Badge size="2" variant="soft" radius="small" color="gray">
+                    12:30 - 13.40
+                </Badge>
+            </div>
 
             <div className={styles.info}>
                 <div>
@@ -35,16 +38,18 @@ function ProgramElement(props: Props) {
                     <SubLabelAtom>{props.location}</SubLabelAtom>
                 </div>
             </div>
+
             <div className={styles.programImageWrapper}>
                 <ProgramImage imageUrl={props.programImage} altText={props.title} />
             </div>
 
             {props.host && (
                 <div className={styles.hostWrapper}>
-                    {/*<DividerAtom />*/}
-                    <HostImage imageUrl={props.host.image} altText={props.host.name} />
-                    <SubLabelAtom>{props.host.name}</SubLabelAtom>
-                    {/*<LabelAtom>{props.host.name}</LabelAtom>*/}
+                    <DividerAtom />
+                    <div className={styles.hostInfo}>
+                        <HostImage imageUrl={props.host.image} altText={props.host.name} />
+                        <SubLabelAtom size="3">{props.host.name}</SubLabelAtom>
+                    </div>
                 </div>
             )}
 

@@ -56,11 +56,17 @@ $sidePadding: 1.4rem;
 }
 
 .hostWrapper {
-    background-color: gold;
     display: flex;
-    flex-direction: row;
     width: 100%;
-    padding: .6rem $sidePadding;
+    flex-direction: column;
+    padding: 0 $sidePadding;
+
+    .hostInfo {
+        padding: 1rem 0;
+        display: flex;
+        width: 100%;
+        gap: 1.4rem;
+    }
 }
 
 .programImageWrapper {
