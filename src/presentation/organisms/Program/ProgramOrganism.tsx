@@ -74,7 +74,9 @@ export default function ProgramOrganism() {
               time={item.time}
               type={item.type}
               host={item.host}
+              slug={item.slug}
               programImage={item.programImage}
+              description={item.description}
           />
         ))}
       </div>

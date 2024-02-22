@@ -5,6 +5,7 @@ import SpeakersPage from "../presentation/pages/speakers/SpeakersPage.tsx";
 import WorkshopsPage from "../presentation/pages/workshops/WorkshopsPage.tsx";
 import VenuePage from "../presentation/pages/venue/VenuePage.tsx";
 import RegisterPage from "../presentation/pages/register/RegisterPage.tsx";
+import ProgramItem from "../presentation/pages/ProgramItem/ProgramItem.tsx";
 
 const router = createBrowserRouter([
   {
@@ -14,7 +15,7 @@ const router = createBrowserRouter([
   },
   {
     path: "/Speakers",
-    element: <SpeakersPage/>,
+    element: <SpeakersPage />,
   },
   {
     path: "/Workshops",
@@ -22,11 +23,15 @@ const router = createBrowserRouter([
   },
   {
     path: "/Venue",
-    element: <VenuePage/>,
+    element: <VenuePage />,
   },
   {
     path: "/Register",
-    element: <RegisterPage/>,
+    element: <RegisterPage />,
+  },
+  {
+    path: "/program/:slug",
+    element: <ProgramItem />,
   },
 ]);
 
