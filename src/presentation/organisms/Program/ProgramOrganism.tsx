@@ -1,8 +1,9 @@
 import styles from './ProgramOrganism.module.scss';
 import ProgramElement from "../../molecules/ProgramElement/ProgramElement.tsx";
 import PageHeader from "../../atoms/PageHeader/PageHeader.tsx";
+import IProgramItem from "../../../interface/IProgramItem.tsx";
 
-const ProgramContent = [
+const ProgramContent: IProgramItem[] = [
   {
     title: 'Walk In',
     type: 'Kickoff',

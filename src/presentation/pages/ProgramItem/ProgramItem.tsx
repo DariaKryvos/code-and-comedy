@@ -1,9 +1,10 @@
 import {useLocation} from "react-router-dom";
+import IProgramItem from "../../../interface/IProgramItem.tsx";
 
 
 export default function ProgramItem() {
     const location = useLocation();
-    const { program } = location.state || {};
+    const program = location.state.program as IProgramItem;
 
     return (
         <div>

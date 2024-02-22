@@ -6,24 +6,10 @@ import HostImage from "../../atoms/HostImage/HostImage.tsx";
 import {Badge} from "@radix-ui/themes";
 import DividerAtom from "../../atoms/Divider/DividerAtom.tsx";
 import {useNavigate} from "react-router-dom";
-import TextButtonAtom from "../../atoms/TextButton/TextButtonAtom.tsx";
 import SolidTextButtonAtom from "../../atoms/SolidTextButton/SolidTextButtonAtom.tsx";
+import IProgramItem from "../../../interface/IProgramItem.tsx";
 
-interface Props {
-    title: string;
-    type: string;
-    location: string;
-    time: string;
-    programImage: string;
-    slug?: string;
-    description?: string;
-    host: {
-        name: string;
-        image: string;
-    } | null;
-}
-
-function ProgramElement(props: Props) {
+function ProgramElement(props: IProgramItem) {
     const { title, type, location, time, programImage, slug, host} = props;
     const navigate = useNavigate();
 
