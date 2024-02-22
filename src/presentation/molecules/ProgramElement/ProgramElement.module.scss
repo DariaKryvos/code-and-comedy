@@ -51,10 +51,22 @@ $sidePadding: 1.4rem;
     flex-direction: column;
 
     .hostInfo {
-        padding-top: 1rem;
         display: flex;
+        align-items: center;
+        padding-top: 1rem;
         width: 100%;
         gap: 1.4rem;
+
+        .infoButtonWrapper {
+            display: flex;
+            justify-content: flex-end;
+            flex-grow: 1;
+            margin: 0;
+
+            @include breakpoint-up(phone-landscape) {
+                margin: 1rem;
+            }
+        }
     }
 }
 

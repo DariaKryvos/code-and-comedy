@@ -6,6 +6,8 @@ import HostImage from "../../atoms/HostImage/HostImage.tsx";
 import {Badge} from "@radix-ui/themes";
 import DividerAtom from "../../atoms/Divider/DividerAtom.tsx";
 import {useNavigate} from "react-router-dom";
+import TextButtonAtom from "../../atoms/TextButton/TextButtonAtom.tsx";
+import SquareButtonAtom from "../../atoms/SquareButton/SquareButtonAtom.tsx";
 
 interface Props {
     title: string;
@@ -32,7 +34,7 @@ function ProgramElement(props: Props) {
     }
 
     return (
-        <div className={styles.programElement} onClick={() => handleNavigation()}>
+        <div className={styles.programElement}>
             <Badge size="2" variant="soft" radius="small" color="gray">
                 <span className={styles.time}>{time}</span>
             </Badge>
@@ -54,6 +56,9 @@ function ProgramElement(props: Props) {
                         <div className={styles.hostInfo}>
                             <HostImage imageUrl={host.image} altText={host.name} />
                             <SubLabelAtom size="3">{host.name}</SubLabelAtom>
+                            <div className={styles.infoButtonWrapper}>
+                               <SquareButtonAtom onClicked={() => handleNavigation()} >Read more</SquareButtonAtom>
+                            </div>
                         </div>
                     </div>
                 )}
