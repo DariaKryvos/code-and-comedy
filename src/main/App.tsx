@@ -18,7 +18,7 @@ const router = createBrowserRouter([
   },
   {
     path: "/Workshops",
-    element: <WorkshopsPage/>,
+    element: <WorkshopsPage />,
   },
   {
     path: "/Venue",

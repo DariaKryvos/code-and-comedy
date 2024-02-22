@@ -7,8 +7,10 @@
   .image {
     // could also add different image sizes for different screen sizes
     // adjust image to the container
-    width: 100%;
-    height: 100%;
+    width: 220px;
+    height: 220px;
+    //width: 100%;
+    //height: 100%;
     object-fit: cover;
 
     border-top-right-radius: var(--program-element-radius);
