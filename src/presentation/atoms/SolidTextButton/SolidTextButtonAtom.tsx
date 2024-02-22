@@ -5,11 +5,12 @@ interface Props {
     onClicked: () => void;
 }
 
-export default function SquareButtonAtom(props: Props) {
+export default function SolidTextButtonAtom(props: Props) {
     return (
         <Button
             size={"3"}
-            variant='ghost'
+            variant='solid'
+            color='orange'
             onClick={() => { props.onClicked() }}>
             {props.children}
         </Button>

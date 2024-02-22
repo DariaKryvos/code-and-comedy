@@ -7,7 +7,7 @@ import {Badge} from "@radix-ui/themes";
 import DividerAtom from "../../atoms/Divider/DividerAtom.tsx";
 import {useNavigate} from "react-router-dom";
 import TextButtonAtom from "../../atoms/TextButton/TextButtonAtom.tsx";
-import SquareButtonAtom from "../../atoms/SquareButton/SquareButtonAtom.tsx";
+import SolidTextButtonAtom from "../../atoms/SolidTextButton/SolidTextButtonAtom.tsx";
 
 interface Props {
     title: string;
@@ -57,7 +57,7 @@ function ProgramElement(props: Props) {
                             <HostImage imageUrl={host.image} altText={host.name} />
                             <SubLabelAtom size="3">{host.name}</SubLabelAtom>
                             <div className={styles.infoButtonWrapper}>
-                               <SquareButtonAtom onClicked={() => handleNavigation()} >Read more</SquareButtonAtom>
+                               <SolidTextButtonAtom onClicked={() => handleNavigation()} >Read more</SolidTextButtonAtom>
                             </div>
                         </div>
                     </div>
