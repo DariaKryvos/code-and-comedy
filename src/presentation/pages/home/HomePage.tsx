@@ -1,5 +1,6 @@
 import ProgramOrganism from "../../organisms/Program/ProgramOrganism.tsx";
 import HeaderOrganism from "../../organisms/Header/HeaderOrganism.tsx";
+import FooterOrganism from "../../organisms/Footer/FooterOrganism.tsx";
 
 function HomePage() {
   return (
@@ -7,9 +8,8 @@ function HomePage() {
       <header>
         <HeaderOrganism/>
       </header>
-      <div className="content">
         <ProgramOrganism />
-      </div>
+        <FooterOrganism />
     </div>
   );
 }
