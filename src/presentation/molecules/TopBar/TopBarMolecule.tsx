@@ -1,21 +1,21 @@
-import LogoIcon from '../../atoms/LogoIcon/LogoIcon';
-import './TopBarMolecule.scss';
-import TextButtonAtom from '../../atoms/TextButton/TextButtonAtom';
+import LogoIcon from '../../atoms/LogoIcon/LogoIcon'
+import './TopBarMolecule.scss'
+import TextButtonAtom from '../../atoms/TextButton/TextButtonAtom'
 
 interface Props {
-    buttons: String[];
+  buttons: string[]
 }
 
 function TopBarMolecule(props: Props) {
-    let buttons = props.buttons.map((value: String) => <TextButtonAtom key={value.toString()}>{value}</TextButtonAtom>);
-    return (
-        <div className='TopBar'>
-            <LogoIcon />
-            <div className='Buttons'>
-                {buttons}
-            </div>
-        </div>
-    );
+  const buttons = props.buttons.map((value: string) => (
+    <TextButtonAtom key={value.toString()}>{value}</TextButtonAtom>
+  ))
+  return (
+    <div className="TopBar">
+      <LogoIcon />
+      <div className="Buttons">{buttons}</div>
+    </div>
+  )
 }
 
-export default TopBarMolecule;
+export default TopBarMolecule

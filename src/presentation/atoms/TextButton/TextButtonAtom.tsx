@@ -1,21 +1,24 @@
-import "./TextButtonAtom.scss";
-import { Button } from "@radix-ui/themes";
+import './TextButtonAtom.scss'
+import { Button } from '@radix-ui/themes'
 
 interface Props {
-  children: String;
-  onClicked: Function;
+  children: string
+  onClicked: () => void
 }
 
 function TextButtonAtom(props: Props) {
   return (
     <Button
-      size={"4"}
-      variant='ghost'
+      size={'4'}
+      variant="ghost"
       highContrast
-      onClick={() => { props.onClicked() }}>
-        {props.children}
-      </Button>
-  );
+      onClick={() => {
+        props.onClicked()
+      }}
+    >
+      {props.children}
+    </Button>
+  )
 }
 
-export default TextButtonAtom;
+export default TextButtonAtom

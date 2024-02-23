@@ -7,10 +7,12 @@
   --mobile-page-margin: 1.2rem;
   --desktop-page-margin: 2.6rem;
 
-  --program-element-radius: .4rem;
+  --program-element-radius: 0.4rem;
 }
 
-*, *::before, *::after {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
 }
 

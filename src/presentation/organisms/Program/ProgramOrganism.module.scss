@@ -1,16 +1,16 @@
 .program {
-    display: flex;
-    flex-direction: column;
-    margin: var(--mobile-page-margin);
+  display: flex;
+  flex-direction: column;
+  margin: var(--mobile-page-margin);
 
-    @include breakpoint-up(tablet-portrait) {
-        margin: 0;
-    }
+  @include breakpoint-up(tablet-portrait) {
+    margin: 0;
+  }
 }
 
 .elements {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: .4rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
 }

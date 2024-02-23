@@ -1,13 +1,8 @@
 import './DividerAtom.scss'
-import { Separator } from '@radix-ui/themes';
+import { Separator } from '@radix-ui/themes'
 
-interface Props {
+function DividerAtom() {
+  return <Separator size={'4'} />
 }
 
-function DividerAtom(_: Props) {
-    return (
-        <Separator size={"4"}/>
-    );
-}
-
-export default DividerAtom;
+export default DividerAtom

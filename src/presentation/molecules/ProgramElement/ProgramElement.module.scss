@@ -1,81 +1,81 @@
 $sidePadding: 1.4rem;
 
 .programElement {
-    display: flex;
-    width: 100%;
-    background-color: #f5f5f5;
-    justify-content: space-between;
-    flex-direction: column;
-    align-items: flex-start;
-    border-radius: .4rem;
+  display: flex;
+  width: 100%;
+  background-color: #f5f5f5;
+  justify-content: space-between;
+  flex-direction: column;
+  align-items: flex-start;
+  border-radius: 0.4rem;
 
-    @include breakpoint-up(tablet-portrait) {
-        flex-direction: row;
-        align-items: center;
-        padding-left: 1.3rem;
-    }
+  @include breakpoint-up(tablet-portrait) {
+    flex-direction: row;
+    align-items: center;
+    padding-left: 1.3rem;
+  }
 }
 
 .time {
-    @include breakpoint-up(tablet-portrait) {
-        font-weight: bold;
-    }
+  @include breakpoint-up(tablet-portrait) {
+    font-weight: bold;
+  }
 }
 
 .info {
-    padding: 1rem $sidePadding;
+  padding: 1rem $sidePadding;
+  display: flex;
+  align-content: flex-start;
+  justify-content: flex-start;
+  flex-direction: column;
+  flex-grow: 2;
+  gap: 0.3rem;
+  width: 100%;
+
+  .programContainer {
     display: flex;
-    align-content: flex-start;
-    justify-content: flex-start;
-    flex-direction: column;
-    flex-grow: 2;
-    gap: .3rem;
-    width: 100%;
+    flex-flow: row;
+    flex-grow: 1;
+  }
 
-    .programContainer {
-        display: flex;
-        flex-flow: row;
-        flex-grow: 1;
-    }
-
-    .locationContainer {
-        display: flex;
-        flex-flow: row;
-        flex-grow: 1;
-    }
+  .locationContainer {
+    display: flex;
+    flex-flow: row;
+    flex-grow: 1;
+  }
 }
 
 .hostWrapper {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+
+  .hostInfo {
     display: flex;
+    align-items: center;
+    padding-top: 1rem;
     width: 100%;
-    flex-direction: column;
+    gap: 1.4rem;
 
-    .hostInfo {
-        display: flex;
-        align-items: center;
-        padding-top: 1rem;
-        width: 100%;
-        gap: 1.4rem;
+    .infoButtonWrapper {
+      display: flex;
+      justify-content: flex-end;
+      flex-grow: 1;
+      margin: 0;
 
-        .infoButtonWrapper {
-            display: flex;
-            justify-content: flex-end;
-            flex-grow: 1;
-            margin: 0;
-
-            @include breakpoint-up(phone-landscape) {
-                margin: 1rem;
-            }
-        }
+      @include breakpoint-up(phone-landscape) {
+        margin: 1rem;
+      }
     }
+  }
 }
 
 .programImageWrapper {
-    display: none;
+  display: none;
 
-    @include breakpoint-up(tablet-portrait) {
-        display: flex;
-        justify-content: center;
-        align-items: center;
-    }
+  @include breakpoint-up(tablet-portrait) {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
 }

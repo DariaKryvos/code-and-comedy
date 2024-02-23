@@ -1,4 +1,4 @@
-import HeaderOrganism from "../../organisms/Header/HeaderOrganism";
+import HeaderOrganism from '../../organisms/Header/HeaderOrganism'
 
 function RegisterPage() {
   return (
@@ -6,11 +6,9 @@ function RegisterPage() {
       <header>
         <HeaderOrganism />
       </header>
-      <div>
-        Register
-      </div>
+      <div>Register</div>
     </div>
-  );
+  )
 }
 
-export default RegisterPage;
+export default RegisterPage
