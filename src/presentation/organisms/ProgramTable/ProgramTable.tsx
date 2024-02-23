@@ -1,25 +1,29 @@
-import ProgramElement from '../../molecules/ProgramElement/ProgramElement';
+import ProgramElement from '../../molecules/ProgramElement/ProgramElement'
 
 interface childrenProps {
-    title: String;
-    location: String;
-    time: String;
+  title: string
+  location: string
+  time: string
 }
 
 interface Props {
-    elements: Array<childrenProps>;
+  elements: Array<childrenProps>
 }
 
 function ProgramTable(props: Props) {
-    const childElements = props.elements.map((value, index) => {
-        return <li key={`ProgramElement_${index}`}><ProgramElement location={value.location} time={value.time} title={value.title} /></li>
-    });
-
+  const childElements = props.elements.map((value, index) => {
     return (
-        <ul>
-            {childElements}
-        </ul>
-    );
+      <li key={`ProgramElement_${index}`}>
+        <ProgramElement
+          location={value.location}
+          time={value.time}
+          title={value.title}
+        />
+      </li>
+    )
+  })
+
+  return <ul>{childElements}</ul>
 }
 
-export default ProgramTable;
+export default ProgramTable

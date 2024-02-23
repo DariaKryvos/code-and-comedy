@@ -1,11 +1,11 @@
 class ButtonData {
-    constructor(label : string, onClicked : Function) {
-      this.label = label;
-      this.onClicked = onClicked;
-    }
-
-    label: string;
-    onClicked: Function;
+  constructor(label: string, onClicked: () => void) {
+    this.label = label
+    this.onClicked = onClicked
   }
-  
-  export default ButtonData;
+
+  label: string
+  onClicked: () => void
+}
+
+export default ButtonData

@@ -1,17 +1,17 @@
-import ProgramOrganism from "../../organisms/Program/ProgramOrganism.tsx";
-import HeaderOrganism from "../../organisms/Header/HeaderOrganism.tsx";
-import FooterOrganism from "../../organisms/Footer/FooterOrganism.tsx";
+import ProgramOrganism from '../../organisms/Program/ProgramOrganism.tsx'
+import HeaderOrganism from '../../organisms/Header/HeaderOrganism.tsx'
+import FooterOrganism from '../../organisms/Footer/FooterOrganism.tsx'
 
 function HomePage() {
   return (
     <div>
       <header>
-        <HeaderOrganism/>
+        <HeaderOrganism />
       </header>
-        <ProgramOrganism />
-        <FooterOrganism />
+      <ProgramOrganism />
+      <FooterOrganism />
     </div>
-  );
+  )
 }
 
-export default HomePage;
+export default HomePage
