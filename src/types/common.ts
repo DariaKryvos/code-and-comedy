@@ -1,6 +1,6 @@
 export type Time = {
-  start: string
-  end: string
+  start: Date
+  end: Date
 }
 
 export type Images = {
