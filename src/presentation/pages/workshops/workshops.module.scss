@@ -1,0 +1,32 @@
+.page {
+  margin: 1.5rem 0;
+
+  &Title {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin: 1.5rem 0;
+  }
+}
+
+.grid {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: 1fr;
+  list-style: none;
+  margin: 0 auto;
+  padding: 0;
+
+  @include breakpoint-up(phone) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @include breakpoint-up(tablet-portrait) {
+    grid-template-columns: repeat(3, 1fr);
+    width: 950px;
+  }
+}
+
+.gridItem {
+  height: 100%;
+}

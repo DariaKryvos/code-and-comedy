@@ -1,0 +1,52 @@
+.card {
+  height: 100%;
+  padding: 0;
+
+  > div {
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+  }
+
+  &Image {
+    object-fit: cover;
+    width: 100%;
+  }
+
+  &Body {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    justify-content: space-between;
+    padding: 1rem 1.5rem 1.25rem;
+  }
+
+  &Heading {
+    // TODO:LR - figure out how to prevent using !important here
+    margin: 0.25rem 0 !important;
+  }
+
+  &Description {
+    margin: 0 0 1rem;
+  }
+
+  &Link {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  &Cta {
+    // TODO:LR - convert colours, fonts and such to SCSS variables
+    background-image: linear-gradient(to right, #642f92, #642f9261);
+    border-radius: 4rem;
+    color: white;
+    display: block;
+    font-family: 'Inria Sans';
+    font-size: 1rem;
+    font-weight: 700;
+    padding: 0.75rem 0;
+    text-align: center;
+    text-decoration: none;
+    width: 100%;
+  }
+}

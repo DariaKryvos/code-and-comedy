@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "images": {
+      "thumbnail": "keynote_250x250.jpeg",
+      "detail": ""
+    },
+    "time": {
+      "start": "18:00",
+      "end": "18:30"
+    },
+    "title": "How NOT to be hilarious",
+    "description": "Lorem ipsum dolor sit amet",
+    "speakerId": 1,
+    "slug": "workshop-name-1",
+    "url": "#",
+    "preparationSteps": [
+      "Lorem ipsum dolor etc.",
+      "Lorem ipsum dolor etc.",
+      "Lorem ipsum dolor etc.",
+      "Lorem ipsum dolor etc."
+    ]
+  },
+  {
+    "id": 2,
+    "images": {
+      "thumbnail": "comedian_250x250.jpg",
+      "detail": ""
+    },
+    "time": {
+      "start": "18:00",
+      "end": "18:30"
+    },
+    "title": "JavaScript and Java, the same thing.. Right?",
+    "description": "Lorem ipsum dolor sit amet",
+    "speakerId": 1,
+    "slug": "workshop-name-2",
+    "url": "#",
+    "preparationSteps": [
+      "Lorem ipsum dolor etc.",
+      "Lorem ipsum dolor etc.",
+      "Lorem ipsum dolor etc.",
+      "Lorem ipsum dolor etc."
+    ]
+  },
+  {
+    "id": 3,
+    "images": {
+      "thumbnail": "comedian_2_250x250.jpg",
+      "detail": ""
+    },
+    "time": {
+      "start": "18:00",
+      "end": "18:30"
+    },
+    "title": "Pythons and other dangerous animals",
+    "description": "Lorem ipsum dolor sit amet",
+    "speakerId": 1,
+    "slug": "workshop-name-3",
+    "url": "#",
+    "preparationSteps": [
+      "Lorem ipsum dolor etc.",
+      "Lorem ipsum dolor etc.",
+      "Lorem ipsum dolor etc.",
+      "Lorem ipsum dolor etc."
+    ]
+  },
+  {
+    "id": 4,
+    "images": {
+      "thumbnail": "comedian_250x250.jpg",
+      "detail": ""
+    },
+    "time": {
+      "start": "18:00",
+      "end": "18:30"
+    },
+    "title": "Tailwind - The poggest",
+    "description": "Lorem ipsum dolor sit amet",
+    "speakerId": 1,
+    "slug": "workshop-name-4",
+    "url": "#",
+    "preparationSteps": [
+      "Lorem ipsum dolor etc.",
+      "Lorem ipsum dolor etc.",
+      "Lorem ipsum dolor etc.",
+      "Lorem ipsum dolor etc."
+    ]
+  },
+  {
+    "id": 5,
+    "images": {
+      "thumbnail": "keynote_250x250.jpeg",
+      "detail": ""
+    },
+    "time": {
+      "start": "18:00",
+      "end": "18:30"
+    },
+    "title": "Some other interesting talk",
+    "description": "Lorem ipsum dolor sit amet",
+    "speakerId": 1,
+    "slug": "workshop-name-5",
+    "url": "#",
+    "preparationSteps": [
+      "Lorem ipsum dolor etc.",
+      "Lorem ipsum dolor etc.",
+      "Lorem ipsum dolor etc.",
+      "Lorem ipsum dolor etc."
+    ]
+  },
+  {
+    "id": 6,
+    "images": {
+      "thumbnail": "drinks_250x250.jpeg",
+      "detail": ""
+    },
+    "time": {
+      "start": "18:00",
+      "end": "18:30"
+    },
+    "title": "No one cares for this",
+    "description": "Lorem ipsum dolor sit amet",
+    "speakerId": 1,
+    "slug": "workshop-name-6",
+    "url": "#",
+    "preparationSteps": [
+      "Lorem ipsum dolor etc.",
+      "Lorem ipsum dolor etc.",
+      "Lorem ipsum dolor etc.",
+      "Lorem ipsum dolor etc."
+    ]
+  }
+]

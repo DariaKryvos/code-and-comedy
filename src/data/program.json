@@ -1,0 +1,76 @@
+[
+  {
+    "title": "Walk In",
+    "type": "Kickoff",
+    "location": "Place - Ground F",
+    "time": {
+      "start": "12:00",
+      "end": "13:00"
+    },
+    "image": {
+      "thumbnail": "/start_250x250.jpeg",
+      "detail": ""
+    }
+  },
+  {
+    "title": "Dealing with funny bugs in my code",
+    "type": "Workshop",
+    "location": "Place - Ground F",
+    "time": {
+      "start": "13:00",
+      "end": "14:00"
+    },
+    "image": {
+      "thumbnail": "/comedian_250x250.jpg",
+      "detail": ""
+    },
+    "speakerId": 1,
+    "slug": "dealing-with-funny-bugs-in-my-code",
+    "description": "This workshop will teach you how to deal with funny bugs in your code. It will make you laugh, cry and laugh again."
+  },
+  {
+    "title": "Coming up with funny jokes in code reviews",
+    "type": "Workshop",
+    "location": "Place - Ground F",
+    "time": {
+      "start": "14:00",
+      "end": "15:00"
+    },
+    "image": {
+      "thumbnail": "/comedian_2_250x250.jpg",
+      "detail": ""
+    },
+    "speakerId": 1,
+    "slug": "coming-up-with-funny-jokes-in-code-reviews",
+    "description": "This workshop will teach you how to come up with funny jokes in code reviews. It will make you laugh, cry and laugh again."
+  },
+  {
+    "title": "The funniest speech",
+    "type": "Keynote",
+    "location": "Place - Ground F",
+    "time": {
+      "start": "15:00",
+      "end": "17:00"
+    },
+    "image": {
+      "thumbnail": "keynote_250x250.jpeg",
+      "detail": ""
+    },
+    "speakerId": 1,
+    "slug": "the-funniest-speech",
+    "description": "This is the funniest speech you will ever hear. It will make you laugh, cry and laugh again."
+  },
+  {
+    "title": "Drinks and music",
+    "type": "Closing",
+    "location": "Place - Ground F",
+    "time": {
+      "start": "17:00",
+      "end": "18:30"
+    },
+    "image": {
+      "thumbnail": "/drinks_250x250.jpeg",
+      "detail": ""
+    }
+  }
+]

@@ -1,0 +1,8 @@
+[
+  {
+    "id": 1,
+    "name": "John Developer",
+    "description": "Lorem ipsum dolor sit amet, etc.",
+    "image": "fallback-avatar.jpg"
+  }
+]
