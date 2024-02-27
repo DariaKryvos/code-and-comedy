@@ -1,14 +1,15 @@
-import './App.scss'
 import { createBrowserRouter, RouterProvider } from 'react-router-dom'
-import HomePage from '../presentation/pages/home/HomePage.tsx'
-import SpeakersPage from '../presentation/pages/speakers/SpeakersPage.tsx'
-import { Workshops } from '../presentation/pages/workshops/workshops.tsx'
-import VenuePage from '../presentation/pages/venue/VenuePage.tsx'
-import RegisterPage from '../presentation/pages/register/RegisterPage.tsx'
-import ProgramItem from '../presentation/pages/ProgramItem/ProgramItem.tsx'
-import Help from '../presentation/pages/help/Help.tsx'
 import Contact from '../presentation/pages/contact/Contact.tsx'
 import FAQPage from '../presentation/pages/faq/FAQPage.tsx'
+import Help from '../presentation/pages/help/Help.tsx'
+import HomePage from '../presentation/pages/home/HomePage.tsx'
+import ProgramItem from '../presentation/pages/ProgramItem/ProgramItem.tsx'
+import RegisterPage from '../presentation/pages/register/RegisterPage.tsx'
+import { SpeakersPage } from '../presentation/pages/speakers/SpeakersPage.tsx'
+import VenuePage from '../presentation/pages/venue/VenuePage.tsx'
+import { WorkshopPage } from '../presentation/pages/workshops/workshop.tsx'
+import { Workshops } from '../presentation/pages/workshops/workshops.tsx'
+import './App.scss'
 
 const router = createBrowserRouter([
   {
@@ -23,6 +24,10 @@ const router = createBrowserRouter([
   {
     path: '/workshops',
     element: <Workshops />,
+  },
+  {
+    path: '/workshop/:slug',
+    element: <WorkshopPage />,
   },
   {
     path: '/venue',
@@ -50,12 +55,10 @@ const router = createBrowserRouter([
   },
 ])
 
-function App() {
-  return (
-    <div className="app-margin">
-      <RouterProvider router={router} />
-    </div>
-  )
-}
+const App = () => (
+  <div className="app-margin">
+    <RouterProvider router={router} />
+  </div>
+)
 
 export default App

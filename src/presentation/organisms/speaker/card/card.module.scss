@@ -1,0 +1,23 @@
+.card {
+  height: 100%;
+  padding: 0;
+
+  > div {
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+  }
+
+  &Image {
+    object-fit: cover;
+    width: 100%;
+  }
+
+  &Body {
+    padding: 1rem 1.5rem 1.25rem;
+  }
+
+  :nth-child(n) &Heading {
+    margin: 0.25rem 0;
+  }
+}

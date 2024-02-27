@@ -1,0 +1,9 @@
+.kpi {
+  display: flex;
+  flex-direction: column;
+
+  &Label {
+    // TODO:LR - convert to variable
+    color: #979797;
+  }
+}

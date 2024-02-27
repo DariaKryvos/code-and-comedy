@@ -21,12 +21,11 @@
     padding: 1rem 1.5rem 1.25rem;
   }
 
-  &Heading {
-    // TODO:LR - figure out how to prevent using !important here
-    margin: 0.25rem 0 !important;
+  :nth-child(n) &Heading {
+    margin: 0.25rem 0;
   }
 
-  &Description {
+  :nth-child(n) &Description {
     margin: 0 0 1rem;
   }
 

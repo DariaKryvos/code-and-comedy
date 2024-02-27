@@ -29,10 +29,10 @@
 }
 
 .app-margin {
-  margin: var(--mobile-page-margin);
+  margin: 0 var(--mobile-page-margin);
 
   @include breakpoint-up(tablet-portrait) {
-    margin: var(--desktop-page-margin);
+    margin: 0 var(--desktop-page-margin);
   }
 }
 
