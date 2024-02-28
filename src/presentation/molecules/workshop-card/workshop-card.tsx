@@ -13,12 +13,8 @@ export const WorkshopCard = (props: WorkshopCardProps) => {
 
   return (
     <Card className={styles.card}>
-      <Link to={`/workshop/${slug}`} state={{ workshop: workshopLinkState }}>
-        <img
-          className={styles.cardImage}
-          src={`./${images.thumbnail}`}
-          height="200"
-        />
+      <Link to={`/workshops/${slug}`} state={{ workshop: workshopLinkState }}>
+        <img className={styles.cardImage} src={images.thumbnail} height="200" />
       </Link>
 
       <div className={styles.cardBody}>
@@ -27,7 +23,7 @@ export const WorkshopCard = (props: WorkshopCardProps) => {
 
           <Heading as="h3" size="3" className={styles.cardHeading}>
             <Link
-              to={`/workshop/${slug}`}
+              to={`/workshops/${slug}`}
               state={{
                 workshop: workshopLinkState,
               }}

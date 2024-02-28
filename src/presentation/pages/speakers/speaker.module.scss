@@ -1,0 +1,7 @@
+.speaker {
+  &Socials {
+    :nth-child(n) &Heading {
+      margin-bottom: 1rem;
+    }
+  }
+}

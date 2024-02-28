@@ -3,7 +3,7 @@ import { getProgram } from '../../../utils/data.ts'
 import { PageLayout } from '../../layouts/page.tsx'
 import ProgramElement from '../../molecules/ProgramElement/ProgramElement.tsx'
 
-const HomePage = () => {
+export const HomePage = () => {
   const programItems = getProgram()
 
   return (
@@ -16,5 +16,3 @@ const HomePage = () => {
     </PageLayout>
   )
 }
-
-export default HomePage

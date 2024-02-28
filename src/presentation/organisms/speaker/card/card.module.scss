@@ -20,4 +20,9 @@
   :nth-child(n) &Heading {
     margin: 0.25rem 0;
   }
+
+  &Link {
+    color: inherit;
+    text-decoration: none;
+  }
 }

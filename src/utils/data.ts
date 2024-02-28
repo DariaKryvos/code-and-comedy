@@ -1,6 +1,8 @@
+import partners from '../data/partners.json'
 import programItems from '../data/program.json'
 import speakers from '../data/speakers.json'
 import workshops from '../data/workshops.json'
+import { Partner } from '../types/partner'
 import { ProgramItem } from '../types/program-item'
 import { Speaker } from '../types/speaker'
 import { Workshop } from '../types/workshop'
@@ -32,3 +34,9 @@ export const getSpeakers = (): Speaker[] => {
 
 export const getSpeakerById = (id: number) =>
   speakers.find((speaker) => speaker.id === id)
+
+export const getPartners = (): Partner[] => {
+  if (!isValidArray<Partner>(partners)) throw new Error('Invalid data format')
+
+  return partners
+}

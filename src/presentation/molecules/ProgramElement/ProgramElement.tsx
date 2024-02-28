@@ -49,6 +49,7 @@ const ProgramElement = (props: ProgramElementProps) => {
               <HostImage imageUrl={speaker.image} altText={speaker.name} />
               <SubLabelAtom size="3">{speaker.name}</SubLabelAtom>
               <div className={styles.infoButtonWrapper}>
+                {/* TODO:LR - convert this to a proper link instead of a button with an onClick handler */}
                 <SolidTextButtonAtom onClicked={() => handleNavigation()}>
                   Read more
                 </SolidTextButtonAtom>

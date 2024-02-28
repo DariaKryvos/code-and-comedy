@@ -3,24 +3,34 @@
     "id": 1,
     "name": "John Developer",
     "description": "Lorizzle dope check out this brizzle amizzle, daahng dawg da bomb elizzle. Nullizzle sapien velizzle, for sure gizzle, suscipit pizzle, gravida vel, stuff. Pellentesque eget tortizzle. Crackalackin eros.",
-    "image": "fallback-avatar.jpg"
+    "image": "/fallback-avatar.jpg",
+    "socials": [
+      {
+        "url": "github.com",
+        "iconName": "GitHub"
+      },
+      {
+        "url": "twitter.com",
+        "iconName": "Twitter"
+      }
+    ]
   },
   {
     "id": 2,
     "name": "John Developer",
     "description": "Lorizzle we gonna chung dolizzle sit amizzle, consectetuer my shizz yo mamma. doggy velit, fo shizzle volutpizzle, boofron ass, gravida vizzle, arcu. Pellentesque check it out tortizzle. Shit erizzle.",
-    "image": "fallback-avatar.jpg"
+    "image": "/fallback-avatar.jpg"
   },
   {
     "id": 3,
     "name": "John Developer",
     "description": "Lorizzle ipsizzle dizzle break yo neck, yall amizzle, daahng dawg adipiscing elit. Go to hizzle sapien velizzle, daahng dawg volutpizzle, suscipit quizzle, gravida vel, crazy. Pellentesque ma nizzle tortor. Sed erizzle.",
-    "image": "fallback-avatar.jpg"
+    "image": "/fallback-avatar.jpg"
   },
   {
     "id": 4,
     "name": "John Developer",
     "description": "Lorem ipsizzle dolor sit phat, daahng dawg that's the shizzle da bomb. I'm in the shizzle sapizzle velizzle, aliquet volutpizzle, ma nizzle quis, tellivizzle vel, arcu. Pellentesque fo shizzle tortor. Pizzle erizzle.",
-    "image": "fallback-avatar.jpg"
+    "image": "/fallback-avatar.jpg"
   }
 ]

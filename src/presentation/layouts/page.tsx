@@ -1,8 +1,8 @@
 import { Container } from '@radix-ui/themes'
 import { ReactNode } from 'react'
 import { PageHeader } from '../atoms/page-header/page-header'
-import FooterOrganism from '../organisms/footer/footer'
 import HeaderOrganism from '../organisms/Header/HeaderOrganism'
+import { Footer } from '../organisms/footer/footer'
 import styles from './page.module.scss'
 
 type PageLayoutProps = {
@@ -25,6 +25,6 @@ export const PageLayout = ({
       {children}
     </Container>
 
-    <FooterOrganism />
+    <Footer />
   </>
 )

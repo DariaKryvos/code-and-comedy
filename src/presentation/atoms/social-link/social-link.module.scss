@@ -1,0 +1,16 @@
+.socialLink {
+  // TODO:LR - convert to variable
+  color: #676767;
+  display: flex;
+  gap: 1rem;
+  text-decoration: none;
+
+  &Icon {
+    svg {
+      // TODO:LR - convert to variable
+      color: #000;
+      height: 1.5rem;
+      width: 1.5rem;
+    }
+  }
+}

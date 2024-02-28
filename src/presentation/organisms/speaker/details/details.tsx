@@ -9,11 +9,7 @@ type SpeakerProps = {
 
 export const Speaker = ({ speaker }: SpeakerProps) => (
   <section className={styles.speakerContainer}>
-    <img
-      src={`../${speaker.image}`}
-      width="200"
-      className={styles.speakerImage}
-    />
+    <img src={speaker.image} width="200" className={styles.speakerImage} />
 
     <div>
       <Heading as="h2" size="7" className={styles.speakerName}>

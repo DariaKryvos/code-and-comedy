@@ -7,6 +7,7 @@ export type ProgramItem = {
   location: string
   time: Time
   image: Images
+  url: string
   slug?: string
   description?: string
   speakerId?: Speaker['id']
