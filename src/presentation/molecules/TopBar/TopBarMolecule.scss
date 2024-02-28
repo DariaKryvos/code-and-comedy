@@ -1,15 +1,21 @@
 .TopBar {
   display: flex;
-  width: 590px;
-  height: 40px;
+  width: 100%;
+  margin: 0 1rem;
   padding: 0px 25px 2px 0px;
   align-items: center;
-  gap: 65px;
-  margin-bottom: 32px;
+  flex-wrap: wrap;
+  justify-content: space-between;
+
+  @include breakpoint-up(tablet-portrait) {
+    flex-wrap: nowrap;
+    gap: 65px;
+  }
 }
 
-.Buttons {
+.TopButtons {
   display: flex;
-  align-items: flex-end;
+  column-gap: 10px;
   gap: 62px;
+  align-items: flex-end;
 }

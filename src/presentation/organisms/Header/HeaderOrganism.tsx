@@ -11,7 +11,9 @@ function HeaderOrganism() {
         <div>
           <BannerMolecule />
         </div>
-        <DividerAtom />
+        <div className="topDivider">
+          <DividerAtom />
+        </div>
       </div>
     </div>
   )

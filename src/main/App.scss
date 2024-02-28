@@ -30,9 +30,8 @@
 
 .app-margin {
   margin: 0;
-
-  @include breakpoint-up(tablet-portrait) {
-    margin: var(--desktop-page-margin);
+  @include breakpoint-up(phone) {
+    margin: 0 var(--desktop-page-margin);
   }
 }
 

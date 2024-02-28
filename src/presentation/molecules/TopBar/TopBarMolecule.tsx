@@ -1,19 +1,21 @@
 import LogoIcon from '../../atoms/LogoIcon/LogoIcon'
 import './TopBarMolecule.scss'
 import TextButtonAtom from '../../atoms/TextButton/TextButtonAtom'
-
+import HamburgerMenu from '../../atoms/HamburgerMenu/HamburgerMenu'
 interface Props {
   buttons: string[]
 }
 
 function TopBarMolecule(props: Props) {
-  const buttons = props.buttons.map((value: string) => (
+  let buttons = props.buttons.map((value: String) => (
     <TextButtonAtom key={value.toString()}>{value}</TextButtonAtom>
   ))
   return (
     <div className="TopBar">
       <LogoIcon />
-      <div className="Buttons">{buttons}</div>
+      {/* <div className="TopButtons">{buttons}</div> */}
+      {/* <HamburgerMenu menuItems={menuItems} /> */}
+      <HamburgerMenu isOpen={false} closeMenu={false} />
     </div>
   )
 }

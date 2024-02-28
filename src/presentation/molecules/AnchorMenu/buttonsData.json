@@ -1,0 +1,22 @@
+[
+  {
+    "label": "Program",
+    "route": "/"
+  },
+  {
+    "label": "Speakers",
+    "route": "/Speakers"
+  },
+  {
+    "label": "Workshops",
+    "route": "/Workshops"
+  },
+  {
+    "label": "Venue",
+    "route": "/Venue"
+  },
+  {
+    "label": "Register",
+    "route": "/Register"
+  }
+]

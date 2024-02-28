@@ -1,2 +1,11 @@
 .header {
 }
+
+.topDivider {
+  display: none;
+  @include breakpoint-up(tablet-portrait) {
+    display: block;
+    margin-top: 5rem;
+    margin-bottom: 1rem;
+  }
+}

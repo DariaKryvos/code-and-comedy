@@ -1,0 +1,58 @@
+.container {
+  display: flex;
+  position: absolute;
+  font-family: 'Inria Sans';
+  top: 20%;
+  padding: 0 2rem;
+}
+
+.date {
+  justify-content: center;
+  text-align: center;
+  font-weight: 700;
+  font-size: 1.25rem;
+  @include breakpoint-up(tablet-portrait) {
+    font-size: 1.5rem;
+    padding-bottom: 1rem;
+  }
+  @include breakpoint-up(tablet-landscape) {
+    font-size: 2rem;
+  }
+  @include breakpoint-up(laptop) {
+    font-size: 3rem;
+  }
+}
+
+.event {
+  text-align: left;
+  font-weight: 700;
+  font-size: 1rem;
+  @include breakpoint-up(tablet-portrait) {
+    font-size: 1.5rem;
+  }
+  @include breakpoint-up(tablet-landscape) {
+    font-size: 2rem;
+  }
+  @include breakpoint-up(laptop) {
+    font-size: 3rem;
+  }
+}
+
+.description {
+  display: none;
+  color: rgb(96, 94, 94);
+  text-align: left;
+  @include breakpoint-up(tablet-portrait) {
+    display: block;
+    font-size: 0.75rem;
+    width: 320px;
+  }
+  @include breakpoint-up(tablet-landscape) {
+    width: 450px;
+    font-size: 1rem;
+  }
+  @include breakpoint-up(laptop) {
+    width: 700px;
+    font-size: 1.5rem;
+  }
+}
