@@ -31,7 +31,7 @@ export const Footer = () => {
               className={styles.footerLogosLink}
             >
               <img
-                src={partner.imageName}
+                src={partner.image}
                 width={partner.name === 'Tobania' ? '75' : '150'}
               />
             </a>

@@ -1,17 +1,17 @@
 [
   {
     "name": "Sopra Steria",
-    "imageName": "/logos/sopra-steria.svg",
+    "image": "/logos/sopra-steria.svg",
     "url": "https://www.soprasteria.com/"
   },
   {
     "name": "Ordina",
-    "imageName": "/logos/ordina.svg",
+    "image": "/logos/ordina.svg",
     "url": "https://www.ordina.com/"
   },
   {
     "name": "Tobania",
-    "imageName": "/logos/tobania.svg",
+    "image": "/logos/tobania.svg",
     "url": "https://www.tobania.be/"
   }
 ]

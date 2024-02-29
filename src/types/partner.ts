@@ -1,5 +1,5 @@
 export type Partner = {
   name: string
-  imageName: string
+  image: string
   url: string
 }
