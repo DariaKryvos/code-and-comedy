@@ -1,0 +1,9 @@
+.text {
+  &Ellipsized {
+    -webkit-box-orient: vertical;
+    display: -webkit-box;
+    max-height: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+}

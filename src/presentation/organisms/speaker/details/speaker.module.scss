@@ -1,0 +1,24 @@
+.speaker {
+  &Container {
+    align-items: center;
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: repeat(1fr 2);
+    justify-content: center;
+    margin: 0 auto 4rem;
+
+    @include breakpoint-up(tablet-portrait) {
+      grid-template-columns: 1fr 2fr;
+      width: 75%;
+    }
+  }
+
+  &Image {
+    border-radius: 0.75rem;
+    justify-self: center;
+  }
+
+  &Name {
+    margin-bottom: 1rem;
+  }
+}

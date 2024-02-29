@@ -5,15 +5,13 @@ import './HeaderOrganism.scss'
 
 function HeaderOrganism() {
   return (
-    <div className="page">
-      <div className="header">
-        <TopBarMolecule buttons={['Upcoming', 'Event Details', 'Previous']} />
-        <div>
-          <BannerMolecule />
-        </div>
-        <DividerAtom />
-      </div>
-    </div>
+    <header className="header">
+      <TopBarMolecule buttons={['Upcoming', 'Event Details', 'Previous']} />
+
+      <BannerMolecule />
+
+      <DividerAtom />
+    </header>
   )
 }
 
