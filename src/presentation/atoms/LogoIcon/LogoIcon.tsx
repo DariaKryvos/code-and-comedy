@@ -1,7 +1,11 @@
 import styles from './LogoIcon.module.scss'
 
 function LogoIcon() {
-  return <p className={styles.logoIcon}>{'code&\ncomedy'}</p>
+  return (
+    <div className={styles.logoIcon}>
+      <img src="SVG/LogoBlack.svg" />
+    </div>
+  )
 }
 
 export default LogoIcon

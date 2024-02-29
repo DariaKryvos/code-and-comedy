@@ -1,9 +1,10 @@
 .logoIcon {
-  color: var(--Text-Color, #000);
-  font-family: 'Inria Sans';
-  font-size: 24px;
-  font-style: normal;
-  font-weight: 700;
-  line-height: 19px;
-  width: 100Px;
+  display: flex;
+  height: 55px;
+  margin-top: 1rem;
+
+  img {
+    width: auto;
+    height: 100%;
+  }
 }

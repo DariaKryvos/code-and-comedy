@@ -59,11 +59,9 @@
   text-decoration: none;
   font-family: 'Inria Sans';
   color: var(--Text-Color, #000);
-}
-.Navlinks a:hover {
-  color: #4c1f82;
-}
 
-.Navlinks .active a {
-  color: #4c1f82;
+  &:hover,
+  &.activeLink {
+    color: #4c1f82;
+  }
 }

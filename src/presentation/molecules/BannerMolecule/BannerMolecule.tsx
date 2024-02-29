@@ -2,15 +2,18 @@ import AnchorMenu from '../AnchorMenu/AnchorMenu'
 import BannerImage from '../../atoms/BannerImage/BannerImage'
 import './BannerMolecule.scss'
 import BannerText from '../../atoms/BannerText/BannerText'
+interface Props {
+  imageUrl: string
+  altText: string
+}
 
-function BannerMolecule() {
+export const BannerMolecule = (props: Props) => {
+  const { imageUrl, altText } = props
   return (
     <div className="Banner">
-      <BannerImage imageUrl={''} altText={''} />
+      <BannerImage imageUrl={imageUrl} altText={altText} />
       <BannerText />
-      <AnchorMenu />
+      <AnchorMenu isOpen={false} />
     </div>
   )
 }
-
-export default BannerMolecule

@@ -1,6 +1,6 @@
-import { Container } from '@radix-ui/themes'
+import { Container, Heading, Text } from '@radix-ui/themes'
 import styles from './BannerText.module.scss'
-import textData from './BanneTextData.json'
+import textData from './BannerTextData.json'
 
 interface BannerTextData {
   date: string
@@ -9,17 +9,19 @@ interface BannerTextData {
 }
 
 export default function BannerText() {
-  const text: BannerTextData[] = textData
+  const text: BannerTextData = textData
 
   return (
-    <div className={styles.container}>
-      {text.map((value) => (
-        <Container>
-          <div className={styles.date}>{value.date}</div>
-          <div className={styles.event}>{value.event}</div>
-          <div className={styles.description}>{value.description}</div>
-        </Container>
-      ))}
+    <div className={[styles.container, styles.bannerText].join(' ')}>
+      <Container>
+        <Heading className={styles.bannerTextHeading}>
+          <span className={styles.bannerTextHeadingDate}>{text.date}</span>
+          <span className={styles.bannerTextHeadingEvent}>{text.event}</span>
+        </Heading>
+        <Text className={styles.bannerTextHeadingDescription} weight="regular">
+          {text.description}
+        </Text>
+      </Container>
     </div>
   )
 }

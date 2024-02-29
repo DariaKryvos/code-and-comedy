@@ -5,18 +5,18 @@
   },
   {
     "label": "Speakers",
-    "route": "/Speakers"
+    "route": "/speakers"
   },
   {
     "label": "Workshops",
-    "route": "/Workshops"
+    "route": "/workshops"
   },
   {
     "label": "Venue",
-    "route": "/Venue"
+    "route": "/venue"
   },
   {
     "label": "Register",
-    "route": "/Register"
+    "route": "/register"
   }
 ]

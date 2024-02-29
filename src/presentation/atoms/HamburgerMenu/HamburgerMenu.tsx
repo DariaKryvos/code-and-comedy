@@ -4,26 +4,28 @@ import { Button } from '@radix-ui/themes'
 import AnchorMenu from '../../molecules/AnchorMenu/AnchorMenu'
 import { useMediaQuery } from '@uidotdev/usehooks'
 import styles from './HamburgerMenu.module.scss'
+import { useNavigate } from 'react-router-dom'
 
-export default function HamburgerMenu() {
+export const HamburgerMenu = () => {
   const [isOpen, setIsOpen] = useState(false)
   const openRef = useRef<HTMLButtonElement>(null)
+  const navigate = useNavigate()
 
-  const toggleMenu = (): void => {
+  const toggleMenu = () => {
     setIsOpen(!isOpen)
   }
 
-  const closeMenu = (): void => {
+  const closeMenu = () => {
     setIsOpen(false)
   }
 
   useEffect(() => {
-    const handleClickOutside = (event: MouseEvent): void => {
+    const handleClickOutside = (event: MouseEvent) => {
       const linkClicked = (event.target as HTMLElement).closest('a')
       if (linkClicked) {
         const href = linkClicked.getAttribute('href')
         if (href) {
-          window.location.href = href
+          navigate(href)
         }
       } else {
         if (
@@ -40,7 +42,7 @@ export default function HamburgerMenu() {
     return () => {
       document.removeEventListener('mousedown', handleClickOutside)
     }
-  }, [])
+  }, [navigate])
 
   const isSmallDevice = useMediaQuery('only screen and (max-width : 767px)')
 
@@ -49,29 +51,21 @@ export default function HamburgerMenu() {
       <div className={styles.HamburgerMenu}>
         {isSmallDevice && (
           <div
-            className={`${styles.HamburgrMunuButton} ${isSmallDevice ? 'active' : ''}`}
+            className={`${styles.HamburgerMenuButton} ${isSmallDevice ? 'active' : ''}`}
           >
-            {isOpen ? (
-              <Button
-                size="4"
-                variant="soft"
-                className={`${styles.HamburgerMenu} ${isOpen ? styles.open : ''}`}
-                onClick={toggleMenu}
-                ref={openRef}
-              >
+            <Button
+              size="4"
+              variant="soft"
+              className={`${styles.HamburgerMenu} ${isOpen ? styles.open : ''}`}
+              onClick={toggleMenu}
+              ref={openRef}
+            >
+              {isOpen ? (
                 <Cross1Icon width="1.25rem" height="1.25rem" />
-              </Button>
-            ) : (
-              <Button
-                size="4"
-                variant="soft"
-                className={styles.HamburgerMenu}
-                onClick={toggleMenu}
-                ref={openRef}
-              >
+              ) : (
                 <HamburgerMenuIcon width="1.25rem" height="1.25rem" />
-              </Button>
-            )}
+              )}
+            </Button>
           </div>
         )}
       </div>
