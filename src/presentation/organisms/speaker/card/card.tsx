@@ -1,7 +1,7 @@
 import { Card, Heading } from '@radix-ui/themes'
 import { Link } from 'react-router-dom'
-import { Speaker } from '../../../../types/speaker'
-import { Text } from '../../../atoms/text/text.tsx'
+import { Text } from '~/presentation/atoms/text/text'
+import { Speaker } from '~/types/speaker'
 import styles from './card.module.scss'
 
 type SpeakerCardProps = {

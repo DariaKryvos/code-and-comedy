@@ -1,9 +1,9 @@
-import { useLocation } from 'react-router-dom'
-import { PageLayout } from '../../layouts/page'
-import { type Speaker as SpeakerType } from '../../../types/speaker'
-import { Speaker } from '../../organisms/speaker/details/details'
 import { Flex, Heading } from '@radix-ui/themes'
-import { SocialLink } from '../../atoms/social-link/social-link'
+import { useLocation } from 'react-router-dom'
+import { SocialLink } from '~/presentation/atoms/social-link/social-link'
+import { PageLayout } from '~/presentation/layouts/page'
+import { Speaker } from '~/presentation/organisms/speaker/details/details'
+import { type Speaker as SpeakerType } from '~/types/speaker'
 import styles from './speaker.module.scss'
 
 export const SpeakerPage = () => {

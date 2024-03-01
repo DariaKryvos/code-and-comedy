@@ -1,11 +1,10 @@
 import { useLocation } from 'react-router-dom'
-import { ProgramItem as ProgramItemType } from '../../../types/program-item.js'
-import { getSpeakerById } from '../../../utils/data.js'
-import { PageLayout } from '../../layouts/page.js'
-import { Speaker } from '../../organisms/speaker/details/details.js'
-import { WorkshopDetailCard } from '../../organisms/workshop/detail-card/detail-card.js'
-import { WorkshopDetails } from '../../organisms/workshop/details/details.js'
-// import { WorkshopPrerequisites } from '../../organisms/workshop/prerequisite/prerequisites.js'
+import { PageLayout } from '~/presentation/layouts/page'
+import { Speaker } from '~/presentation/organisms/speaker/details/details'
+import { WorkshopDetailCard } from '~/presentation/organisms/workshop/detail-card/detail-card'
+import { WorkshopDetails } from '~/presentation/organisms/workshop/details/details'
+import { ProgramItem as ProgramItemType } from '~/types/program-item'
+import { getSpeakerById } from '~/utils/data'
 
 export const ProgramItemPage = () => {
   const location = useLocation()

@@ -1,5 +1,5 @@
 import { Container, Grid, Heading } from '@radix-ui/themes'
-import { Workshop } from '../../../../types/workshop'
+import { Workshop } from '~/types/workshop'
 import { WorkshopPrerequisite } from './prerequisite'
 import styles from './prerequisites.module.scss'
 

@@ -1,4 +1,4 @@
-import { Text } from '../../atoms/text/text.tsx'
+import { Text } from '~/presentation/atoms/text/text.tsx'
 import styles from './kpi-label.module.scss'
 
 type KpiLabelProps = {

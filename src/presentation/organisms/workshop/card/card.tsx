@@ -1,9 +1,9 @@
 import { Card, Heading } from '@radix-ui/themes'
 import { Link } from 'react-router-dom'
-import { Workshop } from '../../../types/workshop'
-import { TimeBadge } from '../../atoms/time-badge/time-badge'
-import styles from './workshop-card.module.scss'
-import { Text } from '../../atoms/text/text'
+import { Text } from '~/presentation/atoms/text/text'
+import { TimeBadge } from '~/presentation/atoms/time-badge/time-badge'
+import { Workshop } from '~/types/workshop'
+import styles from './card.module.scss'
 
 type WorkshopCardProps = Workshop
 

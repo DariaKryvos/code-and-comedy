@@ -1,6 +1,6 @@
 import TopBarMolecule from '../../molecules/TopBar/TopBarMolecule'
 import BannerMolecule from '../../molecules/BannerMolecule/BannerMolecule'
-import DividerAtom from '../../atoms/Divider/DividerAtom'
+import { Divider } from '../../atoms/divider/divider'
 import './HeaderOrganism.scss'
 
 function HeaderOrganism() {
@@ -10,7 +10,7 @@ function HeaderOrganism() {
 
       <BannerMolecule />
 
-      <DividerAtom />
+      <Divider />
     </header>
   )
 }

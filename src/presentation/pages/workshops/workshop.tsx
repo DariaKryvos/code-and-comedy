@@ -1,11 +1,11 @@
 import { useLocation } from 'react-router-dom'
-import { Workshop } from '../../../types/workshop'
-import { getSpeakerById } from '../../../utils/data'
-import { PageLayout } from '../../layouts/page'
-import { Speaker } from '../../organisms/speaker/details/details'
-import { WorkshopDetailCard } from '../../organisms/workshop/detail-card/detail-card'
-import { WorkshopDetails } from '../../organisms/workshop/details/details'
-import { WorkshopPrerequisites } from '../../organisms/workshop/prerequisite/prerequisites'
+import { PageLayout } from '~/presentation/layouts/page'
+import { Speaker } from '~/presentation/organisms/speaker/details/details'
+import { WorkshopDetailCard } from '~/presentation/organisms/workshop/detail-card/detail-card'
+import { WorkshopDetails } from '~/presentation/organisms/workshop/details/details'
+import { WorkshopPrerequisites } from '~/presentation/organisms/workshop/prerequisite/prerequisites'
+import { Workshop } from '~/types/workshop'
+import { getSpeakerById } from '~/utils/data'
 
 export const WorkshopPage = () => {
   const location = useLocation()

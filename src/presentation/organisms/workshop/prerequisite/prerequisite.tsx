@@ -1,5 +1,5 @@
 import { Heading } from '@radix-ui/themes'
-import { Text } from '../../../atoms/text/text.tsx'
+import { Text } from '~/presentation/atoms/text/text'
 import styles from './prerequisite.module.scss'
 
 type WorkshopPrerequisiteProps = {

@@ -1,6 +1,6 @@
 import { Box, Flex, Separator } from '@radix-ui/themes'
-import { getPartners } from '../../../utils/data.ts'
-import { Text } from '../../atoms/text/text.tsx'
+import { getPartners } from '~/utils/data'
+import { Text } from '~/presentation/atoms/text/text'
 import styles from './footer.module.scss'
 
 export const Footer = () => {

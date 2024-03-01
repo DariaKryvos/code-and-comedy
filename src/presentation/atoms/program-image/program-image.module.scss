@@ -1,0 +1,12 @@
+.container {
+  height: 100%;
+  width: 100%;
+  display: flex;
+}
+
+.image {
+  width: 220px;
+  object-fit: cover;
+  border-top-right-radius: 0.75rem;
+  border-bottom-right-radius: 0.75rem;
+}

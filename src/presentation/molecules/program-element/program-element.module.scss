@@ -1,0 +1,41 @@
+$sidePadding: 1.4rem;
+
+.programElement {
+  align-items: flex-start;
+  background-color: #f5f5f5;
+  border-radius: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 100%;
+
+  @include breakpoint-up(tablet-portrait) {
+    align-items: center;
+    flex-direction: row;
+    padding-left: 1.3rem;
+  }
+
+  &Information {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    justify-content: flex-start;
+    padding: 1rem 1.5rem;
+    width: 100%;
+  }
+
+  &Image {
+    display: none;
+
+    @include breakpoint-up(tablet-portrait) {
+      display: block;
+    }
+  }
+}
+
+.speaker {
+  &Information {
+    width: 100%;
+    gap: 1.4rem;
+  }
+}

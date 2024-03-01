@@ -1,6 +1,6 @@
 import { Container, Heading } from '@radix-ui/themes'
-import { Workshop } from '../../../../types/workshop'
-import { Text } from '../../../atoms/text/text.tsx'
+import { Text } from '~/presentation/atoms/text/text'
+import { Workshop } from '~/types/workshop'
 import styles from './details.module.scss'
 
 type WorkshopDetailsProps = {

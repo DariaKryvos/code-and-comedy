@@ -1,4 +1,4 @@
-import { Time } from '../types/common'
+import { Time } from '~/types/common'
 
 export const calculateWorkshopDuration = ({ start, end }: Time) => {
   const startDate = new Date(start)

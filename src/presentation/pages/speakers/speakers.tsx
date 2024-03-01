@@ -1,8 +1,8 @@
 import { Container } from '@radix-ui/themes'
-import { getSpeakers } from '../../../utils/data'
-import { PageLayout } from '../../layouts/page'
-import { SpeakerCard } from '../../organisms/speaker/card/card'
-import styles from './../speakers/speakers.module.scss'
+import { PageLayout } from '~/presentation/layouts/page'
+import { SpeakerCard } from '~/presentation/organisms/speaker/card/card'
+import { getSpeakers } from '~/utils/data'
+import styles from '../speakers/speakers.module.scss'
 
 export const SpeakersPage = () => {
   const speakers = getSpeakers()
