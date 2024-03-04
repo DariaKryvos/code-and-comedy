@@ -1,50 +1,18 @@
-import AnchorMenuMolecule from '../AnchorMenu/AnchorMenuMolecule'
+import AnchorMenu from '../AnchorMenu/AnchorMenu'
+import BannerImage from '../../atoms/BannerImage/BannerImage'
 import './BannerMolecule.scss'
-import { useNavigate } from 'react-router-dom'
+import BannerText from '../../atoms/BannerText/BannerText'
+interface Props {
+  imageUrl: string
+  altText: string
+}
 
-function BannerMolecule() {
-  const navigate = useNavigate()
-
+export const BannerMolecule = (props: Props) => {
   return (
     <div className="Banner">
-      <img src="src/assets/img/Microphone.png" alt="Banner" />
-
-      <AnchorMenuMolecule
-        buttons={[
-          {
-            label: 'Program',
-            onClicked: () => {
-              navigate('/')
-            },
-          },
-          {
-            label: 'Speakers',
-            onClicked: () => {
-              navigate('/Speakers')
-            },
-          },
-          {
-            label: 'Workshops',
-            onClicked: () => {
-              navigate('/Workshops')
-            },
-          },
-          {
-            label: 'Venue',
-            onClicked: () => {
-              navigate('/Venue')
-            },
-          },
-          {
-            label: 'Register',
-            onClicked: () => {
-              navigate('/Register')
-            },
-          },
-        ]}
-      />
+      <BannerImage imageUrl={props.imageUrl} altText={props.altText} />
+      <BannerText />
+      <AnchorMenu isOpen={false} />
     </div>
   )
 }
-
-export default BannerMolecule
