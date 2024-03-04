@@ -5,4 +5,10 @@
   &Separator {
     margin: 4rem 0;
   }
+
+  &Logos {
+    &Link {
+      display: flex;
+    }
+  }
 }

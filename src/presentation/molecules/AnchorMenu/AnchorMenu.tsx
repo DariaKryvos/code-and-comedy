@@ -1,5 +1,5 @@
 import styles from './AnchorMenu.module.scss'
-import { useNavigate, NavLink } from 'react-router-dom'
+import { NavLink } from 'react-router-dom'
 import buttonsData from './buttonsData.json'
 
 interface ButtonData {
@@ -13,7 +13,6 @@ type AnchorMenuProps = {
 
 export default function AnchorMenu(props: AnchorMenuProps) {
   const buttons: ButtonData[] = buttonsData
-  const navigate = useNavigate()
 
   return (
     <div

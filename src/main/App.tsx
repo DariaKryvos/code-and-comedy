@@ -1,11 +1,8 @@
 import { createBrowserRouter, RouterProvider } from 'react-router-dom'
-import Contact from '../presentation/pages/contact/Contact.tsx'
-import FAQPage from '../presentation/pages/faq/FAQPage.tsx'
-import Help from '../presentation/pages/help/Help.tsx'
-import HomePage from '../presentation/pages/home/HomePage.tsx'
-import ProgramItem from '../presentation/pages/ProgramItem/ProgramItem.tsx'
-import RegisterPage from '../presentation/pages/register/RegisterPage.tsx'
-import { SpeakersPage } from '../presentation/pages/speakers/SpeakersPage.tsx'
+import { HomePage } from '../presentation/pages/home/HomePage.tsx'
+import { ProgramItemPage } from '../presentation/pages/program-item/program-item.tsx'
+import { SpeakerPage } from '../presentation/pages/speakers/speaker.tsx'
+import { SpeakersPage } from '../presentation/pages/speakers/speakers.tsx'
 import VenuePage from '../presentation/pages/venue/VenuePage.tsx'
 import { WorkshopPage } from '../presentation/pages/workshops/workshop.tsx'
 import { Workshops } from '../presentation/pages/workshops/workshops.tsx'
@@ -18,40 +15,28 @@ const router = createBrowserRouter([
     errorElement: <HomePage />,
   },
   {
+    path: '/program/:slug',
+    element: <ProgramItemPage />,
+  },
+  {
     path: '/speakers',
     element: <SpeakersPage />,
+  },
+  {
+    path: '/speakers/:name',
+    element: <SpeakerPage />,
   },
   {
     path: '/workshops',
     element: <Workshops />,
   },
   {
-    path: '/workshop/:slug',
+    path: '/workshops/:slug',
     element: <WorkshopPage />,
   },
   {
     path: '/venue',
     element: <VenuePage />,
-  },
-  {
-    path: '/register',
-    element: <RegisterPage />,
-  },
-  {
-    path: '/help',
-    element: <Help />,
-  },
-  {
-    path: '/contact',
-    element: <Contact />,
-  },
-  {
-    path: '/faq',
-    element: <FAQPage />,
-  },
-  {
-    path: '/program/:slug',
-    element: <ProgramItem />,
   },
 ])
 

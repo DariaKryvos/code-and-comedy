@@ -2,7 +2,7 @@
   {
     "id": 1,
     "images": {
-      "thumbnail": "keynote_250x250.jpeg",
+      "thumbnail": "/keynote_250x250.jpeg",
       "detail": ""
     },
     "time": {
@@ -24,7 +24,7 @@
   {
     "id": 2,
     "images": {
-      "thumbnail": "comedian_250x250.jpg",
+      "thumbnail": "/comedian_250x250.jpg",
       "detail": ""
     },
     "time": {
@@ -46,7 +46,7 @@
   {
     "id": 3,
     "images": {
-      "thumbnail": "comedian_2_250x250.jpg",
+      "thumbnail": "/comedian_2_250x250.jpg",
       "detail": ""
     },
     "time": {
@@ -68,7 +68,7 @@
   {
     "id": 4,
     "images": {
-      "thumbnail": "comedian_250x250.jpg",
+      "thumbnail": "/comedian_250x250.jpg",
       "detail": ""
     },
     "time": {
@@ -90,7 +90,7 @@
   {
     "id": 5,
     "images": {
-      "thumbnail": "keynote_250x250.jpeg",
+      "thumbnail": "/keynote_250x250.jpeg",
       "detail": ""
     },
     "time": {
@@ -112,7 +112,7 @@
   {
     "id": 6,
     "images": {
-      "thumbnail": "drinks_250x250.jpeg",
+      "thumbnail": "/drinks_250x250.jpeg",
       "detail": ""
     },
     "time": {

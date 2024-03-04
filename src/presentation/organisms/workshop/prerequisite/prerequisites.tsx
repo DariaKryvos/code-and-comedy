@@ -30,10 +30,7 @@ export const WorkshopPrerequisites = ({
       </ol>
 
       {image && (
-        <img
-          src={`../${image}`}
-          className={styles.workshopPrerequisitesImage}
-        />
+        <img src={image} className={styles.workshopPrerequisitesImage} />
       )}
     </Grid>
   </Container>

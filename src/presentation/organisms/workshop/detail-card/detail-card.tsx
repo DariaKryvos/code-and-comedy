@@ -6,9 +6,10 @@ import { getWorkshopDurationLabel } from '../../../../utils/workshops'
 import { KpiLabel } from '../../../atoms/kpi-label/kpi-label'
 import { Text } from '../../../atoms/text/text.tsx'
 import styles from './detail-card.module.scss'
+import { ProgramItem } from '../../../../types/program-item.ts'
 
 type WorkshopDetailCardProps = {
-  workshop: Workshop
+  workshop: Workshop | ProgramItem
   speaker?: Speaker
 }
 
