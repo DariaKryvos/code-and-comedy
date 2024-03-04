@@ -4,7 +4,7 @@ function RegisterPage() {
   return (
     <div>
       <header>
-        <HeaderOrganism />
+        <HeaderOrganism imageUrl={'Microphone02.jpg'} altText="Banner" />
       </header>
       <div>Register</div>
     </div>
