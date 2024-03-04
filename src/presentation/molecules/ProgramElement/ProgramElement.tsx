@@ -1,19 +1,25 @@
-import LabelAtom from '../../atoms/Label/Label'
-import SubLabelAtom from '../../atoms/SubLabel/SubLabel'
-import styles from './ProgramElement.module.scss'
-import ProgramImage from '../../atoms/ProgramImage/ProgramImage.tsx'
-import HostImage from '../../atoms/HostImage/HostImage.tsx'
 import { Badge } from '@radix-ui/themes'
-import DividerAtom from '../../atoms/Divider/DividerAtom.tsx'
 import { useNavigate } from 'react-router-dom'
+import { ProgramItem } from '../../../types/program-item.ts'
+import { getSpeakerById } from '../../../utils/data.ts'
+import DividerAtom from '../../atoms/Divider/DividerAtom.tsx'
+import HostImage from '../../atoms/HostImage/HostImage.tsx'
+import LabelAtom from '../../atoms/Label/Label'
+import ProgramImage from '../../atoms/ProgramImage/ProgramImage.tsx'
 import SolidTextButtonAtom from '../../atoms/SolidTextButton/SolidTextButtonAtom.tsx'
-import IProgramItem from '../../../interface/IProgramItem.tsx'
+import SubLabelAtom from '../../atoms/SubLabel/SubLabel'
+import { TimeBadge } from '../../atoms/time-badge/time-badge.tsx'
+import styles from './ProgramElement.module.scss'
 
-function ProgramElement(props: IProgramItem) {
-  const { title, type, location, time, programImage, slug, host } = props
+type ProgramElementProps = ProgramItem
+
+const ProgramElement = (props: ProgramElementProps) => {
+  const { title, type, location, time, image, slug, speakerId } = props
+  const speaker = (speakerId && getSpeakerById(speakerId)) ?? undefined
+
   const navigate = useNavigate()
 
-  function handleNavigation() {
+  const handleNavigation = () => {
     if (slug) {
       navigate('/program/' + slug, { state: { program: props } })
     }
@@ -21,9 +27,7 @@ function ProgramElement(props: IProgramItem) {
 
   return (
     <div className={styles.programElement}>
-      <Badge size="2" variant="soft" radius="small" color="gray">
-        <span className={styles.time}>{time}</span>
-      </Badge>
+      <TimeBadge time={time} />
 
       <div className={styles.info}>
         <div>
@@ -38,12 +42,12 @@ function ProgramElement(props: IProgramItem) {
           <SubLabelAtom>{location}</SubLabelAtom>
         </div>
 
-        {host && (
+        {speaker && (
           <div className={styles.hostWrapper}>
             <DividerAtom />
             <div className={styles.hostInfo}>
-              <HostImage imageUrl={host.image} altText={host.name} />
-              <SubLabelAtom size="3">{host.name}</SubLabelAtom>
+              <HostImage imageUrl={speaker.image} altText={speaker.name} />
+              <SubLabelAtom size="3">{speaker.name}</SubLabelAtom>
               <div className={styles.infoButtonWrapper}>
                 <SolidTextButtonAtom onClicked={() => handleNavigation()}>
                   Read more
@@ -55,7 +59,7 @@ function ProgramElement(props: IProgramItem) {
       </div>
 
       <div className={styles.programImageWrapper}>
-        <ProgramImage imageUrl={programImage} altText={title} />
+        <ProgramImage imageUrl={image.thumbnail} altText={title} />
       </div>
     </div>
   )

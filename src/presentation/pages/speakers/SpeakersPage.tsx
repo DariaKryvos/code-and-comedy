@@ -1,14 +1,25 @@
-import HeaderOrganism from '../../organisms/Header/HeaderOrganism'
+import { Container } from '@radix-ui/themes'
+import { getSpeakers } from '../../../utils/data'
+import { PageLayout } from '../../layouts/page'
+import { SpeakerCard } from '../../organisms/speaker/card/card'
+import styles from './../speakers/speakers.module.scss'
 
-function SpeakersPage() {
+export const SpeakersPage = () => {
+  const speakers = getSpeakers()
+
   return (
-    <div>
-      <header>
-        <HeaderOrganism imageUrl={'Microphone02.jpg'} altText="Banner" />
-      </header>
-      <div>Speakers</div>
-    </div>
+    <PageLayout pageTitle="Speakers">
+      <section>
+        <Container size="4">
+          <ol className={styles.grid}>
+            {speakers.map((speaker, index) => (
+              <li key={index} className={styles.gridItem}>
+                <SpeakerCard speaker={speaker} />
+              </li>
+            ))}
+          </ol>
+        </Container>
+      </section>
+    </PageLayout>
   )
 }
-
-export default SpeakersPage

@@ -1,0 +1,21 @@
+.workshopPrerequisites {
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+
+  :nth-child(n) &Heading {
+    margin-bottom: 2rem;
+  }
+
+  &List {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  &Image {
+    border-radius: 0.75rem;
+    object-fit: cover;
+    width: 100%;
+  }
+}

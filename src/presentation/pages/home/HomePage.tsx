@@ -1,16 +1,19 @@
-import ProgramOrganism from '../../organisms/Program/ProgramOrganism.tsx'
-import HeaderOrganism from '../../organisms/Header/HeaderOrganism.tsx'
-import FooterOrganism from '../../organisms/Footer/FooterOrganism.tsx'
+import { Flex } from '@radix-ui/themes'
+import { getProgram } from '../../../utils/data.ts'
+import { PageLayout } from '../../layouts/page.tsx'
+import ProgramElement from '../../molecules/ProgramElement/ProgramElement.tsx'
 
-function HomePage() {
+const HomePage = () => {
+  const programItems = getProgram()
+
   return (
-    <div>
-      <header>
-        <HeaderOrganism imageUrl={'Microphone02.jpg'} altText="Banner" />
-      </header>
-      <ProgramOrganism />
-      <FooterOrganism />
-    </div>
+    <PageLayout pageTitle="Program">
+      <Flex direction="column" gap="4">
+        {programItems.map((programItem, index) => (
+          <ProgramElement key={index} {...programItem} />
+        ))}
+      </Flex>
+    </PageLayout>
   )
 }
 

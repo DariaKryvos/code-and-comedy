@@ -1,0 +1,5 @@
+.time {
+  @include breakpoint-up(tablet-portrait) {
+    font-weight: bold;
+  }
+}

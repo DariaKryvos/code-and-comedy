@@ -1,0 +1,15 @@
+.workshopPrerequisites {
+  &List {
+    &Item {
+      margin-bottom: 2rem;
+
+      @include breakpoint-up(tablet-portrait) {
+        margin-bottom: 4rem;
+      }
+
+      :nth-child(n) &Heading {
+        margin-bottom: 1rem;
+      }
+    }
+  }
+}
