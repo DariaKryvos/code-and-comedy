@@ -6,7 +6,7 @@ function HomePage() {
   return (
     <div>
       <header>
-        <HeaderOrganism />
+        <HeaderOrganism imageUrl={'Microphone02.jpg'} altText="Banner" />
       </header>
       <ProgramOrganism />
       <FooterOrganism />

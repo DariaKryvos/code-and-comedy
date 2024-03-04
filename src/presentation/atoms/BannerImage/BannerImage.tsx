@@ -8,9 +8,9 @@ export default function BannerImage(props: Props) {
     <div>
       <img
         loading="eager"
-        src="Microphone02.jpg"
-        alt="Banner"
-        style={{ width: '100%' }}
+        src={props.imageUrl}
+        alt={props.altText}
+        width="100%"
       />
     </div>
   )

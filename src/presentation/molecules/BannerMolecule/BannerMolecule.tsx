@@ -8,10 +8,9 @@ interface Props {
 }
 
 export const BannerMolecule = (props: Props) => {
-  const { imageUrl, altText } = props
   return (
     <div className="Banner">
-      <BannerImage imageUrl={imageUrl} altText={altText} />
+      <BannerImage imageUrl={props.imageUrl} altText={props.altText} />
       <BannerText />
       <AnchorMenu isOpen={false} />
     </div>

@@ -4,7 +4,7 @@ function VenuePage() {
   return (
     <div>
       <header>
-        <HeaderOrganism />
+        <HeaderOrganism imageUrl={'Microphone02.jpg'} altText="Banner" />
       </header>
       <div>Venue</div>
     </div>

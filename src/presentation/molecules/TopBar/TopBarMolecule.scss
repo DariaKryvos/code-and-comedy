@@ -9,6 +9,6 @@
 
   @include breakpoint-up(tablet-portrait) {
     flex-wrap: nowrap;
-    gap: 65px;
+    gap: 4rem;
   }
 }

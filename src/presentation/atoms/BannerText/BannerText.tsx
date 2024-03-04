@@ -12,7 +12,7 @@ export default function BannerText() {
   const text: BannerTextData = textData
 
   return (
-    <div className={[styles.container, styles.bannerText].join(' ')}>
+    <div className={styles.bannerText}>
       <Container>
         <Heading className={styles.bannerTextHeading}>
           <span className={styles.bannerTextHeadingDate}>{text.date}</span>

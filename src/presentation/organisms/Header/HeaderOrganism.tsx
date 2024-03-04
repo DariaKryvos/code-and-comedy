@@ -9,13 +9,12 @@ interface Props {
 }
 
 function HeaderOrganism(props: Props) {
-  const { imageUrl, altText } = props
   return (
     <div className="page">
       <div className="header">
-        <TopBarMolecule buttons={['Upcoming', 'Event Details', 'Previous']} />
+        <TopBarMolecule />
         <div>
-          <BannerMolecule imageUrl={imageUrl} altText={altText} />
+          <BannerMolecule imageUrl={props.imageUrl} altText={props.altText} />
         </div>
         <div className="topDivider">
           <DividerAtom />
