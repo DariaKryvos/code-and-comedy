@@ -7,8 +7,8 @@ import { ProgramItem as ProgramItemType } from '~/types/program-item'
 import { getSpeakerById } from '~/utils/data'
 
 export const ProgramItemPage = () => {
-  const location = useLocation()
-  const program: ProgramItemType = location.state.program
+  const { state } = useLocation()
+  const program: ProgramItemType = state.program
   const speaker = program.speakerId
     ? getSpeakerById(program.speakerId)
     : undefined

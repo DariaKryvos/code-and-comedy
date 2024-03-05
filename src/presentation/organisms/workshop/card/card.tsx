@@ -10,6 +10,7 @@ type WorkshopCardProps = Workshop
 export const WorkshopCard = (props: WorkshopCardProps) => {
   const { images, time, title, description, slug, url } = props
   const workshopLinkState = props
+  console.log('WorkshopCard ~ workshopLinkState:', workshopLinkState)
 
   return (
     <Card className={styles.card}>

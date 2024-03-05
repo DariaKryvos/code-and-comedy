@@ -1,0 +1,64 @@
+.bannerText {
+  display: flex;
+  position: absolute;
+  top: 20%;
+  padding: 0 2rem;
+  & &Heading {
+    display: flex;
+    flex-direction: column;
+    &Date {
+      text-align: center;
+      font-weight: 700;
+      font-size: 1.25rem;
+      font-family: 'Inria Sans';
+
+      @include breakpoint-up(tablet-portrait) {
+        font-size: 1.75rem;
+        padding-bottom: 1rem;
+      }
+      @include breakpoint-up(tablet-landscape) {
+        padding-bottom: 3rem;
+        font-size: 2rem;
+      }
+      @include breakpoint-up(laptop) {
+        padding-bottom: 3rem;
+        font-size: 3rem;
+      }
+    }
+    &Event {
+      text-align: left;
+      font-weight: 700;
+      font-size: 1rem;
+      font-family: 'Inria Sans';
+      @include breakpoint-up(tablet-portrait) {
+        font-size: 1.75rem;
+      }
+      @include breakpoint-up(tablet-landscape) {
+        font-size: 2rem;
+      }
+      @include breakpoint-up(laptop) {
+        padding-bottom: 1rem;
+        font-size: 3rem;
+      }
+    }
+    &Description {
+      display: none;
+      color: rgb(96, 94, 94);
+      text-align: left;
+      font-family: 'Inria Sans';
+      @include breakpoint-up(tablet-portrait) {
+        display: block;
+        font-size: 0.75rem;
+        width: 320px;
+      }
+      @include breakpoint-up(tablet-landscape) {
+        width: 450px;
+        font-size: 1rem;
+      }
+      @include breakpoint-up(laptop) {
+        width: 700px;
+        font-size: 1.5rem;
+      }
+    }
+  }
+}

@@ -1,17 +1,26 @@
-import TopBarMolecule from '../../molecules/TopBar/TopBarMolecule'
-import BannerMolecule from '../../molecules/BannerMolecule/BannerMolecule'
-import { Divider } from '../../atoms/divider/divider'
+import { Divider } from '~/presentation/atoms/divider/divider'
+import { BannerMolecule } from '~/presentation/molecules/BannerMolecule/BannerMolecule'
+import { TopBarMolecule } from '~/presentation/molecules/TopBar/TopBarMolecule'
 import './HeaderOrganism.scss'
 
-function HeaderOrganism() {
+interface Props {
+  imageUrl: string
+  altText: string
+}
+
+function HeaderOrganism(props: Props) {
   return (
-    <header className="header">
-      <TopBarMolecule buttons={['Upcoming', 'Event Details', 'Previous']} />
-
-      <BannerMolecule />
-
-      <Divider />
-    </header>
+    <div className="page">
+      <div className="header">
+        <TopBarMolecule />
+        <div>
+          <BannerMolecule imageUrl={props.imageUrl} altText={props.altText} />
+        </div>
+        <div className="topDivider">
+          <Divider />
+        </div>
+      </div>
+    </div>
   )
 }
 
