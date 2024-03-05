@@ -15,27 +15,27 @@ const router = createBrowserRouter([
     errorElement: <HomePage />,
   },
   {
-    path: '/program/:slug',
+    path: 'program/:slug',
     element: <ProgramItemPage />,
   },
   {
-    path: '/speakers',
+    path: 'speakers',
     element: <SpeakersPage />,
   },
   {
-    path: '/speakers/:name',
+    path: 'speakers/:name',
     element: <SpeakerPage />,
   },
   {
-    path: '/workshops',
+    path: 'workshops',
     element: <Workshops />,
   },
   {
-    path: '/workshops/:slug',
+    path: 'workshops/:slug',
     element: <WorkshopPage />,
   },
   {
-    path: '/venue',
+    path: 'venue',
     element: <VenuePage />,
   },
 ])

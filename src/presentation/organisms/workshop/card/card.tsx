@@ -1,5 +1,5 @@
 import { Card, Heading } from '@radix-ui/themes'
-import { Link } from 'react-router-dom'
+import { useNavigate } from 'react-router-dom'
 import { Text } from '~/presentation/atoms/text/text'
 import { TimeBadge } from '~/presentation/atoms/time-badge/time-badge'
 import { Workshop } from '~/types/workshop'
@@ -10,28 +10,33 @@ type WorkshopCardProps = Workshop
 export const WorkshopCard = (props: WorkshopCardProps) => {
   const { images, time, title, description, slug, url } = props
   const workshopLinkState = props
-  console.log('WorkshopCard ~ workshopLinkState:', workshopLinkState)
+
+  const navigate = useNavigate()
+  const handleNavigation = () => {
+    navigate(`/workshops/${slug}`, {
+      state: { workshop: workshopLinkState },
+    })
+  }
 
   return (
     <Card className={styles.card}>
-      <Link to={`/workshops/${slug}`} state={{ workshop: workshopLinkState }}>
-        <img className={styles.cardImage} src={images.thumbnail} height="200" />
-      </Link>
+      {/* TODO:LR - convert this to a proper <Link> instead of a button with an onClick handler */}
+      <img
+        className={styles.cardImage}
+        src={images.thumbnail}
+        height="200"
+        onClick={handleNavigation}
+      />
 
       <div className={styles.cardBody}>
         <div>
           <TimeBadge time={time} />
 
           <Heading as="h3" size="3" className={styles.cardHeading}>
-            <Link
-              to={`/workshops/${slug}`}
-              state={{
-                workshop: workshopLinkState,
-              }}
-              className={styles.cardLink}
-            >
+            {/* TODO:LR - convert this to a proper <Link> instead of a button with an onClick handler */}
+            <span className={styles.cardLink} onClick={handleNavigation}>
               {title}
-            </Link>
+            </span>
           </Heading>
 
           <Text

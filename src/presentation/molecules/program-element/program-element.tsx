@@ -1,5 +1,5 @@
 import { Avatar, Badge, Button, Flex } from '@radix-ui/themes'
-import { Link } from 'react-router-dom'
+import { useNavigate } from 'react-router-dom'
 import { Divider } from '~/presentation/atoms/divider/divider'
 import { ProgramImage } from '~/presentation/atoms/program-image/program-image'
 import { Text } from '~/presentation/atoms/text/text'
@@ -15,6 +15,13 @@ type ProgramElementProps = {
 export const ProgramElement = ({ programItem }: ProgramElementProps) => {
   const { title, type, location, time, image, slug, speakerId } = programItem
   const speaker = (speakerId && getSpeakerById(speakerId)) ?? undefined
+
+  const navigate = useNavigate()
+  const handleNavigation = () => {
+    navigate(`/program/${slug}`, {
+      state: { program: programItem },
+    })
+  }
 
   return (
     <div className={styles.programElement}>
@@ -58,14 +65,15 @@ export const ProgramElement = ({ programItem }: ProgramElementProps) => {
                 </Text>
               </Flex>
 
-              <Button size="3" variant="solid" color="orange" asChild>
-                <Link
-                  to={`/program/${slug}`}
-                  state={{ program: programItem }}
-                  className={styles.programElementButton}
-                >
-                  Read more
-                </Link>
+              {/* TODO:LR - convert this to a proper <Link> instead of a button with an onClick handler */}
+              <Button
+                size="3"
+                variant="solid"
+                color="orange"
+                asChild
+                onClick={handleNavigation}
+              >
+                <span>Read more</span>
               </Button>
             </Flex>
           </>
