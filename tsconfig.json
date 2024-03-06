@@ -18,12 +18,19 @@
     "strict": true,
     "noUnusedLocals": true,
     "noUnusedParameters": true,
-    "noFallthroughCasesInSwitch": true
+    "noFallthroughCasesInSwitch": true,
 
-    // TODO:LR - figure out why this doesn't work
-    // "paths": {
-    //   "~/*": ["./src/*"]
-    // }
+    /* Paths */
+    "baseUrl": ".",
+    "paths": {
+      "~/*": ["./src/*"]
+      // TODO:LR - figure out if we can use these 'shorthand' aliases.
+      // "~/atoms/*": ["./src/presentation/atoms/*"],
+      // "~/molecules/*": ["./src/presentation/molecules/*"],
+      // "~/organisms/*": ["./src/presentation/organisms/*"],
+      // "~/layouts/*": ["./src/presentation/layouts/*"],
+      // "~/pages/*": ["./src/presentation/pages/*"]
+    }
   },
   "include": ["src"],
   "references": [{ "path": "./tsconfig.node.json" }]

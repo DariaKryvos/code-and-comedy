@@ -1,6 +1,6 @@
-import { TopBarMolecule } from '../../molecules/TopBar/TopBarMolecule'
-import { BannerMolecule } from '../../molecules/BannerMolecule/BannerMolecule'
-import DividerAtom from '../../atoms/Divider/DividerAtom'
+import { Divider } from '~/presentation/atoms/divider/divider'
+import { BannerMolecule } from '~/presentation/molecules/BannerMolecule/BannerMolecule'
+import { TopBarMolecule } from '~/presentation/molecules/TopBar/TopBarMolecule'
 import './HeaderOrganism.scss'
 
 interface Props {
@@ -17,7 +17,7 @@ function HeaderOrganism(props: Props) {
           <BannerMolecule imageUrl={props.imageUrl} altText={props.altText} />
         </div>
         <div className="topDivider">
-          <DividerAtom />
+          <Divider />
         </div>
       </div>
     </div>

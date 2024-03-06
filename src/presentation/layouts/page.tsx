@@ -1,8 +1,8 @@
 import { Container } from '@radix-ui/themes'
 import { ReactNode } from 'react'
-import { PageHeader } from '../atoms/page-header/page-header'
-import HeaderOrganism from '../organisms/Header/HeaderOrganism'
-import { Footer } from '../organisms/footer/footer'
+import { PageHeader } from '~/presentation/atoms/page-header/page-header'
+import HeaderOrganism from '~/presentation/organisms/Header/HeaderOrganism'
+import { Footer } from '~/presentation/organisms/footer/footer'
 import styles from './page.module.scss'
 
 type PageLayoutProps = {

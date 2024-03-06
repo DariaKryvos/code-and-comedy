@@ -1,11 +1,11 @@
 import { createBrowserRouter, RouterProvider } from 'react-router-dom'
-import { HomePage } from '../presentation/pages/home/HomePage.tsx'
-import { ProgramItemPage } from '../presentation/pages/program-item/program-item.tsx'
-import { SpeakerPage } from '../presentation/pages/speakers/speaker.tsx'
-import { SpeakersPage } from '../presentation/pages/speakers/speakers.tsx'
-import VenuePage from '../presentation/pages/venue/VenuePage.tsx'
-import { WorkshopPage } from '../presentation/pages/workshops/workshop.tsx'
-import { Workshops } from '../presentation/pages/workshops/workshops.tsx'
+import { HomePage } from '~/presentation/pages/homepage/homepage'
+import { ProgramItemPage } from '~/presentation/pages/program-item/program-item'
+import { SpeakerPage } from '~/presentation/pages/speakers/speaker'
+import { SpeakersPage } from '~/presentation/pages/speakers/speakers'
+import VenuePage from '~/presentation/pages/venue/VenuePage'
+import { WorkshopPage } from '~/presentation/pages/workshops/workshop'
+import { Workshops } from '~/presentation/pages/workshops/workshops'
 import './App.scss'
 
 const router = createBrowserRouter([
@@ -15,27 +15,27 @@ const router = createBrowserRouter([
     errorElement: <HomePage />,
   },
   {
-    path: '/program/:slug',
+    path: 'program/:slug',
     element: <ProgramItemPage />,
   },
   {
-    path: '/speakers',
+    path: 'speakers',
     element: <SpeakersPage />,
   },
   {
-    path: '/speakers/:name',
+    path: 'speakers/:name',
     element: <SpeakerPage />,
   },
   {
-    path: '/workshops',
+    path: 'workshops',
     element: <Workshops />,
   },
   {
-    path: '/workshops/:slug',
+    path: 'workshops/:slug',
     element: <WorkshopPage />,
   },
   {
-    path: '/venue',
+    path: 'venue',
     element: <VenuePage />,
   },
 ])

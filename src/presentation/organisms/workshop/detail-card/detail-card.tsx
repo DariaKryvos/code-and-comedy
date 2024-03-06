@@ -1,12 +1,12 @@
 import { Card, Flex, Heading } from '@radix-ui/themes'
-import { Speaker } from '../../../../types/speaker'
-import { Workshop } from '../../../../types/workshop'
-import { formatDate } from '../../../../utils/intl'
-import { getWorkshopDurationLabel } from '../../../../utils/workshops'
-import { KpiLabel } from '../../../atoms/kpi-label/kpi-label'
-import { Text } from '../../../atoms/text/text.tsx'
+import { KpiLabel } from '~/presentation/atoms/kpi-label/kpi-label'
+import { Text } from '~/presentation/atoms/text/text'
+import { ProgramItem } from '~/types/program-item'
+import { Speaker } from '~/types/speaker'
+import { Workshop } from '~/types/workshop'
+import { formatDate } from '~/utils/intl'
+import { getWorkshopDurationLabel } from '~/utils/workshops'
 import styles from './detail-card.module.scss'
-import { ProgramItem } from '../../../../types/program-item.ts'
 
 type WorkshopDetailCardProps = {
   workshop: Workshop | ProgramItem

@@ -1,11 +1,12 @@
-import partners from '../data/partners.json'
-import programItems from '../data/program.json'
-import speakers from '../data/speakers.json'
-import workshops from '../data/workshops.json'
-import { Partner } from '../types/partner'
-import { ProgramItem } from '../types/program-item'
-import { Speaker } from '../types/speaker'
-import { Workshop } from '../types/workshop'
+import partners from '~/data/partners.json'
+import programItems from '~/data/program.json'
+import speakers from '~/data/speakers.json'
+import workshops from '~/data/workshops.json'
+
+import { Partner } from '~/types/partner'
+import { ProgramItem } from '~/types/program-item'
+import { Speaker } from '~/types/speaker'
+import { Workshop } from '~/types/workshop'
 
 const isValidArray = <T>(data: unknown): data is T[] =>
   Array.isArray(data) && data.length > 0

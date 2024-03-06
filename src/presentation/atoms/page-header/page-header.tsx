@@ -1,5 +1,5 @@
 import { Heading } from '@radix-ui/themes'
-import { Text } from '../../atoms/text/text.tsx'
+import { Text } from '~/presentation/atoms/text/text.tsx'
 import styles from './page-header.module.scss'
 
 type PageHeaderProps = {

@@ -1,7 +1,7 @@
 import { Container } from '@radix-ui/themes'
-import { getWorkshops } from '../../../utils/data'
-import { PageLayout } from '../../layouts/page'
-import { WorkshopCard } from '../../molecules/workshop-card/workshop-card'
+import { PageLayout } from '~/presentation/layouts/page'
+import { WorkshopCard } from '~/presentation/organisms/workshop/card/card'
+import { getWorkshops } from '~/utils/data'
 import styles from './workshops.module.scss'
 
 export const Workshops = () => {

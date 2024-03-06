@@ -1,7 +1,7 @@
 import { Heading } from '@radix-ui/themes'
-import { Speaker as SpeakerType } from '../../../../types/speaker'
-import { Text } from '../../../atoms/text/text.tsx'
-import styles from './speaker.module.scss'
+import { Text } from '~/presentation/atoms/text/text.tsx'
+import { Speaker as SpeakerType } from '~/types/speaker'
+import styles from './details.module.scss'
 
 type SpeakerProps = {
   speaker: SpeakerType

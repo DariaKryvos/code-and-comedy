@@ -4,7 +4,7 @@ import {
   LinkedInLogoIcon,
   TwitterLogoIcon,
 } from '@radix-ui/react-icons'
-import { Social } from '../../../types/common'
+import { Social } from '~/types/common'
 import styles from './social-link.module.scss'
 
 type SocialLinkProps = {

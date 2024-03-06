@@ -1,7 +1,7 @@
 import { Badge } from '@radix-ui/themes'
-import { Time } from '../../../types/common'
+import { Time } from '~/types/common'
+import { formatDate } from '~/utils/intl'
 import styles from './time-badge.module.scss'
-import { formatDate } from '../../../utils/intl'
 
 type TimeBadgeProps = {
   time: Time
