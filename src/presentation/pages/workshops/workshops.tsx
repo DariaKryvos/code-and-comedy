@@ -1,6 +1,6 @@
 import { Container } from '@radix-ui/themes'
 import { PageLayout } from '~/presentation/layouts/page'
-import { WorkshopCard } from '~/presentation/organisms/workshop/card/card'
+import { Card } from '~/presentation/organisms/card/card'
 import { getWorkshops } from '~/utils/data'
 import styles from './workshops.module.scss'
 
@@ -14,7 +14,7 @@ export const Workshops = () => {
         <ul className={styles.grid}>
           {workshops.map((workshop, index) => (
             <li key={index} className={styles.gridItem}>
-              <WorkshopCard {...workshop} />
+              <Card item={workshop} route="workshops" />
             </li>
           ))}
         </ul>

@@ -1,22 +1,19 @@
 import partners from '~/data/partners.json'
-import programItems from '~/data/program.json'
 import speakers from '~/data/speakers.json'
+// TODO:LR - rename to program
+import program from '~/data/program.json'
 import workshops from '~/data/workshops.json'
 
 import { Partner } from '~/types/partner'
-import { ProgramItem } from '~/types/program-item'
+import { Program } from '~/types/program'
 import { Speaker } from '~/types/speaker'
 import { Workshop } from '~/types/workshop'
 
 const isValidArray = <T>(data: unknown): data is T[] =>
   Array.isArray(data) && data.length > 0
 
-export const getProgram = (): ProgramItem[] => {
-  if (!isValidArray<ProgramItem>(programItems))
-    throw new Error('Invalid data format')
-
-  return programItems
-}
+// TODO:LR - create a generic object validator
+export const getFullProgram = (): Program => program
 
 export const getWorkshops = (): Workshop[] => {
   if (!isValidArray<Workshop>(workshops)) throw new Error('Invalid data format')

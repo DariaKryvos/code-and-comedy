@@ -1,76 +1,112 @@
-[
-  {
-    "title": "Walk In",
-    "type": "Kickoff",
-    "location": "Place - Ground F",
-    "time": {
-      "start": "2024-06-13T12:00",
-      "end": "2024-06-13T13:00"
+{
+  "tracks": [
+    {
+      "id": 1,
+      "name": "Track #1",
+      "programItems": [
+        {
+          "title": "Walk In",
+          "type": "Kickoff",
+          "location": "Place - Ground F",
+          "time": {
+            "start": "2024-06-13T12:00",
+            "end": "2024-06-13T13:00"
+          },
+          "images": {
+            "thumbnail": "/start_250x250.jpeg",
+            "detail": ""
+          }
+        },
+        {
+          "title": "Dealing with funny bugs in my code",
+          "type": "Workshop",
+          "location": "Place - Ground F",
+          "time": {
+            "start": "2024-06-13T13:00",
+            "end": "2024-06-13T14:00"
+          },
+          "images": {
+            "thumbnail": "/comedian_250x250.jpg",
+            "detail": ""
+          },
+          "speakerId": 1,
+          "slug": "dealing-with-funny-bugs-in-my-code",
+          "description": "This workshop will teach you how to deal with funny bugs in your code. It will make you laugh, cry and laugh again."
+        },
+        {
+          "title": "The funniest speech",
+          "type": "Keynote",
+          "location": "Place - Ground F",
+          "time": {
+            "start": "2024-06-13T14:00",
+            "end": "2024-06-13T17:00"
+          },
+          "images": {
+            "thumbnail": "/keynote_250x250.jpeg",
+            "detail": ""
+          },
+          "speakerId": 1,
+          "slug": "the-funniest-speech",
+          "description": "This is the funniest speech you will ever hear. It will make you laugh, cry and laugh again."
+        }
+      ]
     },
-    "image": {
-      "thumbnail": "/start_250x250.jpeg",
-      "detail": ""
+    {
+      "id": 2,
+      "name": "Track #2",
+      "programItems": [
+        {
+          "title": "Walk In",
+          "type": "Kickoff",
+          "location": "Place - Ground F",
+          "time": {
+            "start": "2024-06-13T12:00",
+            "end": "2024-06-13T13:00"
+          },
+          "images": {
+            "thumbnail": "/start_250x250.jpeg",
+            "detail": ""
+          }
+        },
+        {
+          "title": "Coming up with funny jokes in code reviews",
+          "type": "Workshop",
+          "location": "Place - Ground F",
+          "time": {
+            "start": "2024-06-13T13:00",
+            "end": "2024-06-13T14:00"
+          },
+          "images": {
+            "thumbnail": "/comedian_2_250x250.jpg",
+            "detail": ""
+          },
+          "speakerId": 1,
+          "slug": "coming-up-with-funny-jokes-in-code-reviews",
+          "description": "This workshop will teach you how to come up with funny jokes in code reviews. It will make you laugh, cry and laugh again."
+        },
+        {
+          "title": "Coming up with funny jokes in code reviews",
+          "type": "Workshop",
+          "location": "Place - Ground F",
+          "time": {
+            "start": "2024-06-13T14:00",
+            "end": "2024-06-13T16:00"
+          },
+          "images": {
+            "thumbnail": "/comedian_2_250x250.jpg",
+            "detail": ""
+          },
+          "speakerId": 1,
+          "slug": "coming-up-with-funny-jokes-in-code-reviews",
+          "description": "This workshop will teach you how to come up with funny jokes in code reviews. It will make you laugh, cry and laugh again."
+        }
+      ]
     }
-  },
-  {
-    "title": "Dealing with funny bugs in my code",
-    "type": "Workshop",
-    "location": "Place - Ground F",
-    "time": {
-      "start": "2024-06-13T13:00",
-      "end": "2024-06-13T14:00"
-    },
-    "image": {
-      "thumbnail": "/comedian_250x250.jpg",
-      "detail": ""
-    },
-    "speakerId": 1,
-    "slug": "dealing-with-funny-bugs-in-my-code",
-    "description": "This workshop will teach you how to deal with funny bugs in your code. It will make you laugh, cry and laugh again."
-  },
-  {
-    "title": "Coming up with funny jokes in code reviews",
-    "type": "Workshop",
-    "location": "Place - Ground F",
-    "time": {
-      "start": "2024-06-13T14:00",
-      "end": "2024-06-13T15:00"
-    },
-    "image": {
-      "thumbnail": "/comedian_2_250x250.jpg",
-      "detail": ""
-    },
-    "speakerId": 1,
-    "slug": "coming-up-with-funny-jokes-in-code-reviews",
-    "description": "This workshop will teach you how to come up with funny jokes in code reviews. It will make you laugh, cry and laugh again."
-  },
-  {
-    "title": "The funniest speech",
-    "type": "Keynote",
-    "location": "Place - Ground F",
-    "time": {
-      "start": "2024-06-13T15:00",
-      "end": "2024-06-13T17:00"
-    },
-    "image": {
-      "thumbnail": "keynote_250x250.jpeg",
-      "detail": ""
-    },
-    "speakerId": 1,
-    "slug": "the-funniest-speech",
-    "description": "This is the funniest speech you will ever hear. It will make you laugh, cry and laugh again."
-  },
-  {
-    "title": "Drinks and music",
-    "type": "Closing",
-    "location": "Place - Ground F",
-    "time": {
-      "start": "2024-06-13T17:00",
-      "end": "2024-06-13T18:30"
-    },
-    "image": {
-      "thumbnail": "/drinks_250x250.jpeg",
-      "detail": ""
-    }
-  }
-]
+  ],
+  "timeSlots": [
+    "2024-06-13T12:00",
+    "2024-06-13T13:00",
+    "2024-06-13T15:00",
+    "2024-06-13T17:00"
+  ]
+}

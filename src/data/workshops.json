@@ -9,6 +9,7 @@
       "start": "2024-06-13T17:00",
       "end": "2024-06-13T18:00"
     },
+    "location": "Place - Ground F",
     "title": "How NOT to be hilarious",
     "description": "Lorizzle ipsizzle dolizzle izzle amizzle, nizzle adipiscing elit. Crazy sapien velit, brizzle volutpizzle, shut the shizzle up boofron, phat vizzle, arcu. Pellentesque eget funky fresh. Fo fo shizzle mah nizzle fo rizzle, mah home g-dizzle. Fusce boofron dolizzle dapibus boom shackalack nizzle black. Mauris pellentesque my shizz et turpizzle. Crunk izzle tortizzle. Pellentesque fizzle rhoncizzle sheezy. The bizzle hac habitasse platea dictumst. Dope pizzle. Curabitur hizzle get down get down, pretizzle crackalackin, mattizzle ac, eleifend vitae, nunc. Bow wow wow suscipizzle. Integizzle semper velizzle gangster shizzle my nizzle crocodizzle.",
     "speakerId": 1,
@@ -31,6 +32,7 @@
       "start": "2024-06-13T18:00",
       "end": "2024-06-13T18:30"
     },
+    "location": "Place - Ground F",
     "title": "JavaScript and Java, the same thing.. Right?",
     "description": "Lorem ipsum dolor sit amet",
     "speakerId": 1,
@@ -53,6 +55,7 @@
       "start": "2024-06-13T18:00",
       "end": "2024-06-13T18:30"
     },
+    "location": "Place - Ground F",
     "title": "Pythons and other dangerous animals",
     "description": "Lorem ipsum dolor sit amet",
     "speakerId": 1,
@@ -75,6 +78,7 @@
       "start": "2024-06-13T18:00",
       "end": "2024-06-13T18:30"
     },
+    "location": "Place - Ground F",
     "title": "Tailwind - The poggest",
     "description": "Lorem ipsum dolor sit amet",
     "speakerId": 1,
@@ -97,6 +101,7 @@
       "start": "2024-06-13T18:00",
       "end": "2024-06-13T18:30"
     },
+    "location": "Place - Ground F",
     "title": "Some other interesting talk",
     "description": "Lorem ipsum dolor sit amet",
     "speakerId": 1,
@@ -119,6 +124,7 @@
       "start": "2024-06-13T18:00",
       "end": "2024-06-13T18:30"
     },
+    "location": "Place - Ground F",
     "title": "No one cares for this",
     "description": "Lorem ipsum dolor sit amet",
     "speakerId": 1,

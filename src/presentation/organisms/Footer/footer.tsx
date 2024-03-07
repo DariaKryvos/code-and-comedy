@@ -1,6 +1,6 @@
 import { Box, Flex, Separator } from '@radix-ui/themes'
-import { getPartners } from '~/utils/data'
 import { Text } from '~/presentation/atoms/text/text'
+import { getPartners } from '~/utils/data'
 import styles from './footer.module.scss'
 
 export const Footer = () => {
@@ -21,7 +21,12 @@ export const Footer = () => {
           </Text>
         </Box>
 
-        <Flex gap="4" align="center" className={styles.footerLogos}>
+        <Flex
+          align={{ initial: 'start', md: 'center' }}
+          direction={{ initial: 'column', md: 'row' }}
+          gap="4"
+          className={styles.footerLogos}
+        >
           {partners.map((partner) => (
             <a
               href={partner.url}
