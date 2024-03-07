@@ -1,8 +1,6 @@
 import styles from './location-map.module.scss'
 import { GoogleMap, Marker, useLoadScript } from '@react-google-maps/api'
 
-const apiKey = 'AIzaSyCAyWy9ipXS2z5WzRwmx5V_C2qggx6Gw5A'
-
 const libraries = ['places']
 const containerStyle = {
   width: '100%',
@@ -15,7 +13,7 @@ const center = {
 
 export default function LocationMap() {
   const { isLoaded, loadError } = useLoadScript({
-    googleMapsApiKey: apiKey,
+    googleMapsApiKey: import.meta.env.VITE_GOOGLE_MAPS,
     libraries,
   })
 
