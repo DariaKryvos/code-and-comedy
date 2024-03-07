@@ -4,38 +4,38 @@
   align-items: center;
   width: 100%;
   min-height: 100px;
-  max-height: 28rem;
-  background-color: #f5f5f5;
+  background-color: whitesmoke;
   border-radius: 10px;
-  margin-bottom: 5rem;
+  margin-bottom: 1rem;
 
   .locationContainer {
     width: 85%;
+    height: 100%;
     padding: 10px;
   }
 
-  @include breakpoint-up(phone) {
-    max-height: 21rem;
-    margin-bottom: 8%;
-  }
-
-  @include breakpoint-up(phone-landscape) {
-    max-height: 25rem;
-    margin-bottom: 15%;
-  }
-
-  @include breakpoint-up(tablet) {
-    max-height: 26rem;
-    margin-bottom: 15%;
-  }
-
-  @include breakpoint-up(tablet-landscape) {
-    max-height: 28rem;
-    margin-bottom: 15%;
-  }
-
-  @include breakpoint-up(desktop) {
-    max-height: 28rem;
-    margin-bottom: 15%;
-  }
+  //@include breakpoint-up(phone) {
+  //  max-height: 21rem;
+  //  margin-bottom: 8%;
+  //}
+  //
+  //@include breakpoint-up(phone-landscape) {
+  //  max-height: 25rem;
+  //  margin-bottom: 15%;
+  //}
+  //
+  //@include breakpoint-up(tablet) {
+  //  max-height: 26rem;
+  //  margin-bottom: 15%;
+  //}
+  //
+  //@include breakpoint-up(tablet-landscape) {
+  //  max-height: 28rem;
+  //  margin-bottom: 15%;
+  //}
+  //
+  //@include breakpoint-up(desktop) {
+  //  max-height: 28rem;
+  //  margin-bottom: 15%;
+  //}
 }

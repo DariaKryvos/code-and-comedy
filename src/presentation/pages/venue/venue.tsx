@@ -5,7 +5,7 @@ import { Flex } from '@radix-ui/themes'
 
 function Venue() {
   return (
-    <PageLayout pageTitle="Venue">
+    <PageLayout pageTitle="">
       <Flex className={styles.venue}>
         <h1>Code & Comedy</h1>
         <p>Ringwade 1, 3439 LM Nieuwegein</p>
