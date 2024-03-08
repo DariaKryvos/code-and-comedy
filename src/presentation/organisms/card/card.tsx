@@ -36,7 +36,6 @@ export const Card = ({ item, route, showTypeBadge }: CardProps) => {
     <BaseCard className={styles.card}>
       <TimeBadge time={time} />
 
-      {/* TODO:LR - convert this to a proper <Link> instead of a button with an onClick handler */}
       <img
         className={[styles.cardImage, slug ? styles.cardLink : undefined].join(
           ' ',
@@ -53,7 +52,6 @@ export const Card = ({ item, route, showTypeBadge }: CardProps) => {
           </Badge>
         )}
 
-        {/* TODO:LR - convert this to a proper <Link> instead of a button with an onClick handler */}
         <Heading
           as="h3"
           className={[
@@ -73,7 +71,6 @@ export const Card = ({ item, route, showTypeBadge }: CardProps) => {
               fallback="fallback-avatar.jpg"
               alt={`${speaker.name} hosts '${title}'`}
             />
-            {/* TODO:LR - convert this to a proper <Link> instead of a button with an onClick handler */}
             <Heading
               as="h4"
               size="4"
@@ -95,7 +92,6 @@ export const Card = ({ item, route, showTypeBadge }: CardProps) => {
             {location}
           </Text>
 
-          {/* TODO:LR - convert this to a proper <Link> instead of a button with an onClick handler */}
           {(slug || url) && (
             <Button
               radius="full"

@@ -20,7 +20,6 @@ export const SpeakerCard = ({ speaker }: SpeakerCardProps) => {
 
   return (
     <Card className={styles.card}>
-      {/* TODO:LR - convert this to a proper <Link> instead of a button with an onClick handler */}
       <img
         className={styles.cardImage}
         src={speaker.image}
@@ -30,7 +29,6 @@ export const SpeakerCard = ({ speaker }: SpeakerCardProps) => {
 
       <div className={styles.cardBody}>
         <Heading as="h3" size="3" className={styles.cardHeading}>
-          {/* TODO:LR - convert this to a proper <Link> instead of a button with an onClick handler */}
           <span className={styles.cardLink} onClick={handleNavigation}>
             {speaker.name}
           </span>

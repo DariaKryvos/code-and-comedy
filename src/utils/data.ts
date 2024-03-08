@@ -1,6 +1,5 @@
 import partners from '~/data/partners.json'
 import speakers from '~/data/speakers.json'
-// TODO:LR - rename to program
 import program from '~/data/program.json'
 import workshops from '~/data/workshops.json'
 
