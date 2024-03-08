@@ -1,7 +1,6 @@
 :nth-child(n) .timeBadge {
-  // TODO:LR - convert to variable
-  background-color: white;
-  color: black;
+  background-color: $white;
+  color: $black;
   font-size: 1rem;
   font-weight: bold;
   left: 1rem;

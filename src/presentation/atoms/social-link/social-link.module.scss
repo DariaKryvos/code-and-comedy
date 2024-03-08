@@ -1,14 +1,12 @@
 .socialLink {
-  // TODO:LR - convert to variable
-  color: #676767;
+  color: $dark-grey;
   display: flex;
   gap: 1rem;
   text-decoration: none;
 
   &Icon {
     svg {
-      // TODO:LR - convert to variable
-      color: #000;
+      color: $black;
       height: 1.5rem;
       width: 1.5rem;
     }

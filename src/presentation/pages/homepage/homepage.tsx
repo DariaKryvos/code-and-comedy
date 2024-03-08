@@ -3,9 +3,10 @@ import { useMediaQuery } from '@uidotdev/usehooks'
 import { PageLayout } from '~/presentation/layouts/page'
 import { Card } from '~/presentation/organisms/card/card'
 import { getFullProgram } from '~/utils/data'
+import styles from './homepage.module.scss'
 
 export const HomePage = () => {
-  const isSmallDevice = useMediaQuery('only screen and (max-width: 768px)')
+  const isSmallDevice = useMediaQuery('only screen and (max-width: 1024px)')
   const program = getFullProgram()
 
   return (
@@ -14,7 +15,12 @@ export const HomePage = () => {
         <Tabs.Root defaultValue={program.tracks[0].name}>
           <Tabs.List>
             {program.tracks.map((track) => (
-              <Tabs.Trigger value={track.name}>{track.name}</Tabs.Trigger>
+              <Tabs.Trigger
+                value={track.name}
+                className={styles.programTabsTrigger}
+              >
+                {track.name}
+              </Tabs.Trigger>
             ))}
           </Tabs.List>
 
@@ -38,7 +44,12 @@ export const HomePage = () => {
             mb="4"
           >
             {program.tracks.map((track) => (
-              <Heading as="h4" align="center">
+              <Heading
+                as="h4"
+                align="center"
+                weight="light"
+                className={styles.programHeading}
+              >
                 {track.name}
               </Heading>
             ))}
