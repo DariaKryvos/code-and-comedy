@@ -2,6 +2,7 @@ import { PageLayout } from '~/presentation/layouts/page.tsx'
 import styles from './venue.module.scss'
 import LocationMap from '~/presentation/molecules/location-map/location-map.tsx'
 import { Flex } from '@radix-ui/themes'
+import { Divider } from '~/presentation/atoms/divider/divider.tsx'
 
 function Venue() {
   return (
@@ -9,9 +10,25 @@ function Venue() {
       <Flex className={styles.venue}>
         <div className={styles.locationInfo}>
           <h2 className={styles.company}>Ordina</h2>
-          <p className={styles.address}>Ringwade 1, 3439 LM Nieuwegein</p>
-          <p className={styles.date}>June 15, 2024</p>
-          <p className={styles.time}>17:00</p>
+
+          <span className={styles.address}>Ringwade 1, 3439 LM Nieuwegein</span>
+          {/*<p className={styles.address}>Ringwade 1, 3439 LM Nieuwegein</p>*/}
+
+          <div className={styles.eventTime}>
+            <p>June 15, 2024</p>
+            <p>17:00 - 22:00</p>
+          </div>
+
+          <Divider />
+          <p>
+            Developers, programmers, and tech aficionados come together to share
+            insights, hacks, and humorous anecdotes about the quirks of
+            programming languages and the tech industry. This event not only
+            fosters community and networking among tech professionals but also
+            highlights the lighter side of the often-intense tech world,
+            promoting well-being and creativity through a blend of coding
+            challenges and comedic relief.
+          </p>
         </div>
         <div className={styles.locationContainer}>
           <LocationMap />
