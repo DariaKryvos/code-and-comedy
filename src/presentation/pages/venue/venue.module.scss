@@ -1,41 +1,38 @@
 .venue {
   display: flex;
   flex-direction: column;
-  align-items: center;
-  width: 100%;
-  min-height: 100px;
-  background-color: whitesmoke;
   border-radius: 10px;
-  margin-bottom: 1rem;
+  padding: 2px;
 
-  .locationContainer {
-    width: 85%;
-    height: 100%;
-    padding: 10px;
+  .locationInfo {
+    text-align: center;
+    align-items: center;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+
+    .company {
+      margin-bottom: -0.3rem;
+    }
+
+    .address {
+      font-weight: 300;
+      margin-bottom: -0.3rem;
+    }
+
+    .date {
+      font-weight: 500;
+      margin-bottom: -0.3rem;
+    }
+
+    .time {
+      font-weight: 500;
+    }
   }
 
-  //@include breakpoint-up(phone) {
-  //  max-height: 21rem;
-  //  margin-bottom: 8%;
-  //}
-  //
-  //@include breakpoint-up(phone-landscape) {
-  //  max-height: 25rem;
-  //  margin-bottom: 15%;
-  //}
-  //
-  //@include breakpoint-up(tablet) {
-  //  max-height: 26rem;
-  //  margin-bottom: 15%;
-  //}
-  //
-  //@include breakpoint-up(tablet-landscape) {
-  //  max-height: 28rem;
-  //  margin-bottom: 15%;
-  //}
-  //
-  //@include breakpoint-up(desktop) {
-  //  max-height: 28rem;
-  //  margin-bottom: 15%;
-  //}
+  .locationContainer {
+    align-items: center;
+    width: 100%;
+    height: 100%;
+  }
 }

@@ -4,11 +4,11 @@ import { GoogleMap, Marker, useLoadScript } from '@react-google-maps/api'
 const libraries = ['places']
 const containerStyle = {
   width: '100%',
-  height: '400px',
+  height: '24rem',
 }
 const center = {
-  lat: 52.05776596069336, // default latitude
-  lng: 5.111669540405273, // default longitude
+  lat: 52.05756596069336,
+  lng: 5.111469540405273,
 }
 
 export default function LocationMap() {
@@ -27,7 +27,7 @@ export default function LocationMap() {
 
   return (
     <div className={styles.locationMap}>
-      <GoogleMap mapContainerStyle={containerStyle} zoom={16} center={center}>
+      <GoogleMap mapContainerStyle={containerStyle} zoom={17} center={center}>
         <Marker position={center} />
       </GoogleMap>
     </div>

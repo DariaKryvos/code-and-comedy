@@ -5,13 +5,14 @@ import { Flex } from '@radix-ui/themes'
 
 function Venue() {
   return (
-    <PageLayout pageTitle="">
+    <PageLayout pageTitle="Venue">
       <Flex className={styles.venue}>
-        <h1>Code & Comedy</h1>
-        <p>Ringwade 1, 3439 LM Nieuwegein</p>
-        <p>Date: June 15, 2024</p>
-        <p>Time: 17:00</p>
-
+        <div className={styles.locationInfo}>
+          <h2 className={styles.company}>Ordina</h2>
+          <p className={styles.address}>Ringwade 1, 3439 LM Nieuwegein</p>
+          <p className={styles.date}>June 15, 2024</p>
+          <p className={styles.time}>17:00</p>
+        </div>
         <div className={styles.locationContainer}>
           <LocationMap />
         </div>
