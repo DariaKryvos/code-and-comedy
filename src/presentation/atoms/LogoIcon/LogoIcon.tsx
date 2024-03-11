@@ -1,9 +1,18 @@
 import styles from './LogoIcon.module.scss'
 
-function LogoIcon() {
+type LogoIconProps = {
+  navigate?: () => void
+}
+
+function LogoIcon({ navigate }: LogoIconProps) {
+  const className =
+    `${styles.logoIcon} ${navigate ? styles.clickable : ''}`.trim()
+
+  const handleClick = navigate ? () => navigate() : undefined
+
   return (
-    <div className={styles.logoIcon}>
-      <img src="/SVG/LogoBlack.svg" />
+    <div className={className}>
+      <img src="/SVG/LogoBlack.svg" onClick={handleClick} />
     </div>
   )
 }
