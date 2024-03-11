@@ -12,7 +12,11 @@ function LogoIcon({ navigate }: LogoIconProps) {
 
   return (
     <div className={className}>
-      <img src="/SVG/LogoBlack.svg" onClick={handleClick} />
+      <img
+        src="/SVG/LogoBlack.svg"
+        onClick={handleClick}
+        alt="Code and Comedy Logo"
+      />
     </div>
   )
 }
