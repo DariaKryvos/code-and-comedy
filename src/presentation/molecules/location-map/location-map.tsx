@@ -1,20 +1,19 @@
 import styles from './location-map.module.scss'
-import { GoogleMap, Marker, useLoadScript } from '@react-google-maps/api'
+import { GoogleMap, useLoadScript } from '@react-google-maps/api'
 
-const libraries = ['places']
 const containerStyle = {
   width: '100%',
   height: '24rem',
 }
+
 const center = {
-  lat: 52.05756596069336,
+  lat: 52.05776596069336,
   lng: 5.111469540405273,
 }
 
 export default function LocationMap() {
   const { isLoaded, loadError } = useLoadScript({
     googleMapsApiKey: import.meta.env.VITE_GOOGLE_MAPS,
-    libraries,
   })
 
   if (loadError) {
@@ -22,14 +21,17 @@ export default function LocationMap() {
   }
 
   if (!isLoaded) {
-    return <div>Loading maps</div>
+    // Todo: add loading spinner
+    return <div>Loading map...</div>
   }
 
   return (
     <div className={styles.locationMap}>
-      <GoogleMap mapContainerStyle={containerStyle} zoom={17} center={center}>
-        <Marker position={center} />
-      </GoogleMap>
+      <GoogleMap
+        mapContainerStyle={containerStyle}
+        zoom={18}
+        center={center}
+      ></GoogleMap>
     </div>
   )
 }
