@@ -6,7 +6,13 @@ import { Divider } from '~/presentation/atoms/divider/divider.tsx'
 
 function Venue() {
   return (
-    <PageLayout pageTitle="Venue">
+    // Todo: pick the used banner image based on screen size to have smaller image for mobile
+    <PageLayout
+      pageTitle="Venue"
+      pageBannerImage={'/venue/HighRes_Ordina_2.jpeg'}
+    >
+      {/*<PageLayout pageTitle="Venue" pageBannerImage={"/venue_original.png"}>*/}
+      {/*<PageLayout pageTitle="Venue">*/}
       <Flex className={styles.venue}>
         <div className={styles.locationInfo}>
           <h2 className={styles.company}>Ordina</h2>
