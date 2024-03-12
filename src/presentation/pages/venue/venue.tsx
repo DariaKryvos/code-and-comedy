@@ -34,8 +34,7 @@ function Venue() {
                   A12 highway. From the highway, you can reach our location
                   within 5 minutes. Free parking will be available during the
                   event. Please note that there are no charging points available
-                  for electric cars in the parking lot. Plan your route using
-                  Google Maps.
+                  for electric cars in the parking lot.
                 </p>
               </div>
               <div>
