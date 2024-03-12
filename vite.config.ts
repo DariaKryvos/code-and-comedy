@@ -19,7 +19,7 @@ export default defineConfig({
   css: {
     preprocessorOptions: {
       scss: {
-        additionalData: ['@import "./src/styles/mixins.scss";'],
+        additionalData: ['@import "./src/styles/main.scss";'],
       },
     },
   },

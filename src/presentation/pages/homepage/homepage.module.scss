@@ -1,0 +1,28 @@
+.program {
+  &Tabs {
+    &Trigger {
+      &::before {
+        @include bg-gradient(to right);
+      }
+    }
+  }
+
+  &Heading {
+    position: relative;
+    padding-bottom: 0.5rem;
+
+    &::after {
+      @include bg-gradient(to right);
+
+      bottom: 0;
+      box-sizing: border-box;
+      content: '';
+      height: 2px;
+      left: 50%;
+      position: absolute;
+      right: 0;
+      transform: translate3d(-50%, 0, 0);
+      width: 25%;
+    }
+  }
+}

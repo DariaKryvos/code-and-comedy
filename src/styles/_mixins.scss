@@ -32,3 +32,23 @@ $desktop: 1640px;
     }
   }
 }
+
+@mixin bg-gradient($angle, $useLowOpacity: false) {
+  @if $useLowOpacity {
+    background-image: linear-gradient(
+      $angle,
+      $brand-color-primary-opacity,
+      $brand-color-secondary-opacity,
+      $brand-color-tertiary-opacity,
+      $brand-color-quaternary-opacity
+    );
+  } @else {
+    background-image: linear-gradient(
+      $angle,
+      $brand-color-primary,
+      $brand-color-secondary,
+      $brand-color-tertiary,
+      $brand-color-quaternary
+    );
+  }
+}

@@ -43,7 +43,7 @@
     }
     &Description {
       display: none;
-      color: rgb(96, 94, 94);
+      color: $dark-grey;
       text-align: left;
       font-family: 'Inria Sans';
       @include breakpoint-up(tablet-portrait) {

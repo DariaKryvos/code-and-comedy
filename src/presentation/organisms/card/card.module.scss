@@ -1,0 +1,68 @@
+.card {
+  height: 100%;
+  padding: 0;
+
+  &::after {
+    display: none;
+  }
+
+  > div {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    padding: 0;
+  }
+
+  &Link {
+    cursor: pointer;
+  }
+
+  &Image {
+    object-fit: cover;
+    width: 100%;
+  }
+
+  &Body {
+    @include bg-gradient(45deg, true);
+
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    gap: 0.25rem;
+    justify-content: space-between;
+    padding: 0.75rem 1rem 1rem;
+
+    @include breakpoint-up(tablet-portrait) {
+      padding: 1rem 1.5rem 1.25rem;
+    }
+  }
+
+  :nth-child(n) &Badge {
+    background-color: $white-opacity-30;
+    box-shadow: inset 0 0 0 1px $white;
+    color: $black;
+    font-size: 1rem;
+    font-weight: 300;
+    margin-bottom: 0.5rem;
+    padding: 0.5rem 1rem;
+    width: fit-content;
+  }
+
+  :nth-child(n) &Heading {
+    margin-bottom: 1rem;
+  }
+
+  :nth-child(n) &Button {
+    background-color: $white-opacity-30;
+    box-shadow: inset 0 0 0 1px $white;
+    color: $black;
+    cursor: pointer;
+    font-weight: 300;
+    gap: 0.5rem;
+    transition: all 0.5s ease-out;
+
+    &:hover {
+      background-color: $white-opacity-75;
+    }
+  }
+}

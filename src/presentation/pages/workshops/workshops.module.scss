@@ -6,11 +6,11 @@
   margin: 0 auto;
   padding: 0;
 
-  @include breakpoint-up(phone) {
+  @include breakpoint-up(tablet-portrait) {
     grid-template-columns: repeat(2, 1fr);
   }
 
-  @include breakpoint-up(tablet-portrait) {
+  @include breakpoint-up(tablet-landscape) {
     grid-template-columns: repeat(3, 1fr);
   }
 }

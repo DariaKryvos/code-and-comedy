@@ -9,7 +9,7 @@ import { getSpeakerById } from '~/utils/data'
 
 export const WorkshopPage = () => {
   const location = useLocation()
-  const workshop: Workshop = location.state.workshop
+  const workshop: Workshop = location.state.item
   const speaker = getSpeakerById(workshop.speakerId)
 
   return (

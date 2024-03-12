@@ -19,13 +19,7 @@ export const TimeBadge = ({ time }: TimeBadgeProps) => {
   })
 
   return (
-    <Badge
-      className={styles.time}
-      color="gray"
-      radius="small"
-      size="2"
-      variant="soft"
-    >
+    <Badge className={styles.timeBadge} radius="medium" size="2">
       <time dateTime={start.toString()}>{startLabel}</time> -{' '}
       <time dateTime={end.toString()}>{endLabel}</time>
     </Badge>

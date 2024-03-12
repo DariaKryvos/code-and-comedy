@@ -1,4 +1,14 @@
-.time {
+:nth-child(n) .timeBadge {
+  background-color: $white;
+  color: $black;
+  font-size: 1rem;
+  font-weight: bold;
+  left: 1rem;
+  margin-bottom: 0.5rem;
+  padding: 0.5rem 1rem;
+  position: absolute;
+  top: 1rem;
+
   @include breakpoint-up(tablet-portrait) {
     font-weight: bold;
   }

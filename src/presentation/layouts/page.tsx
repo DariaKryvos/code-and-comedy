@@ -17,7 +17,7 @@ export const PageLayout = ({
   pageCountTitle,
 }: PageLayoutProps) => (
   <>
-    <HeaderOrganism imageUrl={'Microphone02.jpg'} altText="Banner" />
+    <HeaderOrganism imageUrl="/Microphone02.jpg" altText="Banner" />
 
     <Container size="4" className={styles.page}>
       <PageHeader title={pageTitle} countTitle={pageCountTitle} />

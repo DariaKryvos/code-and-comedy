@@ -3,7 +3,7 @@
 
   &.isOpen {
     display: block;
-    background-color: white;
+    background-color: $white;
     position: absolute;
     padding: 32px;
     top: 0;
@@ -21,7 +21,7 @@
       gap: 3rem;
       font-size: 1.25rem;
       font-family: 'Inria Sans';
-      background-color: white;
+      background-color: $white;
     }
   }
 
@@ -58,10 +58,10 @@
 .Navlinks a {
   text-decoration: none;
   font-family: 'Inria Sans';
-  color: var(--Text-Color, #000);
+  color: $black;
 
   &:hover,
   &.activeLink {
-    color: #4c1f82;
+    color: $brand-color-primary;
   }
 }

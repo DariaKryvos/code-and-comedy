@@ -13,8 +13,7 @@
   }
 
   &Text {
-    // TODO:LR - convert to variable
-    background-color: #ebebef;
+    background-color: $grey;
     border-radius: 0.75rem;
     padding: 2rem;
   }
