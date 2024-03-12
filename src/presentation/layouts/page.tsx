@@ -9,15 +9,20 @@ type PageLayoutProps = {
   children: ReactNode
   pageTitle: string
   pageCountTitle?: string
+  pageBannerImage?: string
 }
 
 export const PageLayout = ({
   children,
   pageTitle,
   pageCountTitle,
+  pageBannerImage,
 }: PageLayoutProps) => (
   <>
-    <HeaderOrganism imageUrl="/Microphone02.jpg" altText="Banner" />
+    <HeaderOrganism
+      imageUrl={pageBannerImage ?? '/Microphone02.jpg'}
+      altText="Banner"
+    />
 
     <Container size="4" className={styles.page}>
       <PageHeader title={pageTitle} countTitle={pageCountTitle} />

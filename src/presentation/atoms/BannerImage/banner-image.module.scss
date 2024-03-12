@@ -1,0 +1,13 @@
+.imageWrapper {
+  width: 100%;
+  height: auto;
+  background-size: cover;
+  background-position: center;
+
+  img {
+    max-height: 40rem;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+  }
+}

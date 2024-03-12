@@ -14,10 +14,11 @@ export const HomePage = () => {
       {isSmallDevice ? (
         <Tabs.Root defaultValue={program.tracks[0].name}>
           <Tabs.List>
-            {program.tracks.map((track) => (
+            {program.tracks.map((track, index) => (
               <Tabs.Trigger
                 value={track.name}
                 className={styles.programTabsTrigger}
+                key={track.name + `-tab-${index}`}
               >
                 {track.name}
               </Tabs.Trigger>
@@ -25,11 +26,19 @@ export const HomePage = () => {
           </Tabs.List>
 
           <Box py="4">
-            {program.tracks.map((track) => (
-              <Tabs.Content value={track.name}>
+            {program.tracks.map((track, index) => (
+              <Tabs.Content
+                value={track.name}
+                key={track.name + `-content-${index}`}
+              >
                 <Flex direction="column" gap="4">
-                  {track.programItems.map((programItem) => (
-                    <Card item={programItem} route="program" showTypeBadge />
+                  {track.programItems.map((programItem, index) => (
+                    <Card
+                      item={programItem}
+                      route="program"
+                      showTypeBadge
+                      key={programItem.title + `-small-card-${index}`}
+                    />
                   ))}
                 </Flex>
               </Tabs.Content>
@@ -43,12 +52,13 @@ export const HomePage = () => {
             gap={{ initial: '6', md: '8' }}
             mb="4"
           >
-            {program.tracks.map((track) => (
+            {program.tracks.map((track, index) => (
               <Heading
                 as="h4"
                 align="center"
                 weight="light"
                 className={styles.programHeading}
+                key={track.name + `-heading-${index}`}
               >
                 {track.name}
               </Heading>
@@ -58,10 +68,22 @@ export const HomePage = () => {
             columns={program.tracks.length.toString()}
             gap={{ initial: '6', md: '8' }}
           >
-            {program.tracks.map((track) => (
-              <Flex direction="column" gap={{ initial: '6', md: '8' }}>
-                {track.programItems.map((programItem) => (
-                  <Card item={programItem} route="program" showTypeBadge />
+            {program.tracks.map((track, programIndex) => (
+              <Flex
+                direction="column"
+                gap={{ initial: '6', md: '8' }}
+                key={track.name + `-track-${programIndex}`}
+              >
+                {track.programItems.map((programItem, cardIndex) => (
+                  <Card
+                    item={programItem}
+                    route="program"
+                    showTypeBadge
+                    key={
+                      programItem.title +
+                      `-big-card-${programIndex}-${cardIndex}`
+                    }
+                  />
                 ))}
               </Flex>
             ))}

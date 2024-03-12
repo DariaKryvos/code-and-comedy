@@ -1,3 +1,5 @@
+import styles from './banner-image.module.scss'
+
 interface Props {
   imageUrl: string
   altText: string
@@ -5,7 +7,7 @@ interface Props {
 
 export default function BannerImage(props: Props) {
   return (
-    <div>
+    <div className={styles.imageWrapper}>
       <img
         loading="eager"
         src={props.imageUrl}
