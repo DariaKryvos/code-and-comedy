@@ -1,14 +1,19 @@
 import LogoIcon from '../../atoms/LogoIcon/LogoIcon'
 import styles from './TopBarMolecule.module.scss'
 import { HamburgerMenu } from '../../atoms/HamburgerMenu/HamburgerMenu'
-import { useNavigate } from 'react-router-dom'
+import { useMediaQuery } from '@uidotdev/usehooks'
+import { LinkButton } from '../../atoms/link-button/link-button'
 
 export const TopBarMolecule = () => {
-  const navigate = useNavigate()
-
+  const isSmallDevice = useMediaQuery('only screen and (max-width : 767px)')
   return (
-    <div className={styles.topBar}>
-      <LogoIcon navigate={() => navigate('/')} />
+    <div className={styles.TopBar}>
+      <LogoIcon />
+      {!isSmallDevice && (
+        <div className={styles.linkButtonClass}>
+          <LinkButton url={'#'} />
+        </div>
+      )}
       <HamburgerMenu />
     </div>
   )
