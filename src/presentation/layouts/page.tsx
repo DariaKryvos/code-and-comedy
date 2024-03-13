@@ -20,7 +20,7 @@ export const PageLayout = ({
 }: PageLayoutProps) => (
   <>
     <HeaderOrganism
-      imageUrl={pageBannerImage ?? '/Microphone02.jpg'}
+      imageUrl={pageBannerImage ?? '/Banner3.jpg'}
       altText="Banner"
     />
 
