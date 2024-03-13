@@ -4,6 +4,7 @@ import { ProgramItemPage } from '~/presentation/pages/program-item/program-item'
 import { SpeakerPage } from '~/presentation/pages/speakers/speaker'
 import { SpeakersPage } from '~/presentation/pages/speakers/speakers'
 import Venue from '~/presentation/pages/venue/venue.tsx'
+import { About } from '~/presentation/pages/about/about'
 import { WorkshopPage } from '~/presentation/pages/workshops/workshop'
 import { Workshops } from '~/presentation/pages/workshops/workshops'
 import './App.scss'
@@ -37,6 +38,10 @@ const router = createBrowserRouter([
   {
     path: 'venue',
     element: <Venue />,
+  },
+  {
+    path: 'about',
+    element: <About />,
   },
 ])
 
