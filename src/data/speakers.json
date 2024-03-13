@@ -6,11 +6,11 @@
     "image": "/fallback-avatar.jpg",
     "socials": [
       {
-        "url": "github.com",
+        "url": "https://github.com",
         "iconName": "GitHub"
       },
       {
-        "url": "twitter.com",
+        "url": "https://twitter.com",
         "iconName": "Twitter"
       }
     ]
