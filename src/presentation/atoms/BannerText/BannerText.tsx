@@ -1,6 +1,7 @@
 import { Container, Heading, Text } from '@radix-ui/themes'
 import styles from './BannerText.module.scss'
-import textData from './BannerTextData.json'
+import textData from '../../../data/banner.json'
+import { LinkButton } from '../link-button/link-button'
 
 interface BannerTextData {
   date: string
@@ -21,6 +22,9 @@ export default function BannerText() {
         <Text className={styles.bannerTextHeadingDescription} weight="regular">
           {text.description}
         </Text>
+        <div className={styles.linkButtonClass}>
+          <LinkButton url={'#'} />
+        </div>
       </Container>
     </div>
   )

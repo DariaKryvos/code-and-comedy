@@ -103,7 +103,7 @@ export const Card = ({ item, route, showTypeBadge }: CardProps) => {
             >
               {url ? (
                 <a href={url} target="_blank" className={styles.cardCta}>
-                  Register
+                  Read more
                   <ChevronRightIcon />
                 </a>
               ) : (

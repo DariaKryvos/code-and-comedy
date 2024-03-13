@@ -1,32 +1,33 @@
 .bannerText {
   display: flex;
   position: absolute;
-  top: 20%;
+  top: 15%;
   padding: 0 2rem;
   & &Heading {
     display: flex;
     flex-direction: column;
     &Date {
+      color: white;
       text-align: center;
       font-weight: 700;
       font-size: 1.25rem;
       font-family: 'Inria Sans';
 
       @include breakpoint-up(tablet-portrait) {
-        font-size: 1.75rem;
+        font-size: 2rem;
         padding-bottom: 1rem;
       }
       @include breakpoint-up(tablet-landscape) {
         padding-bottom: 3rem;
-        font-size: 2rem;
+        font-size: 3rem;
       }
       @include breakpoint-up(laptop) {
         padding-bottom: 3rem;
-        font-size: 3rem;
+        font-size: 4rem;
       }
     }
     &Event {
-      text-align: left;
+      color: white;
       font-weight: 700;
       font-size: 1rem;
       font-family: 'Inria Sans';
@@ -43,13 +44,12 @@
     }
     &Description {
       display: none;
-      color: $dark-grey;
-      text-align: left;
+      color: rgb(255, 252, 252);
       font-family: 'Inria Sans';
       @include breakpoint-up(tablet-portrait) {
         display: block;
         font-size: 0.75rem;
-        width: 320px;
+        width: 400px;
       }
       @include breakpoint-up(tablet-landscape) {
         width: 450px;
@@ -60,5 +60,21 @@
         font-size: 1.5rem;
       }
     }
+  }
+}
+
+.linkButtonClass a {
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 1rem 4rem;
+  @include breakpoint-up(tablet-portrait) {
+    margin-top: 1rem;
+    font-size: 1.25rem;
+    padding: 1.5rem 6rem;
+  }
+  @include breakpoint-up(tablet-landscape) {
+    font-size: 1.5rem;
+    font-weight: 700;
+    padding: 1.75rem 9rem;
   }
 }

@@ -19,6 +19,7 @@
       margin: 4rem 0;
       width: 66vw;
       gap: 3rem;
+      background-image: none;
       font-size: 1.25rem;
       font-family: 'Inria Sans';
       background-color: $white;
@@ -38,7 +39,15 @@
 
 .Navlinks {
   display: flex;
-  background: var(--Third-Color, #ebebeb);
+  background-image: linear-gradient(
+    45deg,
+    rgba(98, 34, 179, 0.2),
+    rgba(137, 40, 144, 0.2),
+    rgba(207, 2, 43, 0.2),
+    rgba(255, 177, 93, 0.2)
+  );
+  box-shadow: inset 0 0 0 1px #fff;
+  background-color: rgba(255, 255, 255, 0.932);
   border-radius: 50px;
   padding: 0.75rem 4rem;
   gap: 1.25rem;
