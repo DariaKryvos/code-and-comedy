@@ -13,12 +13,15 @@ export const WorkshopPage = () => {
   const speaker = getSpeakerById(workshop.speakerId)
 
   return (
-    <PageLayout pageTitle="">
+    <PageLayout pageTitle="Workshop">
       <WorkshopDetailCard workshop={workshop} speaker={speaker} />
 
       {speaker && <Speaker speaker={speaker} />}
 
-      <WorkshopDetails details={workshop.description} />
+      <WorkshopDetails
+        details={workshop.description}
+        heading={'Workshop details'}
+      />
 
       <WorkshopPrerequisites
         steps={workshop.preparationSteps}

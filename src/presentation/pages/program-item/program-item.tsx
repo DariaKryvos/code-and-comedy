@@ -14,7 +14,7 @@ export const ProgramItemPage = () => {
     : undefined
 
   return (
-    <PageLayout pageTitle="">
+    <PageLayout pageTitle="Program">
       <WorkshopDetailCard workshop={program} speaker={speaker} />
 
       {speaker && <Speaker speaker={speaker} />}

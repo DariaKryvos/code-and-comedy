@@ -19,12 +19,12 @@ export const SpeakerCard = ({ speaker }: SpeakerCardProps) => {
   }
 
   return (
-    <Card className={styles.card}>
+    <Card className={styles.card} onClick={handleNavigation}>
       <img
         className={styles.cardImage}
         src={speaker.image}
         height="200"
-        onClick={handleNavigation}
+        alt={speaker.name}
       />
 
       <div className={styles.cardBody}>
