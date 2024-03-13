@@ -4,10 +4,14 @@ import { Workshop } from '~/types/workshop'
 import styles from './details.module.scss'
 
 type WorkshopDetailsProps = {
+  heading?: string
   details: Workshop['description']
 }
 
-export const WorkshopDetails = ({ details }: WorkshopDetailsProps) => (
+export const WorkshopDetails = ({
+  details,
+  heading = 'Details',
+}: WorkshopDetailsProps) => (
   <Container size="4" className={styles.workshopDetails}>
     <Heading
       as="h3"
@@ -15,7 +19,7 @@ export const WorkshopDetails = ({ details }: WorkshopDetailsProps) => (
       weight="bold"
       className={styles.workshopDetailsHeading}
     >
-      Workshop details
+      {heading}
     </Heading>
 
     <div className={styles.workshopDetailsText}>

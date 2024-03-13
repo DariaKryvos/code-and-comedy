@@ -11,7 +11,7 @@ export const SpeakerPage = () => {
   const speaker: SpeakerType = location.state.speaker
 
   return (
-    <PageLayout pageTitle={speaker.name}>
+    <PageLayout pageTitle={'Speaker'}>
       <Speaker speaker={speaker} />
 
       {speaker.socials && (
