@@ -43,3 +43,14 @@
     width: 275px;
   }
 }
+
+.linkButtonClass a {
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 1rem 4rem;
+  @include breakpoint-up(tablet-portrait) {
+    margin-top: 1rem;
+    font-size: 1.25rem;
+    padding: 1.5rem 6rem;
+  }
+}
