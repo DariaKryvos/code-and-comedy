@@ -18,7 +18,7 @@ function Venue() {
           <span className={styles.address}>Ringwade 1, 3439 LM Nieuwegein</span>
 
           <div className={styles.eventTime}>
-            <p>June 15, 2024</p>
+            <p>June 13, 2024</p>
             <p>17:00 - 22:00</p>
           </div>
 
@@ -40,9 +40,9 @@ function Venue() {
               <div>
                 <p className={styles.directionType}>Public transport:</p>
                 <p>
-                  At Utrecht Centraal, take BUS 65/74/77 or Tram 60, both stop
-                  at Westraven, from there it’s a 5-10 min walk to the Ordina
-                  office.
+                  At Utrecht Centraal, take BUS 65/74/77 or Tram 20,21, both
+                  stop at Westraven, from there it’s a 5-10 min walk to the
+                  Ordina office.
                 </p>
               </div>
             </div>
