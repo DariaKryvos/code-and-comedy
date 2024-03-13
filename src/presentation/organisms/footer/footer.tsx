@@ -17,7 +17,7 @@ export const Footer = () => {
           </Text>
 
           <Text size="3" color="#646464">
-            Your source for coding and comedy events since 2022
+            Your source for coding and comedy events since 2017
           </Text>
         </Box>
 
