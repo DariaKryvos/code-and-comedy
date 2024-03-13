@@ -1,3 +1,19 @@
+# Production release
+
+The site is hosted on Azure. Deploy changes to production with the following procedure:
+
+- After you have implemented a new feature it should first be merged to master branch.
+- Check that everything on site seems to be in order and working
+- After you are sure everything works merge main to production. (Don't delete main branch!)
+- If merging locally push Production branch to GitHub with command: git push
+- You can then see the workflow running in GitHub repo's actions: https://github.com/Ordina-Group/Code-And-Comedy/actions
+- After pipeline is finished running it should be available at (current url) https://code-comedy.azurewebsites.net/
+
+Azure dashboard can be accessed here:
+https://portal.azure.com/#@ordinanlosd.onmicrosoft.com/resource/subscriptions/e9a05a42-8f07-4811-b61b-e0dd1c90e571/resourceGroups/jsroots-code-comedy/overview
+
+if you don't have access contact Michael Awad or Ricky van Rijn.
+
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
