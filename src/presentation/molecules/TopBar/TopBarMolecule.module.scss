@@ -4,14 +4,23 @@
   background-color: white;
   z-index: 1000;
   width: 100%;
-  padding: 0 6rem 0 1rem;
+  padding: 0 3rem 0 1rem;
   align-items: center;
   justify-content: space-between;
+  @include breakpoint-up(tablet-portrait) {
+    padding: 0 6rem 0 1rem;
+  }
 }
 
 .linkButtonClass a {
-  font-size: 1rem;
   margin-top: 1rem;
-  padding: 1.5rem 2.5rem;
+  padding: 1rem 1.5rem;
   font-weight: 700;
+  margin-left: 1rem;
+  @include breakpoint-up(phone-landscape) {
+    font-size: 1rem;
+    margin-top: 1rem;
+    padding: 1.5rem 2.5rem;
+    font-weight: 700;
+  }
 }

@@ -1,13 +1,10 @@
 import styles from './static.module.scss'
 import { PageLayout } from '~/presentation/layouts/page'
-// import { Speaker } from '~/presentation/organisms/speaker/details/details'
-// import { useLocation } from 'react-router-dom'
-// import { type Speaker as SpeakerType } from '~/types/speaker'
+import { Speaker } from '~/presentation/organisms/speaker/details/details'
+import { getSpeakers } from '~/utils/data'
 
 export const Static = () => {
-  //   const location = useLocation()
-  //   const speaker: SpeakerType = location.state.speaker
-
+  const speakers = getSpeakers()
   return (
     <PageLayout pageTitle="Introduction">
       <div className={styles.text}>
@@ -26,18 +23,20 @@ export const Static = () => {
         <div>
           Join us for an unforgettable evening where you’ll expand your
           horizons, network, and explore the endless possibilities of the tech
-          industry.
-        </div>
-        <div>
-          The evening will start with a keynote talk followed by some awesome
-          breakout sessions around software development topics.
-        </div>
-        <div>
-          At the end of the evening there will be a comedian who will finish the
+          industry. The evening will start with a keynote talk followed by some
+          awesome breakout sessions around software development topics. At the
+          end of the evening there will be a comedian who will finish the
           evening with a laugh.
         </div>
       </div>
-      {/* <Speaker speaker={speaker} /> */}
+
+      <ol>
+        {speakers.map((speaker, index) => (
+          <li key={index} className={styles.speackerCart}>
+            <Speaker speaker={speaker} />
+          </li>
+        ))}
+      </ol>
     </PageLayout>
   )
 }

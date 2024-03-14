@@ -1,6 +1,7 @@
 [
   {
     "id": 1,
+    "subtext": "This years’s comedy act is ",
     "name": "Jan Jaap van der Wal",
     "description": "Jan Jaap van der Wal is a renowned Dutch comedian celebrated for his sharp wit, observational humor, and charismatic stage presence. Jan Jaap has carved a distinctive niche in the comedy scene with his insightful commentary on contemporary culture and politics. With a career spanning over two decades, he is delighting audiences with his hilarious performances on stage, television, and radio. Jan Jaap's unique blend of satire and storytelling ensures that each of his shows is a captivating and unforgettable experience.",
     "notes": "NB: Jan Jaap his comedy act on Code and Comedy will be in Dutch",
@@ -18,30 +19,12 @@
   },
   {
     "id": 2,
-    "name": "John Developer",
-    "description": "Lorizzle we gonna chung dolizzle sit amizzle, consectetuer my shizz yo mamma. doggy velit, fo shizzle volutpizzle, boofron ass, gravida vizzle, arcu. Pellentesque check it out tortizzle. Shit erizzle.",
-    "image": "/fallback-avatar.jpg",
-    "socials": [
-      {
-        "url": "https://github.com",
-        "iconName": "GitHub"
-      },
-      {
-        "url": "https://twitter.com",
-        "iconName": "Twitter"
-      }
-    ]
-  },
-  {
-    "id": 3,
-    "name": "John Developer",
-    "description": "Lorizzle ipsizzle dizzle break yo neck, yall amizzle, daahng dawg adipiscing elit. Go to hizzle sapien velizzle, daahng dawg volutpizzle, suscipit quizzle, gravida vel, crazy. Pellentesque ma nizzle tortor. Sed erizzle.",
+    "subtext": "Keynote speaker will be announced soon ...",
     "image": "/fallback-avatar.jpg"
   },
   {
-    "id": 4,
-    "name": "John Developer",
-    "description": "Lorem ipsizzle dolor sit phat, daahng dawg that's the shizzle da bomb. I'm in the shizzle sapizzle velizzle, aliquet volutpizzle, ma nizzle quis, tellivizzle vel, arcu. Pellentesque fo shizzle tortor. Pizzle erizzle.",
+    "id": 3,
+    "subtext": " Comming soon!",
     "image": "/fallback-avatar.jpg"
   }
 ]

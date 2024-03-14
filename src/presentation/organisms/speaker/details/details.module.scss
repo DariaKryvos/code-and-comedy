@@ -26,3 +26,16 @@
     margin-bottom: 3rem;
   }
 }
+
+.speakerName span {
+  color: rgb(253, 6, 175);
+}
+
+:nth-child(n) .speakerDescription {
+  margin-top: 1rem;
+}
+
+:nth-child(n) .speakerNotes {
+  font-weight: bold;
+  margin-top: 1rem;
+}
