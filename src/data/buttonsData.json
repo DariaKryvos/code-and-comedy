@@ -16,7 +16,7 @@
     "route": "/venue"
   },
   {
-    "label": "Register",
-    "route": "/register"
+    "label": "About",
+    "route": "/about"
   }
 ]

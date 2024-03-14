@@ -1,6 +1,6 @@
 import styles from './AnchorMenu.module.scss'
 import { NavLink } from 'react-router-dom'
-import buttonsData from './buttonsData.json'
+import buttonsData from '../../../data/buttonsData.json'
 
 interface ButtonData {
   label: string

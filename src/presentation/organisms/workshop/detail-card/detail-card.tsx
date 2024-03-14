@@ -7,6 +7,7 @@ import { Workshop } from '~/types/workshop'
 import { formatDate } from '~/utils/intl'
 import { getWorkshopDurationLabel } from '~/utils/workshops'
 import styles from './detail-card.module.scss'
+import { LinkButton } from '~/presentation/atoms/link-button/link-button'
 
 type WorkshopDetailCardProps = {
   workshop: Workshop | ProgramItem
@@ -27,9 +28,9 @@ export const WorkshopDetailCard = ({
 
           <Text size="2">{workshop.description}</Text>
 
-          <a href={workshop.url} target="_blank" className={styles.cardCta}>
-            Register
-          </a>
+          <div className={styles.linkButtonClass}>
+            <LinkButton url={'#'} />
+          </div>
         </div>
 
         {/* TODO:LR - potentially add this image back */}
