@@ -4,6 +4,7 @@ export type Speaker = {
   id: number
   name: string
   description: string
+  notes: string
   image: string
   socials?: Social[]
 }
