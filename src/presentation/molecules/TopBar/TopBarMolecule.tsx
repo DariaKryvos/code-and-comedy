@@ -1,4 +1,4 @@
-import LogoIcon from '../../atoms/LogoIcon/LogoIcon'
+import { Logo } from '../../atoms/logo/logo'
 import styles from './TopBarMolecule.module.scss'
 import { HamburgerMenu } from '../../atoms/HamburgerMenu/HamburgerMenu'
 import { useMediaQuery } from '@uidotdev/usehooks'
@@ -8,12 +8,8 @@ export const TopBarMolecule = () => {
   const isSmallDevice = useMediaQuery('only screen and (max-width : 767px)')
   return (
     <div className={styles.TopBar}>
-      <LogoIcon />
-      {!isSmallDevice && (
-        <div className={styles.linkButtonClass}>
-          <LinkButton url={'#'} />
-        </div>
-      )}
+      <Logo />
+      {!isSmallDevice && <LinkButton url={'#'} size="4" />}
       <HamburgerMenu />
     </div>
   )

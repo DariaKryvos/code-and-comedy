@@ -8,6 +8,7 @@ import {
   Heading,
 } from '@radix-ui/themes'
 import { useNavigate } from 'react-router'
+import { ExternalLink } from '~/presentation/atoms/external-link/external-link'
 import { Text } from '~/presentation/atoms/text/text'
 import { TimeBadge } from '~/presentation/atoms/time-badge/time-badge'
 import { ProgramItem } from '~/types/program-item'
@@ -102,10 +103,10 @@ export const Card = ({ item, route, showTypeBadge }: CardProps) => {
               asChild={!!url}
             >
               {url ? (
-                <a href={url} target="_blank" className={styles.cardCta}>
+                <ExternalLink url={url} className={styles.cardCta}>
                   Read more
                   <ChevronRightIcon />
-                </a>
+                </ExternalLink>
               ) : (
                 <>
                   Read more
