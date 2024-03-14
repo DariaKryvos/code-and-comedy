@@ -2,6 +2,7 @@ import { Box, Flex, Separator } from '@radix-ui/themes'
 import { Text } from '~/presentation/atoms/text/text'
 import { getPartners } from '~/utils/data'
 import styles from './footer.module.scss'
+import { ExternalLink } from '~/presentation/atoms/external-link/external-link'
 
 export const Footer = () => {
   const partners = getPartners()
@@ -28,9 +29,8 @@ export const Footer = () => {
           className={styles.footerLogos}
         >
           {partners.map((partner) => (
-            <a
-              href={partner.url}
-              target="_blank"
+            <ExternalLink
+              url={partner.url}
               title={partner.name}
               key={partner.name}
               className={styles.footerLogosLink}
@@ -39,7 +39,7 @@ export const Footer = () => {
                 src={partner.image}
                 width={partner.name === 'Tobania' ? '75' : '150'}
               />
-            </a>
+            </ExternalLink>
           ))}
         </Flex>
       </Flex>
