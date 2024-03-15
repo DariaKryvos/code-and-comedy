@@ -79,8 +79,6 @@
 
 .linkButtonClass a,
 .linkButtonClass span {
-  font-size: 0.75rem;
-  font-weight: 600;
   padding: 1rem 4rem;
   margin-top: 0.75rem;
   @include breakpoint-up(phone-landscape) {
