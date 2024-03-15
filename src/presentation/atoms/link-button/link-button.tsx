@@ -7,7 +7,7 @@ type LinkButton = {
   size?: Responsive<'1' | '2' | '3' | '4'>
 }
 
-export const LinkButton = ({ url, size = '3' }: LinkButton) => (
+export const LinkButton = ({ url, size = '2' }: LinkButton) => (
   <Button variant="solid" size={size} asChild>
     <ExternalLink url={url} className={styles.buttonCta}>
       Join Event

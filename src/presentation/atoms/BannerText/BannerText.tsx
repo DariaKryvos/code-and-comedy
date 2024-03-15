@@ -23,7 +23,7 @@ export default function BannerText() {
           {text.description}
         </Text>
         <div className={styles.linkButtonClass}>
-          <LinkButton url={'#'} />
+          <LinkButton url={'#'} size="4" />
         </div>
       </Container>
     </div>

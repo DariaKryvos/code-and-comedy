@@ -11,7 +11,7 @@ export const TopBarMolecule = () => {
       <Logo />
       {/* {!isSmallDevice && ( */}
       <div className={styles.linkButtonClass}>
-        <LinkButton url={'#'} />
+        <LinkButton url={'#'} size="4" />
       </div>
       {/* )} */}
       {/* <HamburgerMenu /> // Comented for the static page */}
