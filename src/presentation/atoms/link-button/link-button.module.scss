@@ -1,13 +1,12 @@
 .button {
   &Cta {
-    // TODO:LR - convert colours, fonts and such to SCSS variables
-    background-image: linear-gradient(
-      45deg,
-      #4c1f82,
-      #892890,
-      #cf022b,
-      #ffb15d
-    );
+    @include bg-gradient(45deg);
+
+    cursor: pointer;
     font-family: 'Inria Sans';
+    font-size: 1rem;
+    font-weight: 700 !important; // TODO:LR - prevent using important
+    margin-top: 1rem;
+    padding: 1.5rem 2.5rem;
   }
 }

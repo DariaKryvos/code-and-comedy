@@ -1,4 +1,4 @@
-.logoIcon {
+.logo {
   display: flex;
   height: 6rem;
   margin-top: 1rem;
@@ -6,11 +6,5 @@
   img {
     width: auto;
     height: 100%;
-  }
-}
-
-.clickable {
-  img {
-    cursor: pointer;
   }
 }
