@@ -1,4 +1,4 @@
-import AnchorMenu from '../AnchorMenu/AnchorMenu'
+// import AnchorMenu from '../AnchorMenu/AnchorMenu'
 import BannerImage from '../../atoms/BannerImage/BannerImage'
 import './BannerMolecule.scss'
 import BannerText from '../../atoms/BannerText/BannerText'
@@ -12,7 +12,7 @@ export const BannerMolecule = (props: Props) => {
     <div className="Banner">
       <BannerImage imageUrl={props.imageUrl} altText={props.altText} />
       <BannerText />
-      <AnchorMenu isOpen={false} />
+      {/* <AnchorMenu isOpen={false} /> // Comented for the static page*/}
     </div>
   )
 }

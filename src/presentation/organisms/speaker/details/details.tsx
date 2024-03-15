@@ -16,13 +16,17 @@ export const Speaker = ({ speaker }: SpeakerProps) => (
       alt={speaker.name}
     />
 
-    <div>
+    <div className={styles.speakerText}>
       <Heading as="h2" size="7" className={styles.speakerName}>
-        {speaker.name}
+        {speaker.subtext}
+        <span>{speaker.name}</span>
       </Heading>
 
-      <Text weight="regular" size="2">
+      <Text weight="regular" size="2" className={styles.speakerDescription}>
         {speaker.description}
+      </Text>
+      <Text weight="regular" size="2" className={styles.speakerNotes}>
+        {speaker.notes}
       </Text>
     </div>
   </section>

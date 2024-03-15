@@ -1,0 +1,16 @@
+.text {
+  display: block;
+  margin-bottom: 5rem;
+  text-align: justify;
+  padding: 0 1rem;
+  @include breakpoint-up(phone-landscape) {
+    padding: 0;
+  }
+}
+
+.speakerCard {
+  padding: 0 1rem;
+  @include breakpoint-up(phone-landscape) {
+    padding: 0;
+  }
+}

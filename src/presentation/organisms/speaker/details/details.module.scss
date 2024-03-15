@@ -17,8 +17,23 @@
     border-radius: 0.75rem;
     justify-self: center;
   }
+}
 
-  &Name {
-    margin-bottom: 1rem;
+.speakerText {
+  @include breakpoint-up(tablet-landscape) {
+    width: 700px;
   }
+}
+.speakerName span {
+  color: $pink;
+  margin-left: 0.5rem;
+}
+
+:nth-child(n) .speakerDescription {
+  margin-top: 1rem;
+}
+
+:nth-child(n) .speakerNotes {
+  font-weight: bold;
+  margin-top: 1rem;
 }
