@@ -77,7 +77,7 @@ export const Card = ({ item, route, showTypeBadge }: CardProps) => {
               size="4"
               onClick={() =>
                 navigate(
-                  `/speakers/${speaker.name.toLowerCase().replace(/ /g, '-')}`,
+                  `/speakers/${speaker.name?.toLowerCase().replace(/ /g, '-')}`,
                   { state: { speaker } },
                 )
               }
