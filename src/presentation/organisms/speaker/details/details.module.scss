@@ -28,7 +28,8 @@
 }
 
 .speakerName span {
-  color: rgb(253, 6, 175);
+  color: $pink;
+  margin-left: 0.5rem;
 }
 
 :nth-child(n) .speakerDescription {

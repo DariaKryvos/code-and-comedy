@@ -2,8 +2,15 @@
   display: block;
   margin-bottom: 5rem;
   text-align: justify;
+  padding: 0 1rem;
+  @include breakpoint-up(phone-landscape) {
+    padding: 0;
+  }
 }
 
-.speackerCart {
-  text-align: justify;
+.speakerCard {
+  padding: 0 1rem;
+  @include breakpoint-up(phone-landscape) {
+    padding: 0;
+  }
 }

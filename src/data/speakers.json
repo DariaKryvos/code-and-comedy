@@ -1,21 +1,11 @@
 [
   {
     "id": 1,
-    "subtext": "This years’s comedy act is ",
+    "subtext": "This years’s comedy act is",
     "name": "Jan Jaap van der Wal",
     "description": "Jan Jaap van der Wal is a renowned Dutch comedian celebrated for his sharp wit, observational humor, and charismatic stage presence. Jan Jaap has carved a distinctive niche in the comedy scene with his insightful commentary on contemporary culture and politics. With a career spanning over two decades, he is delighting audiences with his hilarious performances on stage, television, and radio. Jan Jaap's unique blend of satire and storytelling ensures that each of his shows is a captivating and unforgettable experience.",
     "notes": "NB: Jan Jaap his comedy act on Code and Comedy will be in Dutch",
-    "image": "/jan_jaap_van_der_wal_0.jpg",
-    "socials": [
-      {
-        "url": "https://github.com",
-        "iconName": "GitHub"
-      },
-      {
-        "url": "https://twitter.com/JanJaapvdWaI",
-        "iconName": "Twitter"
-      }
-    ]
+    "image": "/jan_jaap_van_der_wal_0.jpg"
   },
   {
     "id": 2,
@@ -24,7 +14,7 @@
   },
   {
     "id": 3,
-    "subtext": " Comming soon!",
+    "subtext": "Coming soon!",
     "image": "/fallback-avatar.jpg"
   }
 ]

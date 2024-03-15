@@ -12,10 +12,12 @@ export const Static = () => {
           The conference for and by developers where code and humour come
           together.
         </p>
-        Code & Comedy is back for its 6th edition, and we’re bringing together a
-        vibrant community of 250 developers ready to code, laugh, and inspire.
-        You can expect inspiration, uplifting stories, and connect with your
-        fellow devs.
+        <div>
+          Code & Comedy is back for its 6th edition, and we’re bringing together
+          a vibrant community of 250 developers ready to code, laugh, and
+          inspire. You can expect inspiration, uplifting stories, and connect
+          with your fellow devs.
+        </div>
         <p>
           This year is all about “AI” – we’re diving into the exciting blend of
           AI technology and developing.
@@ -30,13 +32,13 @@ export const Static = () => {
         </div>
       </div>
 
-      <ol>
+      <div className={styles.speakerCard}>
         {speakers.map((speaker, index) => (
-          <li key={index} className={styles.speackerCart}>
+          <div key={index}>
             <Speaker speaker={speaker} />
-          </li>
+          </div>
         ))}
-      </ol>
+      </div>
     </PageLayout>
   )
 }
