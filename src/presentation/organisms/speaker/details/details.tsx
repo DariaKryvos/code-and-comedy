@@ -16,7 +16,7 @@ export const Speaker = ({ speaker }: SpeakerProps) => (
       alt={speaker.name}
     />
 
-    <div>
+    <div className={styles.speakerText}>
       <Heading as="h2" size="7" className={styles.speakerName}>
         {speaker.subtext}
         <span>{speaker.name}</span>
