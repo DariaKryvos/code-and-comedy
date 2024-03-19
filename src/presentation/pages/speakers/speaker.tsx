@@ -13,8 +13,7 @@ export const SpeakerPage = () => {
   return (
     <PageLayout pageTitle={'Speaker'}>
       <Speaker speaker={speaker} />
-
-      {speaker.socials && (
+      {speaker.socials.length > 0 && (
         <section className={styles.speakerSocials}>
           <Heading
             as="h3"
@@ -25,10 +24,9 @@ export const SpeakerPage = () => {
           </Heading>
 
           <Flex direction={{ initial: 'column', md: 'row' }} gap="4">
-            {speaker.socials.length > 0 &&
-              speaker.socials.map((social, index) => (
-                <SocialLink social={social} key={index} />
-              ))}
+            {speaker.socials.map((social, index) => (
+              <SocialLink social={social} key={index} />
+            ))}
           </Flex>
         </section>
       )}

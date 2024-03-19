@@ -1,5 +1,5 @@
 import { createBrowserRouter, RouterProvider } from 'react-router-dom'
-// import { HomePage } from '~/presentation/pages/homepage/homepage'
+import { HomePage } from '~/presentation/pages/homepage/homepage'
 import { ProgramItemPage } from '~/presentation/pages/program-item/program-item'
 import { SpeakerPage } from '~/presentation/pages/speakers/speaker'
 import { SpeakersPage } from '~/presentation/pages/speakers/speakers'
@@ -8,15 +8,12 @@ import { About } from '~/presentation/pages/about/about'
 import { WorkshopPage } from '~/presentation/pages/workshops/workshop'
 import { Workshops } from '~/presentation/pages/workshops/workshops'
 import './App.scss'
-import { Static } from '~/presentation/pages/static/static'
 
 const router = createBrowserRouter([
   {
     path: '/',
-    element: <Static />,
-    errorElement: <Static />,
-    // element: <HomePage />,
-    // errorElement: <HomePage />,
+    element: <HomePage />,
+    errorElement: <HomePage />,
   },
   {
     path: 'program/:slug',
