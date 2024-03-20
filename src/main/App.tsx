@@ -8,12 +8,13 @@ import { About } from '~/presentation/pages/about/about'
 import { WorkshopPage } from '~/presentation/pages/workshops/workshop'
 import { Workshops } from '~/presentation/pages/workshops/workshops'
 import './App.scss'
+import PageNotFound from '~/presentation/pages/page-not-found/page-not-found.tsx'
 
 const router = createBrowserRouter([
   {
     path: '/',
     element: <HomePage />,
-    errorElement: <HomePage />,
+    errorElement: <PageNotFound />,
   },
   {
     path: 'program/:slug',
