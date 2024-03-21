@@ -12,6 +12,10 @@ The site is hosted on Azure. Deploy changes to production with the following pro
 Azure dashboard can be accessed here:
 https://portal.azure.com/#@ordinanlosd.onmicrosoft.com/resource/subscriptions/e9a05a42-8f07-4811-b61b-e0dd1c90e571/resourceGroups/jsroots-code-comedy/overview
 
+# Google maps api
+
+- For the Google Maps api a valid api key is needed in the .env file.
+
 if you don't have access contact Michael Awad or Ricky van Rijn.
 
 # React + TypeScript + Vite
