@@ -1,5 +1,7 @@
 import styles from './about.module.scss'
 import { PageLayout } from '~/presentation/layouts/page'
+import PastEvents from '~/presentation/organisms/past-events/past-events.tsx'
+import { getPastEventImages } from '~/utils/data.ts'
 
 export const About = () => {
   return (
@@ -31,6 +33,8 @@ export const About = () => {
           evening with a laugh.
         </div>
       </div>
+
+      <PastEvents images={getPastEventImages()} />
     </PageLayout>
   )
 }

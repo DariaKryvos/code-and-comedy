@@ -2,8 +2,9 @@ import { Box, Flex, Grid, Heading, Tabs } from '@radix-ui/themes'
 import { useMediaQuery } from '@uidotdev/usehooks'
 import { PageLayout } from '~/presentation/layouts/page'
 import { Card } from '~/presentation/organisms/card/card'
-import { getFullProgram } from '~/utils/data'
+import { getFullProgram, getPastEventImages } from '~/utils/data'
 import styles from './homepage.module.scss'
+import PastEvents from '~/presentation/organisms/past-events/past-events.tsx'
 
 export const HomePage = () => {
   const isSmallDevice = useMediaQuery('only screen and (max-width: 1024px)')
@@ -90,6 +91,8 @@ export const HomePage = () => {
           </Grid>
         </>
       )}
+
+      <PastEvents images={getPastEventImages()} />
     </PageLayout>
   )
 }

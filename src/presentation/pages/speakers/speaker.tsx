@@ -11,7 +11,7 @@ export const SpeakerPage = () => {
   const speaker: SpeakerType = location.state.speaker
 
   return (
-    <PageLayout pageTitle={'Speaker'}>
+    <PageLayout pageTitle={''}>
       <Speaker speaker={speaker} />
       {speaker.socials.length > 0 && (
         <section className={styles.speakerSocials}>

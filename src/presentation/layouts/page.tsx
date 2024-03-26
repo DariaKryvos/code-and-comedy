@@ -26,7 +26,6 @@ export const PageLayout = ({
 
     <Container size="4" className={styles.page}>
       <PageHeader title={pageTitle} countTitle={pageCountTitle} />
-
       {children}
     </Container>
 

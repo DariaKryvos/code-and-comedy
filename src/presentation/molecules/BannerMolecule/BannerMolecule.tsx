@@ -1,4 +1,3 @@
-// import AnchorMenu from '../AnchorMenu/AnchorMenu'
 import BannerImage from '../../atoms/BannerImage/BannerImage'
 import './BannerMolecule.scss'
 import BannerText from '../../atoms/BannerText/BannerText'

@@ -2,11 +2,13 @@ import partners from '~/data/partners.json'
 import speakers from '~/data/speakers.json'
 import program from '~/data/program.json'
 import workshops from '~/data/workshops.json'
+import eventImages from '~/data/past-event-images.json'
 
 import { Partner } from '~/types/partner'
 import { Program } from '~/types/program'
 import { Speaker } from '~/types/speaker'
 import { Workshop } from '~/types/workshop'
+import { PastEventImage } from '~/types/past-event-image.ts'
 
 const isValidArray = <T>(data: unknown): data is T[] =>
   Array.isArray(data) && data.length > 0
@@ -36,4 +38,10 @@ export const getPartners = (): Partner[] => {
   if (!isValidArray<Partner>(partners)) throw new Error('Invalid data format')
 
   return partners
+}
+
+export const getPastEventImages = (): PastEventImage[] => {
+  if (!isValidArray(eventImages)) throw new Error('Invalid data format')
+
+  return eventImages
 }

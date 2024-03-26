@@ -7,7 +7,14 @@
   }
 
   &Logos {
+    margin-top: 1rem;
+
+    @include breakpoint-up(tablet-landscape) {
+      margin-top: 0;
+    }
+
     &Link {
+      height: 3rem;
       cursor: pointer;
       display: flex;
     }
