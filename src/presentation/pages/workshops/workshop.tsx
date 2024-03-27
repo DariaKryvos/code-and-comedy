@@ -18,10 +18,12 @@ export const WorkshopPage = () => {
 
       {speaker && <Speaker speaker={speaker} />}
 
-      <WorkshopDetails
-        details={workshop.description}
-        heading={'Workshop details'}
-      />
+      {workshop.details && (
+        <WorkshopDetails
+          details={workshop.details}
+          heading={'Workshop details'}
+        />
+      )}
 
       <WorkshopPrerequisites
         steps={workshop.preparationSteps}

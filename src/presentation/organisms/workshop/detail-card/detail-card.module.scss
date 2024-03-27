@@ -2,17 +2,9 @@
   padding: 1rem;
   margin-bottom: 4rem;
 
-  @include breakpoint-up(tablet-portrait) {
-    padding: 2rem 4rem;
-  }
-
   &Introduction {
     display: flex;
     flex-direction: column;
-
-    @include breakpoint-up(tablet-portrait) {
-      flex-direction: row;
-    }
 
     &Text {
       display: flex;

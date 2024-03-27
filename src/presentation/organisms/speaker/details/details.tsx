@@ -2,7 +2,6 @@ import { Heading } from '@radix-ui/themes'
 import { Text } from '~/presentation/atoms/text/text.tsx'
 import { Speaker as SpeakerType } from '~/types/speaker'
 import styles from './details.module.scss'
-import PurifiedText from '~/presentation/molecules/purified-text/purified-text.tsx'
 
 type SpeakerProps = {
   speaker: SpeakerType
@@ -24,7 +23,7 @@ export const Speaker = ({ speaker }: SpeakerProps) => (
       </Heading>
 
       <Text weight="regular" size="2" className={styles.speakerDescription}>
-        <PurifiedText text={speaker.description} />
+        {speaker.description}
       </Text>
       <Text weight="regular" size="2" className={styles.speakerNotes}>
         {speaker.notes}
