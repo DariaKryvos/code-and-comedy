@@ -1,29 +1,30 @@
-import { NavLink } from 'react-router-dom'
-import styles from '~/presentation/molecules/AnchorMenu/AnchorMenu.module.scss'
-import buttonsData from '~/data/buttonsData.json'
-
-interface ButtonData {
-  label: string
-  route: string
-}
-
-// const buttons: ButtonData[] = buttonsData
+import { Route, Routes, useLocation } from 'react-router-dom'
+import { HomePage } from '~/presentation/pages/homepage/homepage.tsx'
+import { ProgramItemPage } from '~/presentation/pages/program-item/program-item.tsx'
+import { SpeakersPage } from '~/presentation/pages/speakers/speakers.tsx'
+import { SpeakerPage } from '~/presentation/pages/speakers/speaker.tsx'
+import { Workshops } from '~/presentation/pages/workshops/workshops.tsx'
+import { WorkshopPage } from '~/presentation/pages/workshops/workshop.tsx'
+import PageNotFound from '~/presentation/pages/page-not-found/page-not-found.tsx'
+import Venue from '~/presentation/pages/venue/venue.tsx'
+import { About } from '~/presentation/pages/about/about.tsx'
 
 export default function RoutesWithAnimation() {
-  // const location = useLocation()
-  const buttons: ButtonData[] = buttonsData
+  const location = useLocation()
 
   return (
     <>
-      {buttons.map((value) => (
-        <NavLink
-          to={value.route}
-          key={value.label.toString()}
-          className={({ isActive }) => (isActive ? styles.activeLink : '')}
-        >
-          {value.label}
-        </NavLink>
-      ))}
+      <Routes location={location} key={location.key}>
+        <Route path="/" element={<HomePage />} />
+        <Route path="/program/:slug" element={<ProgramItemPage />} />
+        <Route path="/speakers" element={<SpeakersPage />} />
+        <Route path={'/speakers/:name'} element={<SpeakerPage />} />
+        <Route path={'/workshops'} element={<Workshops />} />
+        <Route path={'/workshops/:slug'} element={<WorkshopPage />} />
+        <Route path={'/venue'} element={<Venue />} />
+        <Route path={'/about'} element={<About />} />
+        <Route path="*" element={<PageNotFound />} />
+      </Routes>
     </>
   )
 }
