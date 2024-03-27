@@ -3,6 +3,7 @@ import { useNavigate } from 'react-router-dom'
 import { Text } from '~/presentation/atoms/text/text'
 import { Speaker } from '~/types/speaker'
 import styles from './card.module.scss'
+import PurifiedText from '~/presentation/molecules/purified-text/purified-text.tsx'
 
 type SpeakerCardProps = {
   speaker: Speaker
@@ -19,7 +20,7 @@ export const SpeakerCard = ({ speaker }: SpeakerCardProps) => {
   }
 
   return (
-    <Card className={styles.card}>
+    <Card className={styles.card} onClick={handleNavigation}>
       <img
         className={styles.cardImage}
         src={speaker.image}
@@ -29,16 +30,14 @@ export const SpeakerCard = ({ speaker }: SpeakerCardProps) => {
 
       <div className={styles.cardBody}>
         <Heading as="h2" size="4" className={styles.cardHeading}>
-          <span className={styles.cardLink}>{speaker.name}</span>
+          <span className={styles.cardLink} onClick={handleNavigation}>
+            {speaker.name}
+          </span>
         </Heading>
 
-        <Text as="p" size="3" charactersToClamp={300}>
-          {speaker.description}
+        <Text as="p" size="3">
+          <PurifiedText text={speaker.description} />
         </Text>
-
-        <button className={styles.cardButton} onClick={handleNavigation}>
-          Read more...
-        </button>
       </div>
     </Card>
   )
