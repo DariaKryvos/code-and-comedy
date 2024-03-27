@@ -1,12 +1,12 @@
 import { BrowserRouter } from 'react-router-dom'
-import RoutesWithAnimation from '~/presentation/molecules/routes-with-animation/routes-with-animation.tsx'
 import LocationProvider from '~/presentation/molecules/location-provider/location-provider.tsx'
+import PageRoutes from '~/presentation/molecules/page-routes/page-routes.tsx'
 
 const App = () => (
-  <div className="app-margin">
+  <div style={{ marginLeft: '2rem', marginRight: '2rem' }}>
     <BrowserRouter>
       <LocationProvider>
-        <RoutesWithAnimation />
+        <PageRoutes />
       </LocationProvider>
     </BrowserRouter>
   </div>

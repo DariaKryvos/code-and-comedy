@@ -9,7 +9,7 @@ import PageNotFound from '~/presentation/pages/page-not-found/page-not-found.tsx
 import Venue from '~/presentation/pages/venue/venue.tsx'
 import { About } from '~/presentation/pages/about/about.tsx'
 
-export default function RoutesWithAnimation() {
+export default function PageRoutes() {
   const location = useLocation()
 
   return (
