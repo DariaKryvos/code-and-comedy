@@ -24,7 +24,7 @@ export const WorkshopPrerequisites = ({
 
     <Grid columns={{ initial: '1', md: '2' }} gap={{ initial: '4', md: '8' }}>
       <ol className={styles.workshopPrerequisitesList}>
-        {steps.map((step, index) => (
+        {steps?.map((step, index) => (
           <WorkshopPrerequisite key={index} index={index} prerequisite={step} />
         ))}
       </ol>
