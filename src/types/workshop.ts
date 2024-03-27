@@ -13,5 +13,5 @@ export type Workshop = {
   slug: string
   url: string
   location: string
-  preparationSteps: string[]
+  preparationSteps?: string[]
 }

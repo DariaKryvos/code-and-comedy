@@ -6,6 +6,7 @@ import { WorkshopDetails } from '~/presentation/organisms/workshop/details/detai
 import { WorkshopPrerequisites } from '~/presentation/organisms/workshop/prerequisite/prerequisites'
 import { Workshop } from '~/types/workshop'
 import { getSpeakerById } from '~/utils/data'
+import styles from './workshop.module.scss'
 
 export const WorkshopPage = () => {
   const location = useLocation()
@@ -25,10 +26,14 @@ export const WorkshopPage = () => {
         />
       )}
 
-      <WorkshopPrerequisites
-        steps={workshop.preparationSteps}
-        image={workshop.images.thumbnail}
-      />
+      {workshop.preparationSteps && (
+        <div className={styles.preparationWrapper}>
+          <WorkshopPrerequisites
+            steps={workshop.preparationSteps}
+            image={workshop.images.thumbnail}
+          />
+        </div>
+      )}
     </PageLayout>
   )
 }
