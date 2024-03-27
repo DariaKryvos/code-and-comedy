@@ -11,18 +11,18 @@
   {
     "id": 2,
     "subtext": "Keynote speaker will be announced soon ...",
-    "name": "Ellen DeGeneres",
+    "name": "",
     "image": "/fallback-avatar.jpg",
-    "description": "<span>With a career spanning over two decades, he is delighting audiences with his hilarious performances on stage, television, and radio.</span> <span>Jan Jaap's unique blend of satire and storytelling ensures that each of his shows is a captivating and unforgettable experience.</span>",
+    "description": "",
     "notes": "",
     "socials": []
   },
   {
     "id": 3,
     "subtext": "Coming soon!",
-    "name": "John Oliver",
+    "name": "",
     "image": "/fallback-avatar.jpg",
-    "description": "<span> Jan Jaap has carved a distinctive niche in the comedy scene with his insightful commentary on contemporary culture and politics. With a career spanning over two decades, he is delighting audiences with his hilarious performances on stage, television, and radio.</span> <span>Jan Jaap's unique blend of satire and storytelling ensures that each of his shows is a captivating and unforgettable experience.</span>",
+    "description": "",
     "notes": "",
     "socials": []
   }

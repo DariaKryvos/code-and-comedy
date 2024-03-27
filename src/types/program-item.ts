@@ -11,6 +11,5 @@ export type ProgramItem = {
   url?: string
   slug?: string
   description?: string
-  details?: string
   speakerId?: Speaker['id']
 }

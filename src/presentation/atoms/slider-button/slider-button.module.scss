@@ -6,10 +6,15 @@
   bottom: 0;
   padding: 1rem;
   cursor: pointer;
-  z-index: 10;
+  z-index: 100;
+  //transition: background-color 100ms ease-in-out;
 }
 
 .sliderArrowButton:hover,
+.sliderArrowButton:focus-visible {
+  //background-color: rgba(0, 0, 0, 0.2);
+}
+
 .sliderArrowButton > * {
   color: white;
   stroke: white;

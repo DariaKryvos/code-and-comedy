@@ -19,7 +19,7 @@ export const ProgramItemPage = () => {
 
       {speaker && <Speaker speaker={speaker} />}
 
-      {program.details && <WorkshopDetails details={program.details} />}
+      {program.description && <WorkshopDetails details={program.description} />}
 
       {/* TODO:LR - check if this is necessary */}
       {/* <WorkshopPrerequisites
