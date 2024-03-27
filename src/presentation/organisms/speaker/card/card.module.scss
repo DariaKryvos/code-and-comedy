@@ -1,7 +1,6 @@
 .card {
   height: 100%;
   padding: 0;
-  cursor: pointer;
 
   > div {
     display: flex;
@@ -30,9 +29,24 @@
     text-decoration: none;
   }
 
-  .cardDescription {
+  &Description {
     display: flex;
     flex-direction: column;
-    gap: 1.2rem;
+    gap: 1.25rem;
+  }
+
+  &Button {
+    all: unset;
+    margin-top: 0.25rem;
+    font-weight: 500;
+    text-decoration: underline;
+    align-self: flex-start;
+    color: $black;
+    cursor: pointer;
+    transition: all 0.3s ease-out;
+
+    &:hover {
+      color: $brand-color-primary;
+    }
   }
 }
