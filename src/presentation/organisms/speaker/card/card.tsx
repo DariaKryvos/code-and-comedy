@@ -1,4 +1,4 @@
-import { Button, Card, Heading } from '@radix-ui/themes'
+import { Card, Heading } from '@radix-ui/themes'
 import { useNavigate } from 'react-router-dom'
 import { Text } from '~/presentation/atoms/text/text'
 import { Speaker } from '~/types/speaker'
@@ -36,15 +36,9 @@ export const SpeakerCard = ({ speaker }: SpeakerCardProps) => {
           {speaker.description}
         </Text>
 
-        <Button
-          radius="full"
-          size="3"
-          variant="outline"
-          className={styles.cardButton}
-          onClick={handleNavigation}
-        >
+        <button className={styles.cardButton} onClick={handleNavigation}>
           Read more...
-        </Button>
+        </button>
       </div>
     </Card>
   )
