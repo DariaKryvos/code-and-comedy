@@ -9,7 +9,7 @@ function Venue() {
     // Todo: pick the used banner image based on screen size to have smaller image for mobile
     <PageLayout
       pageTitle="Venue"
-      pageBannerImage={'/venue/HighRes_Ordina_2.jpeg'}
+      pageBannerImage={'/venue/Ordina_Niewegein.jpeg'}
     >
       <Flex className={styles.venue}>
         <div className={styles.locationInfo}>
