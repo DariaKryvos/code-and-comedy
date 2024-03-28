@@ -54,7 +54,7 @@ export const HamburgerMenu = () => {
             className={`${styles.HamburgerMenuButton} ${isSmallDevice ? 'active' : ''}`}
           >
             <Button
-              size="4"
+              size="1"
               variant="soft"
               className={`${styles.HamburgerMenu} ${isOpen ? styles.open : ''}`}
               onClick={toggleMenu}

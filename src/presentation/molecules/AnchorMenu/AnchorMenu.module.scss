@@ -53,12 +53,12 @@
   @include breakpoint-up(tablet-landscape) {
     gap: 3rem;
     font-size: 1.25rem;
-    padding: 1rem 5rem;
+    padding: 0.75rem 5rem;
   }
 
   @include breakpoint-up(desktop) {
     gap: 4rem;
-    padding: 1rem 6rem;
+    padding: 0.75rem 6rem;
   }
 
   a {

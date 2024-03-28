@@ -1,6 +1,6 @@
 import { Container, Heading, Text } from '@radix-ui/themes'
 import textData from '~/data/banner.json'
-// import { LinkButton } from '~/presentation/atoms/link-button/link-button'
+import { LinkButton } from '~/presentation/atoms/link-button/link-button'
 import styles from './BannerText.module.scss'
 
 interface BannerTextData {
@@ -23,7 +23,7 @@ export default function BannerText() {
           {text.description}
         </Text>
         <div className={styles.linkButtonClass}>
-          {/* <LinkButton url={'#'} size="4" /> */}
+          <LinkButton url={'#'} size="4" />
         </div>
       </Container>
     </div>
