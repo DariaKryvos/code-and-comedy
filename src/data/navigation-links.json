@@ -16,6 +16,10 @@
     "route": "/venue"
   },
   {
+    "label": "Code of Conduct",
+    "route": "/code-of-conduct"
+  },
+  {
     "label": "About",
     "route": "/about"
   }

@@ -12,7 +12,7 @@ const routeVariants = {
   final: {
     opacity: 1,
     transition: {
-      duration: 0.8,
+      duration: 0.7,
       ease: 'easeInOut',
     },
   },
@@ -20,12 +20,7 @@ const routeVariants = {
 
 export default function RouteAnimation({ children }: Props) {
   return (
-    <motion.div
-      variants={routeVariants}
-      initial="initial"
-      animate="final"
-      exit="exit" // Add this property to control how the component exits
-    >
+    <motion.div variants={routeVariants} initial="initial" animate="final">
       {children}
     </motion.div>
   )
