@@ -1,0 +1,20 @@
+import BannerImage from '~/presentation/atoms/banner-image/banner-image.tsx'
+import './banner.module.scss'
+import BannerText from '~/presentation/atoms/banner-text/banner-text.tsx'
+import AnchorMenu from '~/presentation/molecules/anchor-menu/anchor-menu.tsx'
+import styles from './banner.module.scss'
+
+interface Props {
+  imageUrl: string
+  altText: string
+}
+
+export const BannerMolecule = (props: Props) => {
+  return (
+    <div className={styles.banner}>
+      <BannerImage imageUrl={props.imageUrl} altText={props.altText} />
+      <BannerText />
+      <AnchorMenu isOpen={false} />
+    </div>
+  )
+}

@@ -2,12 +2,11 @@
 
 The site is hosted on Azure. Deploy changes to production with the following procedure:
 
-- After you have implemented a new feature it should first be merged to master branch.
-- Check that everything on site seems to be in order and working
-- After you are sure everything works merge main to production. (Don't delete main branch!)
-- If merging locally push Production branch to GitHub with command: git push
+- After you have implemented a new feature create a pull request to the main branch in Github
+- One review of the changes is required to merge the pull request
+- After the pull request is merged the pipeline will run automatically
 - You can then see the workflow running in GitHub repo's actions: https://github.com/Ordina-Group/Code-And-Comedy/actions
-- After pipeline is finished running it should be available at (current url) https://code-comedy.azurewebsites.net/
+- After pipeline is finished running successfully it should be available at https://code-comedy.nl/
 
 Azure dashboard can be accessed here:
 https://portal.azure.com/#@ordinanlosd.onmicrosoft.com/resource/subscriptions/e9a05a42-8f07-4811-b61b-e0dd1c90e571/resourceGroups/jsroots-code-comedy/overview

@@ -1,6 +1,6 @@
 import React from 'react'
 import ReactDOM from 'react-dom/client'
-import App from './main/App.tsx'
+import App from './main/app.tsx'
 import './index.scss'
 // import { Theme, ThemePanel } from '@radix-ui/themes'
 import { Theme } from '@radix-ui/themes'

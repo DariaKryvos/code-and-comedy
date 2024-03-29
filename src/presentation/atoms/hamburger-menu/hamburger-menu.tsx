@@ -1,9 +1,9 @@
 import { useState, useEffect, useRef } from 'react'
 import { HamburgerMenuIcon, Cross1Icon } from '@radix-ui/react-icons'
 import { Button } from '@radix-ui/themes'
-import AnchorMenu from '../../molecules/AnchorMenu/AnchorMenu'
+import AnchorMenu from '~/presentation/molecules/anchor-menu/anchor-menu.tsx'
 import { useMediaQuery } from '@uidotdev/usehooks'
-import styles from './HamburgerMenu.module.scss'
+import styles from './hamburger-menu.module.scss'
 import { useNavigate } from 'react-router-dom'
 
 export const HamburgerMenu = () => {

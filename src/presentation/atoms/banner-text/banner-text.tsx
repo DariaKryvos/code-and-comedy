@@ -1,7 +1,7 @@
 import { Container, Heading, Text } from '@radix-ui/themes'
 import textData from '~/data/banner.json'
 import { LinkButton } from '~/presentation/atoms/link-button/link-button'
-import styles from './BannerText.module.scss'
+import styles from './banner-text.module.scss'
 
 interface BannerTextData {
   date: string
