@@ -1,6 +1,6 @@
-import BannerImage from '../../atoms/BannerImage/BannerImage'
+import BannerImage from '~/presentation/atoms/banner-image/banner-image.tsx'
 import './BannerMolecule.scss'
-import BannerText from '../../atoms/BannerText/BannerText'
+import BannerText from '~/presentation/atoms/banner-text/banner-text.tsx'
 import AnchorMenu from '~/presentation/molecules/AnchorMenu/AnchorMenu.tsx'
 interface Props {
   imageUrl: string
