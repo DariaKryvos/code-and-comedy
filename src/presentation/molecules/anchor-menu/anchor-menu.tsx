@@ -1,4 +1,4 @@
-import styles from './AnchorMenu.module.scss'
+import styles from './anchor-menu.module.scss'
 import { NavLink } from 'react-router-dom'
 import buttonsData from '../../../data/buttonsData.json'
 

@@ -1,4 +1,4 @@
-.Banner {
+.banner {
   display: flex;
   position: relative;
   top: 7rem;
@@ -6,10 +6,4 @@
   border-radius: var(--rounded-corner, 6px);
   text-align: center;
   height: auto;
-}
-
-.Buttons {
-  display: flex;
-  align-items: flex-end;
-  gap: 6rem;
 }
