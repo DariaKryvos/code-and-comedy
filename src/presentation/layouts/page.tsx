@@ -4,6 +4,7 @@ import { PageHeader } from '~/presentation/atoms/page-header/page-header'
 import HeaderOrganism from '~/presentation/organisms/Header/HeaderOrganism'
 import { Footer } from '~/presentation/organisms/footer/footer'
 import styles from './page.module.scss'
+import RouteAnimation from '~/presentation/molecules/route-animation/route-animation.tsx'
 
 type PageLayoutProps = {
   children: ReactNode
@@ -26,7 +27,7 @@ export const PageLayout = ({
 
     <Container size="4" className={styles.page}>
       <PageHeader title={pageTitle} countTitle={pageCountTitle} />
-      {children}
+      <RouteAnimation>{children}</RouteAnimation>
     </Container>
 
     <Footer />
