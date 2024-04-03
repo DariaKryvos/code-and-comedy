@@ -5,13 +5,20 @@ import { PageLayout } from '~/presentation/layouts/page'
 import { Speaker } from '~/presentation/organisms/speaker/details/details'
 import { type Speaker as SpeakerType } from '~/types/speaker'
 import styles from './speaker.module.scss'
+import { useEffect } from 'react'
+import { useNavigate } from 'react-router-dom'
 
 export const SpeakerPage = () => {
+  const navigate = useNavigate()
   const location = useLocation()
-  const speaker: SpeakerType = location.state.speaker
+  const speaker: SpeakerType = location?.state?.speaker
 
-  return (
-    <PageLayout pageTitle={''}>
+  useEffect(() => {
+    if (!speaker) navigate('/speakers')
+  })
+
+  const content = speaker ? (
+    <div>
       <Speaker speaker={speaker} />
       {speaker.socials.length > 0 && (
         <section className={styles.speakerSocials}>
@@ -30,6 +37,10 @@ export const SpeakerPage = () => {
           </Flex>
         </section>
       )}
-    </PageLayout>
+    </div>
+  ) : (
+    <h1>Sorry! No such speaker found.</h1>
   )
+
+  return <PageLayout pageTitle={''}>{content}</PageLayout>
 }
