@@ -5,10 +5,11 @@ import { WorkshopDetailCard } from '~/presentation/organisms/workshop/detail-car
 import { WorkshopDetails } from '~/presentation/organisms/workshop/details/details'
 import { WorkshopPrerequisites } from '~/presentation/organisms/workshop/prerequisite/prerequisites'
 import { Workshop } from '~/types/workshop'
-import { getSpeakerById } from '~/utils/data'
+import { getPastEventImages, getSpeakerById } from '~/utils/data'
 import styles from './talk.module.scss'
 import { useEffect } from 'react'
 import { useNavigate } from 'react-router-dom'
+import PastEvents from '~/presentation/organisms/past-events/past-events.tsx'
 
 export const Talk = () => {
   const navigate = useNavigate()
@@ -35,6 +36,7 @@ export const Talk = () => {
           />
         </div>
       )}
+      <PastEvents images={getPastEventImages()} />
     </div>
   ) : (
     <h1>Sorry! No such workshop found.</h1>

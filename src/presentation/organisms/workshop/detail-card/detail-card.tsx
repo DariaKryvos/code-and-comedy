@@ -7,7 +7,6 @@ import { Workshop } from '~/types/workshop'
 import { formatDate } from '~/utils/intl'
 import { getWorkshopDurationLabel } from '~/utils/workshops'
 import styles from './detail-card.module.scss'
-import { LinkButton } from '~/presentation/atoms/link-button/link-button'
 
 type WorkshopDetailCardProps = {
   workshop: Workshop | ProgramItem
@@ -29,10 +28,10 @@ export const WorkshopDetailCard = ({
           <Text size="2">{workshop.description}</Text>
 
           <div className={styles.linkButtonClass}>
-            <LinkButton
-              url={'https://share-eu1.hsforms.com/1CyB_C8Q0SVOgcIHKE0OW3A4btab'}
-              size="4"
-            />
+            {/*<LinkButton*/}
+            {/*  url={'https://share-eu1.hsforms.com/1CyB_C8Q0SVOgcIHKE0OW3A4btab'}*/}
+            {/*  size="4"*/}
+            {/*/>*/}
           </div>
         </div>
 
@@ -69,7 +68,7 @@ export const WorkshopDetailCard = ({
           value={getWorkshopDurationLabel(workshop.time)}
         />
 
-        <KpiLabel label="Session" value="Workshop" />
+        <KpiLabel label="Session" value="Talk" />
 
         {speaker && <KpiLabel label="Organiser" value={speaker.name} />}
       </Flex>

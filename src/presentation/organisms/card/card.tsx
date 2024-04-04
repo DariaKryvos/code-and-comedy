@@ -10,7 +10,6 @@ import {
 import { useNavigate } from 'react-router'
 import { ExternalLink } from '~/presentation/atoms/external-link/external-link'
 import { Text } from '~/presentation/atoms/text/text'
-import { TimeBadge } from '~/presentation/atoms/time-badge/time-badge'
 import { ProgramItem } from '~/types/program-item'
 import { Workshop } from '~/types/workshop'
 import { getSpeakerById } from '~/utils/data'
@@ -23,7 +22,14 @@ type CardProps = {
 }
 
 export const Card = ({ item, route, showTypeBadge }: CardProps) => {
-  const { title, location, time, slug, speakerId, images, url } = item
+  {
+    /*Todo: Full release: remove*/
+  }
+  const { title, location, slug, speakerId, images, url } = item
+  {
+    /*Todo: Full release: bring back*/
+  }
+  // const { title, location, time, slug, speakerId, images, url } = item
   const speaker = (speakerId && getSpeakerById(speakerId)) ?? undefined
 
   const navigate = useNavigate()
@@ -35,7 +41,8 @@ export const Card = ({ item, route, showTypeBadge }: CardProps) => {
 
   return (
     <BaseCard className={styles.card}>
-      <TimeBadge time={time} />
+      {/*Todo: Full release: bring back*/}
+      {/*<TimeBadge time={time} />*/}
 
       <img
         className={[styles.cardImage, slug ? styles.cardLink : undefined].join(

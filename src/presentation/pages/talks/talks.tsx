@@ -1,8 +1,9 @@
 import { Container } from '@radix-ui/themes'
 import { PageLayout } from '~/presentation/layouts/page'
 import { Card } from '~/presentation/organisms/card/card'
-import { getTalks } from '~/utils/data'
+import { getPastEventImages, getTalks } from '~/utils/data'
 import styles from './talks.module.scss'
+import PastEvents from '~/presentation/organisms/past-events/past-events.tsx'
 
 export const Talks = () => {
   const talks = getTalks()
@@ -19,6 +20,7 @@ export const Talks = () => {
           ))}
         </ul>
       </Container>
+      <PastEvents images={getPastEventImages()} />
     </PageLayout>
   )
 }
