@@ -1,5 +1,4 @@
 import { Route, Routes, useLocation } from 'react-router-dom'
-import { HomePage } from '~/presentation/pages/homepage/homepage.tsx'
 import { ProgramItemPage } from '~/presentation/pages/program-item/program-item.tsx'
 import { SpeakersPage } from '~/presentation/pages/speakers/speakers.tsx'
 import { SpeakerPage } from '~/presentation/pages/speakers/speaker.tsx'
@@ -16,7 +15,10 @@ export default function PageRoutes() {
   return (
     <>
       <Routes location={location} key={location.key}>
-        <Route path="/" element={<HomePage />} />
+        {/*Todo: Full release: Remove the below line */}
+        <Route path="/" element={<SpeakersPage />} />
+        {/*Todo: Full release: Uncomment the below line to enable the homepage*/}
+        {/*<Route path="/" element={<HomePage />} />*/}
         <Route path="/program/:slug" element={<ProgramItemPage />} />
         <Route path="/speakers" element={<SpeakersPage />} />
         <Route path={'/speakers/:name'} element={<SpeakerPage />} />
