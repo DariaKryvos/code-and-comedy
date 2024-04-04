@@ -1,16 +1,55 @@
-import { Container } from '@radix-ui/themes'
+import { Container, Heading } from '@radix-ui/themes'
 import { PageLayout } from '~/presentation/layouts/page'
 import { Card } from '~/presentation/organisms/card/card'
 import { getPastEventImages, getTalks } from '~/utils/data'
 import styles from './talks.module.scss'
 import PastEvents from '~/presentation/organisms/past-events/past-events.tsx'
+import { Text } from '~/presentation/atoms/text/text.tsx'
+import { Divider } from '~/presentation/atoms/divider/divider.tsx'
 
 export const Talks = () => {
   const talks = getTalks()
   const talksCount = `${talks.length} ${talks.length === 1 ? `talk` : 'talks'}`
 
   return (
-    <PageLayout pageTitle="Talks" pageCountTitle={talksCount}>
+    <PageLayout pageTitle="Program" pageCountTitle={talksCount}>
+      <div className={styles.speakerCard}>
+        <section className={styles.speakerContainer}>
+          <img
+            src={'jan_jaap_van_der_wal_0.jpg'}
+            width="200"
+            className={styles.speakerImage}
+            alt="Image of Jan Jaap van der Wal"
+          />
+
+          <div className={styles.speakerText}>
+            <Heading as="h2" size="7" className={styles.speakerName}>
+              This year's comedy act is
+              <span>Jan Jaap van der Wal</span>
+            </Heading>
+
+            <Text
+              weight="regular"
+              size="2"
+              className={styles.speakerDescription}
+            >
+              {`
+                  <span>Jan Jaap van der Wal is a renowned Dutch comedian celebrated for his sharp wit, observational humor, and charismatic stage presence.</span>
+                  <span> Jan Jaap has carved a distinctive niche in the comedy scene with his insightful commentary on contemporary culture and politics. With a career spanning over two decades, he is delighting audiences with his hilarious performances on stage, television, and radio.</span>
+                  <span>Jan Jaap's unique blend of satire and storytelling ensures that each of his shows is a captivating and unforgettable experience.</span>
+                `}
+            </Text>
+            <Text weight="regular" size="2" className={styles.speakerNotes}>
+              NB: Jan Jaap his comedy act on Code and Comedy will be in Dutch
+            </Text>
+          </div>
+        </section>
+      </div>
+
+      <div style={{ marginBottom: '4rem' }}>
+        <Divider />
+      </div>
+
       <Container size="4">
         <ul className={styles.grid}>
           {talks.map((talk, index) => (

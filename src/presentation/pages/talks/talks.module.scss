@@ -18,3 +18,62 @@
 .gridItem {
   height: 100%;
 }
+
+.text {
+  display: block;
+  margin-bottom: 5rem;
+  text-align: justify;
+  padding: 0 1rem;
+  @include breakpoint-up(phone-landscape) {
+    padding: 0;
+  }
+}
+
+.speakerCard {
+  padding: 0 1rem;
+  @include breakpoint-up(phone-landscape) {
+    padding: 0;
+  }
+}
+
+.speaker {
+  &Container {
+    align-items: center;
+    display: flex;
+    gap: 1rem;
+    grid-template-columns: repeat(1fr 2);
+    margin: 0 auto 4rem;
+    flex-direction: column;
+
+    @include breakpoint-up(tablet-landscape) {
+      flex-direction: row;
+    }
+  }
+
+  &Image {
+    border-radius: 0.75rem;
+    justify-self: center;
+  }
+}
+
+.speakerText {
+  margin-top: 1.25rem;
+  @include breakpoint-up(tablet-landscape) {
+    margin-top: 0;
+    margin-left: 1rem;
+    width: 700px;
+  }
+}
+.speakerName span {
+  color: $pink;
+  margin-left: 0.5rem;
+}
+
+:nth-child(n) .speakerDescription {
+  margin-top: 1rem;
+}
+
+:nth-child(n) .speakerNotes {
+  font-weight: bold;
+  margin-top: 1rem;
+}
