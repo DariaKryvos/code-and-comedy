@@ -1,0 +1,53 @@
+[
+  {
+    "id": 1,
+    "images": {
+      "thumbnail": "/jorrik-klinsma.jpeg",
+      "detail": ""
+    },
+    "time": {
+      "start": "2024-06-13T17:00",
+      "end": "2024-06-13T18:00"
+    },
+    "location": "Ordina - Niuwegein",
+    "title": "Your LLM is so BIG, it doesn’t even need prompting",
+    "description": "<span>Have you ever felt frustrated by the unpredictable responses from advanced AI text models? If you've seen others achieve remarkable results with ChatGPT while you're left wondering what you're missing, this talk is for you. Jorrik will show you that the secret isn't in having the most powerful technology, but in how you communicate with it. Through practical examples, he'll demonstrate that with the right prompts, you can make even the most advanced AI models work wonders for you—no need for a personal supercomputer. Not everyone is a natural at direct AI communication. Many rely on interfaces and tools designed for specific tasks, missing out on the full capabilities of AI. This talk emphasizes the importance of prompt engineering as a crucial skill. Understanding how to converse directly with AI models, rather than through pre-made apps or services, can significantly amplify your impact.</span><span>Jorrik will equip you with the knowledge and skills to bridge this gap, empowering you to unlock new possibilities and redefine what you can achieve with AI.</span><span>Learn how to formulate prompts that get you not just any response, but the right one. Whether it's writing, coding, or just having fun, the right approach can turn your AI interactions from frustrating to fascinating. </span>",
+    "speakerId": 1,
+    "slug": "jorrik-klijnsma",
+    "url": ""
+  },
+  {
+    "id": 2,
+    "images": {
+      "thumbnail": "/rodney-wormsbecher.jpeg",
+      "detail": ""
+    },
+    "time": {
+      "start": "2024-06-13T17:00",
+      "end": "2024-06-13T18:00"
+    },
+    "location": "Ordina - Niuwegein",
+    "title": "Enhancing usability and compliance through AI and unit testing",
+    "description": "<span>In the rapidly evolving landscape of web development, ensuring the robustness and accessibility of a website is of utmost importance, especially since the government has mandated that websites must be WCAG compliant by 2025. </span>\n\n<span>Over the course of this workshop, you'll learn the secrets behind timing, storytelling, and the subtle art of the punchline. You'll get hands-on experience with writing and performing, all in a supportive and dynamic environment that encourages experimentation and growth.</span><span>In this presentation, we will take a look at how to start writing user-friendly, high-quality, accessible websites for a variety of handicaps and assisted web browsers/tools. We will explore some of the most common ways to enable valid semantic aids for accessibility and usability. Additionally, we will examine how tools and AI can help guide us in the right direction. Subsequently, we will use unit tests in the React/Jest ecosystem to ensure that all elements/components that we want to test can be targeted in an accessible way.</span><span>This talk will last approximately 30 minutes and is primarily aimed at web developers and stakeholders looking to learn more about web accessibility and gain insights on how to improve and measure it.</span>",
+    "speakerId": 2,
+    "slug": "rodney-wormsbecher",
+    "url": ""
+  },
+  {
+    "id": 3,
+    "images": {
+      "thumbnail": "/ricky-van-rijn.jpeg",
+      "detail": ""
+    },
+    "time": {
+      "start": "2024-06-13T17:00",
+      "end": "2024-06-13T18:00"
+    },
+    "location": "Ordina - Niuwegein",
+    "title": "The \"Digital Enablement Platform\" for developers by developers",
+    "description": "<span>The \"Digital Enablement Platform\" is an internal platform of Sopra Steria built for developers. It's a platform where developers can find solutions and rate them with stars, similar to GitHub. Additionally, developers can join and collaborate on existing solutions to accelerate projects. All of these projects can be utilized in projects for clients.</span><span>The \"Digital Enablement Platform\" is owned by Sopra Steria and is supported by a large community of developers around the globe. Besides storing code, it's also possible to easily start a project in a virtual environment.</span> <span>So if you're in need of starting a project within a few clicks, then I suggest you join me in my session! I'll tell you more about the platform and even show you some highlights!</span>",
+    "speakerId": 3,
+    "slug": "ricky-van-rijn",
+    "url": ""
+  }
+]

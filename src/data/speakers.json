@@ -1,28 +1,28 @@
 [
   {
     "id": 1,
-    "subtext": "This year's comedy act is",
-    "name": "Jan Jaap van der Wal",
-    "description": "<span>Jan Jaap van der Wal is a renowned Dutch comedian celebrated for his sharp wit, observational humor, and charismatic stage presence.</span> <span> Jan Jaap has carved a distinctive niche in the comedy scene with his insightful commentary on contemporary culture and politics. With a career spanning over two decades, he is delighting audiences with his hilarious performances on stage, television, and radio.</span> <span>Jan Jaap's unique blend of satire and storytelling ensures that each of his shows is a captivating and unforgettable experience.</span>",
-    "notes": "NB: Jan Jaap his comedy act on Code and Comedy will be in Dutch",
-    "image": "/jan_jaap_van_der_wal_0.jpg",
+    "subtext": "Come and laugh with",
+    "name": "Jorrik Klijnsma",
+    "description": "Jorrik is a creative front-end developer at Ordina (a Sopra Steria company) with a passion for getting and sharing information. He focuses on new and inspiring topics. The moment AI ‘entered the chat’, it won his digital heart. His 8+ years of frontend experience is coming in at a close second.",
+    "notes": "",
+    "image": "/jorrik-klinsma.jpeg",
     "socials": []
   },
   {
     "id": 2,
-    "subtext": "Keynote speaker will be announced soon ...",
-    "name": "Bart Wullems",
-    "image": "/fallback-avatar.jpg",
-    "description": "<span>With a career spanning over two decades, he is delighting audiences with his hilarious performances on stage, television, and radio.</span> <span>Jan Jaap's unique blend of satire and storytelling ensures that each of his shows is a captivating and unforgettable experience.</span>",
+    "subtext": "Come experience the magic of AI and unit testing with",
+    "name": "Rodney Wormsbecher",
+    "image": "/rodney-wormsbecher.jpeg",
+    "description": "Rodney is an experienced Senior Software Engineer, teacher, and JavaScript evangelist with nearly a decade of experience. He demonstrates a profound interest in solving complex problems focusing mainly on front-end and cloud technologies. In his spare times he spend most of his time with his kids, games, tinkering with the latest tech and observing modern user interfaces.",
     "notes": "",
     "socials": []
   },
   {
     "id": 3,
-    "subtext": "Coming soon!",
-    "name": "John Oliver",
-    "image": "/fallback-avatar.jpg",
-    "description": "<span> Jan Jaap has carved a distinctive niche in the comedy scene with his insightful commentary on contemporary culture and politics. With a career spanning over two decades, he is delighting audiences with his hilarious performances on stage, television, and radio.</span> <span>Jan Jaap's unique blend of satire and storytelling ensures that each of his shows is a captivating and unforgettable experience.</span>",
+    "subtext": "Come learn about Digital Enablement Platform with",
+    "name": "Ricky van Rijn",
+    "image": "/ricky-van-rijn.jpeg",
+    "description": "Ricky van Rijn, Practice Lead within Ordina a Sopra Steria company, has a background in software engineering and robotics. Specifically likes Open Source Software and the concept of the agile way of work. Likes physical sports and is a Martial Arts Instructor.",
     "notes": "",
     "socials": []
   }
