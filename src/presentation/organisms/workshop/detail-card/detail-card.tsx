@@ -29,7 +29,10 @@ export const WorkshopDetailCard = ({
           <Text size="2">{workshop.description}</Text>
 
           <div className={styles.linkButtonClass}>
-            <LinkButton url={'#'} size="4" />
+            <LinkButton
+              url={'https://share-eu1.hsforms.com/1CyB_C8Q0SVOgcIHKE0OW3A4btab'}
+              size="4"
+            />
           </div>
         </div>
 
