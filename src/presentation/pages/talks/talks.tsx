@@ -9,10 +9,15 @@ import { Divider } from '~/presentation/atoms/divider/divider.tsx'
 
 export const Talks = () => {
   const talks = getTalks()
-  const talksCount = `${talks.length} ${talks.length === 1 ? `talk` : 'talks'}`
+  {
+    /*// Todo: Full release: bring back*/
+  }
+  // const talksCount = `${talks.length} ${talks.length === 1 ? `talk` : 'talks'}`
 
   return (
-    <PageLayout pageTitle="Program" pageCountTitle={talksCount}>
+    <PageLayout pageTitle="Program">
+      {/*// Todo: Full release: bring back*/}
+      {/*<PageLayout pageTitle="Program" pageCountTitle={talksCount}>*/}
       <div className={styles.speakerCard}>
         <section className={styles.speakerContainer}>
           <img
