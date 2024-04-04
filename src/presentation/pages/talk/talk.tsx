@@ -6,35 +6,32 @@ import { WorkshopDetails } from '~/presentation/organisms/workshop/details/detai
 import { WorkshopPrerequisites } from '~/presentation/organisms/workshop/prerequisite/prerequisites'
 import { Workshop } from '~/types/workshop'
 import { getSpeakerById } from '~/utils/data'
-import styles from './workshop.module.scss'
+import styles from './talk.module.scss'
 import { useEffect } from 'react'
 import { useNavigate } from 'react-router-dom'
 
-export const WorkshopPage = () => {
+export const Talk = () => {
   const navigate = useNavigate()
   const location = useLocation()
-  const workshop: Workshop = location?.state?.item
-  const speaker = getSpeakerById(workshop?.speakerId)
+  const talk: Workshop = location?.state?.item
+  const speaker = getSpeakerById(talk?.speakerId)
 
   useEffect(() => {
-    if (!workshop) navigate('/workshops')
+    if (!talk) navigate('/talks')
   })
 
-  const content = workshop ? (
+  const content = talk ? (
     <div>
-      <WorkshopDetailCard workshop={workshop} speaker={speaker} />
+      <WorkshopDetailCard workshop={talk} speaker={speaker} />
       {speaker && <Speaker speaker={speaker} />}
-      {workshop.details && (
-        <WorkshopDetails
-          details={workshop.details}
-          heading={'Workshop details'}
-        />
+      {talk.details && (
+        <WorkshopDetails details={talk.details} heading={'Talk details'} />
       )}
-      {workshop.preparationSteps && (
+      {talk.preparationSteps && (
         <div className={styles.preparationWrapper}>
           <WorkshopPrerequisites
-            steps={workshop.preparationSteps}
-            image={workshop.images.thumbnail}
+            steps={talk.preparationSteps}
+            image={talk.images.thumbnail}
           />
         </div>
       )}
@@ -43,5 +40,5 @@ export const WorkshopPage = () => {
     <h1>Sorry! No such workshop found.</h1>
   )
 
-  return <PageLayout pageTitle="Workshop">{content}</PageLayout>
+  return <PageLayout pageTitle="Talk">{content}</PageLayout>
 }

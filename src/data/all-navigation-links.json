@@ -8,6 +8,10 @@
     "route": "/speakers"
   },
   {
+    "label": "Talks",
+    "route": "/talks"
+  },
+  {
     "label": "Workshops",
     "route": "/workshops"
   },

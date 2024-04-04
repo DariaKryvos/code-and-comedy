@@ -1,11 +1,15 @@
 [
   {
-    "label": "Speakers",
-    "route": "/speakers"
+    "label": "Talks",
+    "route": "/talks"
   },
   {
     "label": "Venue",
     "route": "/venue"
+  },
+  {
+    "label": "Code of Conduct",
+    "route": "/code-of-conduct"
   },
   {
     "label": "About",

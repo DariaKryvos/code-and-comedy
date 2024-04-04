@@ -18,7 +18,7 @@ import styles from './card.module.scss'
 
 type CardProps = {
   item: Workshop | ProgramItem
-  route: 'workshops' | 'program'
+  route: 'talks' | 'program'
   showTypeBadge?: boolean
 }
 
