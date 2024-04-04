@@ -21,18 +21,18 @@
     "type": "image"
   },
   {
-    "url": "Ds9aan4ZfD4",
-    "alt": "Code & Comedy 2022 youtube video",
-    "year": "2022",
-    "header": "Code & Comedy",
-    "type": "youtube"
-  },
-  {
     "url": "past-events/workshop.jpg",
     "alt": "Workshop",
     "year": "2019",
     "header": "Code & Comedy",
     "type": "image"
+  },
+  {
+    "url": "Ds9aan4ZfD4",
+    "alt": "Code & Comedy 2022 youtube video",
+    "year": "2022",
+    "header": "Code & Comedy",
+    "type": "youtube"
   },
   {
     "url": "past-events/tent.jpg",
@@ -61,13 +61,6 @@
     "year": "2019",
     "header": "Code & Comedy",
     "type": "image"
-  },
-  {
-    "url": "Ds9aan4ZfD4",
-    "alt": "Code & Comedy 2022 youtube video",
-    "year": "2022",
-    "header": "Code & Comedy",
-    "type": "youtube"
   },
   {
     "url": "past-events/comedian-2.jpg",

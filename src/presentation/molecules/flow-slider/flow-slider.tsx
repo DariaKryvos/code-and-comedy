@@ -1,7 +1,13 @@
-import { useState } from 'react'
+import { useEffect, useState, useRef } from 'react'
 import styles from './flow-slider.module.scss'
-import { PiPauseFill, PiPlayFill } from 'react-icons/pi'
+import {
+  PiPauseFill,
+  PiPlayFill,
+  PiArrowLeftFill,
+  PiArrowRightFill,
+} from 'react-icons/pi'
 import { PastEventImage } from '~/types/past-event-image.ts'
+import { Flex } from '@radix-ui/themes'
 
 type Props = {
   images: PastEventImage[]
@@ -9,21 +15,73 @@ type Props = {
 
 export default function FlowSlider({ images }: Props) {
   const [isPlaying, setIsPlaying] = useState(true)
+  const [translateX, setTranslateX] = useState(0)
+  const animationFrameRef = useRef(0)
+  const lastFrameTimeRef = useRef(Date.now())
+  const imagesWidth = images.length * 450 // Assuming each image has a width of 450px
+  const translateSpeed = 0.9 // Adjust for slower or faster animation
+
+  const animate = () => {
+    const now = Date.now()
+    const elapsed = now - lastFrameTimeRef.current
+
+    if (elapsed > 15) {
+      // Adjust this value to control speed. Higher = slower
+      setTranslateX((current) => {
+        const nextTranslate = current - translateSpeed
+        return nextTranslate <= -imagesWidth ? 0 : nextTranslate
+      })
+      lastFrameTimeRef.current = now
+    }
+
+    if (isPlaying) {
+      animationFrameRef.current = requestAnimationFrame(animate)
+    }
+  }
+
+  useEffect(() => {
+    if (isPlaying) {
+      animationFrameRef.current = requestAnimationFrame(animate)
+    }
+
+    return () => {
+      if (animationFrameRef.current) {
+        cancelAnimationFrame(animationFrameRef.current)
+      }
+    }
+  }, [isPlaying, imagesWidth]) // Re-run effect when isPlaying or imagesWidth changes
 
   const togglePlay = () => {
+    if (isPlaying) {
+      cancelAnimationFrame(animationFrameRef.current)
+    } else {
+      lastFrameTimeRef.current = Date.now()
+      animationFrameRef.current = requestAnimationFrame(animate)
+    }
     setIsPlaying(!isPlaying)
+  }
+
+  const handleTranslateChange = (direction: 'left' | 'right') => {
+    setIsPlaying(false) // Stop playing when manually controlling direction
+    if (animationFrameRef.current) {
+      cancelAnimationFrame(animationFrameRef.current)
+    }
+    setTranslateX((current) =>
+      direction === 'left' ? current + 200 : current - 200,
+    )
   }
 
   return (
     <section aria-label="Image FlowSlider" className={styles.sliderWrapper}>
-      <a href="#after-slider-controls" className={styles.skipLink}>
-        Skip Image FlowSlider Controls
-      </a>
       <div className={styles.sliderImageContainer}>
-        <div
-          className={`${styles.sliderImagesRow} ${isPlaying ? '' : styles.paused}`}
+        <Flex
+          className={`${isPlaying ? '' : styles.paused}`}
+          style={{
+            transform: `translateX(${translateX}px)`,
+            transition: 'transform 0.9s ease-out',
+          }}
         >
-          {images.map((image, index) =>
+          {[...images, ...images.slice(0, 2)].map((image, index) =>
             image.type === 'image' ? (
               <img
                 key={index}
@@ -44,12 +102,25 @@ export default function FlowSlider({ images }: Props) {
               />
             ),
           )}
-        </div>
+        </Flex>
       </div>
-      <span onClick={togglePlay} className={styles.controlButton}>
-        {isPlaying ? <PiPauseFill /> : <PiPlayFill />}
-      </span>
-      <div id="after-slider-controls"></div>
+      <Flex className={styles.sliderControls}>
+        <span
+          onClick={() => handleTranslateChange('left')}
+          className={styles.directionButton}
+        >
+          <PiArrowLeftFill />
+        </span>
+        <span onClick={togglePlay} className={styles.pausePlayButton}>
+          {isPlaying ? <PiPauseFill /> : <PiPlayFill />}
+        </span>
+        <span
+          onClick={() => handleTranslateChange('right')}
+          className={styles.directionButton}
+        >
+          <PiArrowRightFill />
+        </span>
+      </Flex>
     </section>
   )
 }
