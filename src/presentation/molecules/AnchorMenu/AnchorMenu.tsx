@@ -17,7 +17,7 @@ export default function AnchorMenu(props: AnchorMenuProps) {
   const [isSticky, setIsSticky] = useState(false)
 
   useEffect(() => {
-    const anchorMenu = props?.menuRef?.current
+    const anchorMenu = props.menuRef?.current
 
     if (!anchorMenu) return
     const observer = new IntersectionObserver(
