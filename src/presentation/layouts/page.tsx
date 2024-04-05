@@ -25,11 +25,9 @@ export const PageLayout = ({
     />
 
     <Container size="4" className={styles.page}>
-      <main>
-        <PageHeader title={pageTitle} countTitle={pageCountTitle} />
+      <PageHeader title={pageTitle} countTitle={pageCountTitle} />
 
-        {children}
-      </main>
+      {children}
     </Container>
 
     <Footer />
