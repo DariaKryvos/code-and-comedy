@@ -72,3 +72,21 @@
     }
   }
 }
+.container {
+  &.sticky {
+    display: flex;
+    position: fixed;
+    width: 100%;
+    top: 4rem;
+    transform: translate3d(-50%, 50%, 0);
+    left: 50%;
+    justify-content: center;
+    z-index: 15;
+    .Navlinks {
+      background-color: transparent;
+      background-image: none;
+      backdrop-filter: none;
+      box-shadow: none;
+    }
+  }
+}

@@ -1,6 +1,5 @@
 import { Divider } from '~/presentation/atoms/divider/divider'
 import { BannerMolecule } from '~/presentation/molecules/BannerMolecule/BannerMolecule'
-// import { TopBarMolecule } from '~/presentation/molecules/TopBar/TopBarMolecule'
 import './HeaderOrganism.scss'
 
 interface Props {
