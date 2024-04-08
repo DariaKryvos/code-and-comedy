@@ -6,6 +6,7 @@ import styles from './talks.module.scss'
 import PastEvents from '~/presentation/organisms/past-events/past-events.tsx'
 import { Text } from '~/presentation/atoms/text/text.tsx'
 import { Divider } from '~/presentation/atoms/divider/divider.tsx'
+import { PageHeader } from '~/presentation/atoms/page-header/page-header.tsx'
 
 export const Talks = () => {
   const talks = getTalks()
@@ -15,7 +16,7 @@ export const Talks = () => {
   // const talksCount = `${talks.length} ${talks.length === 1 ? `talk` : 'talks'}`
 
   return (
-    <PageLayout pageTitle="Program">
+    <PageLayout pageTitle="Comedy">
       {/*// Todo: Full release: bring back*/}
       {/*<PageLayout pageTitle="Program" pageCountTitle={talksCount}>*/}
       <div className={styles.speakerCard}>
@@ -51,11 +52,12 @@ export const Talks = () => {
         </section>
       </div>
 
-      <div style={{ marginBottom: '4rem' }}>
-        <Divider />
-      </div>
+      {/*<div style={{ marginBottom: '4rem' }}>*/}
+      <Divider />
+      {/*</div>*/}
 
       <Container size="4">
+        <PageHeader title={'Talks'} />
         <ul className={styles.grid}>
           {talks.map((talk, index) => (
             <li key={index} className={styles.gridItem}>
