@@ -1,8 +1,8 @@
 import styles from './anchor-menu.module.scss'
 import { NavLink } from 'react-router-dom'
-import buttonsData from '../../../data/navigation-links.json'
+import navigationPaths from '~/data/navigation-paths.json'
 
-interface ButtonData {
+interface NavigationPaths {
   label: string
   route: string
 }
@@ -12,7 +12,7 @@ type AnchorMenuProps = {
 }
 
 export default function AnchorMenu(props: AnchorMenuProps) {
-  const buttons: ButtonData[] = buttonsData
+  const buttons: NavigationPaths[] = navigationPaths
 
   return (
     <div
