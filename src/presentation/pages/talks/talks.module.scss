@@ -57,6 +57,7 @@
 }
 
 .speakerText {
+  width: 100%;
   margin-top: 1.25rem;
   @include breakpoint-up(tablet-landscape) {
     margin-top: 0;
@@ -71,6 +72,7 @@
 
 :nth-child(n) .speakerDescription {
   margin-top: 1rem;
+  width: 100%;
 }
 
 :nth-child(n) .speakerNotes {

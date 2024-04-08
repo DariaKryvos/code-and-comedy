@@ -1,6 +1,6 @@
 import { useLocation } from 'react-router-dom'
 import { PageLayout } from '~/presentation/layouts/page'
-import { Speaker } from '~/presentation/organisms/speaker/details/details'
+import { Details } from '~/presentation/organisms/speaker/details/details'
 import { WorkshopDetailCard } from '~/presentation/organisms/workshop/detail-card/detail-card'
 import { WorkshopDetails } from '~/presentation/organisms/workshop/details/details'
 import { WorkshopPrerequisites } from '~/presentation/organisms/workshop/prerequisite/prerequisites'
@@ -23,7 +23,7 @@ export const WorkshopPage = () => {
   const content = workshop ? (
     <div>
       <WorkshopDetailCard workshop={workshop} speaker={speaker} />
-      {speaker && <Speaker speaker={speaker} />}
+      {speaker && <Details speaker={speaker} />}
       {workshop.details && (
         <WorkshopDetails
           details={workshop.details}

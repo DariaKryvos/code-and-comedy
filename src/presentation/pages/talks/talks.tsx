@@ -7,6 +7,7 @@ import PastEvents from '~/presentation/organisms/past-events/past-events.tsx'
 import { Text } from '~/presentation/atoms/text/text.tsx'
 import { Divider } from '~/presentation/atoms/divider/divider.tsx'
 import { PageHeader } from '~/presentation/atoms/page-header/page-header.tsx'
+import PlaceHolderCard from '~/presentation/atoms/placeholder-card/placeholder-card.tsx'
 
 export const Talks = () => {
   const talks = getTalks()
@@ -53,21 +54,21 @@ export const Talks = () => {
       </Container>
 
       <Divider />
-      <PageHeader title={'Keynote speaker'}></PageHeader>
+      <PageHeader title={'Keynote'}></PageHeader>
 
       <Container className={styles.speakerCard}>
         <section className={styles.speakerContainer}>
           <img
-            src={'question-mark-vertical.jpg'}
+            src={'anonymous.jpg'}
             width="200"
             className={styles.speakerImage}
-            alt="Image of Jan Jaap van der Wal"
+            alt="Image of a question mark"
           />
 
           <div className={styles.speakerText}>
             <Heading as="h2" size="7" className={styles.speakerName}>
               Stay tuned for our
-              <span>Keynote speaker</span>
+              <span>Keynote Speaker</span>
             </Heading>
 
             <Text
@@ -79,7 +80,7 @@ export const Talks = () => {
               <span>
                 To be announced soon ...
               </span>
-                `}
+              `}
             </Text>
           </div>
         </section>
@@ -95,6 +96,7 @@ export const Talks = () => {
               <Card item={talk} route="talks" />
             </li>
           ))}
+          <PlaceHolderCard text={'Stay tuned for more talks...'} />
         </ul>
       </Container>
       <PastEvents images={getPastEventImages()} />

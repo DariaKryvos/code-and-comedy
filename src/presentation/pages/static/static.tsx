@@ -1,6 +1,6 @@
 import styles from './static.module.scss'
 import { PageLayout } from '~/presentation/layouts/page'
-import { Speaker } from '~/presentation/organisms/speaker/details/details'
+import { Details } from '~/presentation/organisms/speaker/details/details'
 import { getSpeakers } from '~/utils/data'
 
 export const Static = () => {
@@ -35,7 +35,7 @@ export const Static = () => {
       <div className={styles.speakerCard}>
         {speakers.map((speaker, index) => (
           <div key={index}>
-            <Speaker speaker={speaker} />
+            <Details speaker={speaker} />
           </div>
         ))}
       </div>
