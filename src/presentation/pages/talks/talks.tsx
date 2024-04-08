@@ -19,7 +19,7 @@ export const Talks = () => {
     <PageLayout pageTitle="Comedy">
       {/*// Todo: Full release: bring back*/}
       {/*<PageLayout pageTitle="Program" pageCountTitle={talksCount}>*/}
-      <div className={styles.speakerCard}>
+      <Container className={styles.speakerCard}>
         <section className={styles.speakerContainer}>
           <img
             src={'jan_jaap_van_der_wal_0.jpg'}
@@ -50,11 +50,42 @@ export const Talks = () => {
             </Text>
           </div>
         </section>
-      </div>
+      </Container>
 
-      {/*<div style={{ marginBottom: '4rem' }}>*/}
       <Divider />
-      {/*</div>*/}
+      <PageHeader title={'Keynote speaker'}></PageHeader>
+
+      <Container className={styles.speakerCard}>
+        <section className={styles.speakerContainer}>
+          <img
+            src={'question-mark-vertical.jpg'}
+            width="200"
+            className={styles.speakerImage}
+            alt="Image of Jan Jaap van der Wal"
+          />
+
+          <div className={styles.speakerText}>
+            <Heading as="h2" size="7" className={styles.speakerName}>
+              Stay tuned for our
+              <span>Keynote speaker</span>
+            </Heading>
+
+            <Text
+              weight="regular"
+              size="2"
+              className={styles.speakerDescription}
+            >
+              {`
+              <span>
+                To be announced soon ...
+              </span>
+                `}
+            </Text>
+          </div>
+        </section>
+      </Container>
+
+      <Divider />
 
       <Container size="4">
         <PageHeader title={'Talks'} />
