@@ -1,6 +1,6 @@
 import { useLocation, useNavigate } from 'react-router-dom'
 import { PageLayout } from '~/presentation/layouts/page'
-import { Speaker } from '~/presentation/organisms/speaker/details/details'
+import { Details } from '~/presentation/organisms/speaker/details/details'
 import { WorkshopDetailCard } from '~/presentation/organisms/workshop/detail-card/detail-card'
 import { WorkshopDetails } from '~/presentation/organisms/workshop/details/details'
 import { ProgramItem as ProgramItemType } from '~/types/program-item'
@@ -23,7 +23,7 @@ export const ProgramItemPage = () => {
     <div>
       <WorkshopDetailCard workshop={program} speaker={speaker} />
 
-      {speaker && <Speaker speaker={speaker} />}
+      {speaker && <Details speaker={speaker} />}
 
       {program.details && <WorkshopDetails details={program.details} />}
 
