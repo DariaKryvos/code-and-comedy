@@ -66,7 +66,7 @@ export const WorkshopDetailCard = ({ workshop, speaker }: WorkshopDetailCardProp
         {/* TODO:AP - Remove className when final timetable is available */}
         <KpiLabel className={styles.sessionKpiLabel} label="Session" value="Talk" />
 
-        {speaker && <KpiLabel label="Organiser" value={speaker.name} />}
+        {speaker && <KpiLabel label="Speaker" value={speaker.name} />}
       </Flex>
     </Flex>
   </Card>
