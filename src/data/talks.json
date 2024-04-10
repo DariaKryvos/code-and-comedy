@@ -7,9 +7,9 @@
     },
     "time": {
       "start": "2024-06-13T17:00",
-      "end": "2024-06-13T18:00"
+      "end": "2024-06-13T17:30"
     },
-    "location": "Ordina - Niuwegein",
+    "location": "Ordina - Nieuwegein",
     "title": "Your LLM is so BIG, it doesn’t even need prompting",
     "description": "<span>Have you ever felt frustrated by the unpredictable responses from advanced AI text models? If you've seen others achieve remarkable results with ChatGPT while you're left wondering what you're missing, this talk is for you.</span><span>Jorrik will show you that the secret isn't in having the most powerful technology, but in how you communicate with it. Through practical examples, he'll demonstrate that with the right prompts, you can make even the most advanced AI models work wonders for you—no need for a personal supercomputer. Not everyone is a natural at direct AI communication. Many rely on interfaces and tools designed for specific tasks, missing out on the full capabilities of AI. This talk emphasizes the importance of prompt engineering as a crucial skill. Understanding how to converse directly with AI models, rather than through pre-made apps or services, can significantly amplify your impact.</span><span>Jorrik will equip you with the knowledge and skills to bridge this gap, empowering you to unlock new possibilities and redefine what you can achieve with AI.</span><span>Learn how to formulate prompts that get you not just any response, but the right one. Whether it's writing, coding, or just having fun, the right approach can turn your AI interactions from frustrating to fascinating. </span>",
     "speakerId": 1,
@@ -24,9 +24,9 @@
     },
     "time": {
       "start": "2024-06-13T17:00",
-      "end": "2024-06-13T18:00"
+      "end": "2024-06-13T17:30"
     },
-    "location": "Ordina - Niuwegein",
+    "location": "Ordina - Nieuwegein",
     "title": "Enhancing usability and compliance through AI and unit testing",
     "description": "<span>In the rapidly evolving landscape of web development, ensuring the robustness and accessibility of a website is of utmost importance, especially since the government has mandated that websites must be WCAG compliant by 2025. </span>\n\n<span>Over the course of this workshop, you'll learn the secrets behind timing, storytelling, and the subtle art of the punchline. You'll get hands-on experience with writing and performing, all in a supportive and dynamic environment that encourages experimentation and growth.</span><span>In this presentation, we will take a look at how to start writing user-friendly, high-quality, accessible websites for a variety of handicaps and assisted web browsers/tools. We will explore some of the most common ways to enable valid semantic aids for accessibility and usability. Additionally, we will examine how tools and AI can help guide us in the right direction. Subsequently, we will use unit tests in the React/Jest ecosystem to ensure that all elements/components that we want to test can be targeted in an accessible way.</span><span>This talk will last approximately 30 minutes and is primarily aimed at web developers and stakeholders looking to learn more about web accessibility and gain insights on how to improve and measure it.</span>",
     "speakerId": 2,
@@ -41,9 +41,9 @@
     },
     "time": {
       "start": "2024-06-13T17:00",
-      "end": "2024-06-13T18:00"
+      "end": "2024-06-13T17:30"
     },
-    "location": "Ordina - Niuwegein",
+    "location": "Ordina - Nieuwegein",
     "title": "The \"Digital Enablement Platform\" for developers by developers",
     "description": "<span>The \"Digital Enablement Platform\" is an internal platform of Sopra Steria built for developers. It's a platform where developers can find solutions and rate them with stars, similar to GitHub. Additionally, developers can join and collaborate on existing solutions to accelerate projects. All of these projects can be utilized in projects for clients.</span><span>The \"Digital Enablement Platform\" is owned by Sopra Steria and is supported by a large community of developers around the globe. Besides storing code, it's also possible to easily start a project in a virtual environment.</span> <span>So if you're in need of starting a project within a few clicks, then I suggest you join me in my session! I'll tell you more about the platform and even show you some highlights!</span>",
     "speakerId": 3,
@@ -58,9 +58,9 @@
     },
     "time": {
       "start": "2024-06-13T17:00",
-      "end": "2024-06-13T18:00"
+      "end": "2024-06-13T17:30"
     },
-    "location": "Ordina - Niuwegein",
+    "location": "Ordina - Nieuwegein",
     "title": "Generating Architectures with AI",
     "description": "This session takes you through the journey of using generative AI for attempting to create useful target architectures.",
     "speakerId": 7,
@@ -75,9 +75,9 @@
     },
     "time": {
       "start": "2024-06-13T17:00",
-      "end": "2024-06-13T18:00"
+      "end": "2024-06-13T17:30"
     },
-    "location": "Ordina - Niuwegein",
+    "location": "Ordina - Nieuwegein",
     "title": "The AAP-node-Mistral of LLM's at the police",
     "description": "<span>In today's landscape, large language models (LLMs) have gained significant traction, finding applications across various domains. However, much of their workings, especially in black box models like ChatGPT, remain opaque. In our work at the Police, we've opted for open-source alternatives, which have provided us with valuable insights into their operations and scalability.</span><span>In this talk, I'll share our experiences with hosting and utilizing these open-source models, focusing on the lessons learned. We'll delve into the basics of these models, exploring their training methodologies and uncovering some technical intricacies.</span><span>Moreover, I'll discuss the practical aspects of deploying and serving users with text generated by these models, offering practical tips. Through the sharing of our experiences, my goal is to equip fellow practitioners with practical insights, enabling them to make informed decisions when incorporating LLMs into their projects.</span>",
     "speakerId": 5,
@@ -92,9 +92,9 @@
     },
     "time": {
       "start": "2024-06-13T17:00",
-      "end": "2024-06-13T18:00"
+      "end": "2024-06-13T17:30"
     },
-    "location": "Ordina - Niuwegein",
+    "location": "Ordina - Nieuwegein",
     "title": "Containers and Kubernetes",
     "description": "<span>Learn about Dockerfile basics, image creation, and Docker registries. Get a glance of Docker-Compose files, and at least discover the basics of Kubernetes, orchestrating container clusters. Explore Pods, Deployments, Services, ConfigMaps, and Secrets.</span><span> By the session's end, you will know the terminology of Kubernetes and Containers. This won't be a deep dive into Kubernetes and their workings, but you will at least know what they are talking about in meetings.</span>",
     "speakerId": 6,
@@ -109,9 +109,9 @@
     },
     "time": {
       "start": "2024-06-13T17:00",
-      "end": "2024-06-13T18:00"
+      "end": "2024-06-13T17:30"
     },
-    "location": "Ordina - Niuwegein",
+    "location": "Ordina - Nieuwegein",
     "title": "This session will give you 2,6h a day of your time back",
     "description": "<span>A recent study by McKinsey revealed that the average professional spends 2,6h of the work day reading and answering email. Unbelievable!</span><span>In this session I'll share some surprising insights in behavioral science to change this and look how we can apply this knowledge in building AI assistants.</span",
     "speakerId": 4,

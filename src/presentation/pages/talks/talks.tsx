@@ -35,11 +35,7 @@ export const Talks = () => {
               <span>Jan Jaap van der Wal</span>
             </Heading>
 
-            <Text
-              weight="regular"
-              size="2"
-              className={styles.speakerDescription}
-            >
+            <Text weight="regular" size="2" className={styles.speakerDescription}>
               {`
                 <span>Jan Jaap van der Wal is a renowned Dutch comedian celebrated for his sharp wit, observational humor, and charismatic stage presence.</span>
                 <span> Jan Jaap has carved a distinctive niche in the comedy scene with his insightful commentary on contemporary culture and politics. With a career spanning over two decades, he is delighting audiences with his hilarious performances on stage, television, and radio.</span>
@@ -47,7 +43,7 @@ export const Talks = () => {
               `}
             </Text>
             <Text weight="regular" size="2" className={styles.speakerNotes}>
-              NB: Jan Jaap his comedy act on Code and Comedy will be in Dutch
+              NB: Jan Jaap's comedy act will be in Dutch.
             </Text>
           </div>
         </section>
@@ -58,12 +54,7 @@ export const Talks = () => {
 
       <Container className={styles.speakerCard}>
         <section className={styles.speakerContainer}>
-          <img
-            src={'anonymous.jpg'}
-            width="200"
-            className={styles.speakerImage}
-            alt="Image of a question mark"
-          />
+          <img src={'anonymous.jpg'} width="200" className={styles.speakerImage} alt="Image of a question mark" />
 
           <div className={styles.speakerText}>
             <Heading as="h2" size="7" className={styles.speakerName}>
@@ -71,11 +62,7 @@ export const Talks = () => {
               <span>Keynote Speaker</span>
             </Heading>
 
-            <Text
-              weight="regular"
-              size="2"
-              className={styles.speakerDescription}
-            >
+            <Text weight="regular" size="2" className={styles.speakerDescription}>
               {`
               <span>
                 To be announced soon ...
