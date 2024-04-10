@@ -4,7 +4,8 @@ import { Text } from '~/presentation/atoms/text/text'
 import { ProgramItem } from '~/types/program-item'
 import { Speaker } from '~/types/speaker'
 import { Workshop } from '~/types/workshop'
-import { formatDate } from '~/utils/intl'
+// TODO:AP - Uncomment the line below when the final timetable is available, see other TODOL:AP comment below.
+// import { formatDate } from '~/utils/intl'
 import { getWorkshopDurationLabel } from '~/utils/workshops'
 import styles from './detail-card.module.scss'
 
@@ -13,10 +14,7 @@ type WorkshopDetailCardProps = {
   speaker?: Speaker
 }
 
-export const WorkshopDetailCard = ({
-  workshop,
-  speaker,
-}: WorkshopDetailCardProps) => (
+export const WorkshopDetailCard = ({ workshop, speaker }: WorkshopDetailCardProps) => (
   <Card className={styles.card}>
     <Flex direction="column" gap="6">
       <div className={styles.cardIntroduction}>
@@ -41,9 +39,7 @@ export const WorkshopDetailCard = ({
           src={`../${workshop.images.thumbnail}`}
           height="200"
         /> */}
-        <div style={{ flex: 1 }}>
-          {/* Intentially left empty, see above TODO:LR */}
-        </div>
+        <div style={{ flex: 1 }}>{/* Intentially left empty, see above TODO:LR */}</div>
       </div>
 
       <Flex
@@ -52,23 +48,23 @@ export const WorkshopDetailCard = ({
           initial: 'column',
           sm: 'row',
         }}
-        justify={{ initial: 'start', sm: 'between' }}
+        // TODO:AP Uncomment when KpiLabel below is uncommented
+        // justify={{ initial: 'start', sm: 'between' }}
         align={{ initial: 'start', sm: 'center' }}
       >
-        <KpiLabel
+        {/* TODO:AP - Uncomment the KpiLabel below when the final timetable is available */}
+        {/* <KpiLabel
           label="Starting time"
           value={formatDate(workshop.time.start, {
             hour: 'numeric',
             minute: 'numeric',
           })}
-        />
+        /> */}
 
-        <KpiLabel
-          label="Duration"
-          value={getWorkshopDurationLabel(workshop.time)}
-        />
+        <KpiLabel label="Duration" value={getWorkshopDurationLabel(workshop.time)} />
 
-        <KpiLabel label="Session" value="Talk" />
+        {/* TODO:AP - Remove className when final timetable is available */}
+        <KpiLabel className={styles.sessionKpiLabel} label="Session" value="Talk" />
 
         {speaker && <KpiLabel label="Organiser" value={speaker.name} />}
       </Flex>
