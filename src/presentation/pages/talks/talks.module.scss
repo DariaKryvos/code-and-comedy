@@ -70,6 +70,12 @@
   margin-left: 0.5rem;
 }
 
+.speakerImage {
+  height: 300px;
+  width: 200px;
+  object-fit: cover;
+}
+
 :nth-child(n) .speakerDescription {
   margin-top: 1rem;
   width: 100%;

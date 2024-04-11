@@ -1,12 +1,5 @@
 import { ChevronRightIcon } from '@radix-ui/react-icons'
-import {
-  Avatar,
-  Badge,
-  Card as BaseCard,
-  Button,
-  Flex,
-  Heading,
-} from '@radix-ui/themes'
+import { Avatar, Badge, Card as BaseCard, Button, Flex, Heading } from '@radix-ui/themes'
 import { useNavigate } from 'react-router'
 import { ExternalLink } from '~/presentation/atoms/external-link/external-link'
 import { Text } from '~/presentation/atoms/text/text'
@@ -45,11 +38,9 @@ export const Card = ({ item, route, showTypeBadge }: CardProps) => {
       {/*<TimeBadge time={time} />*/}
 
       <img
-        className={[styles.cardImage, slug ? styles.cardLink : undefined].join(
-          ' ',
-        )}
+        className={[styles.cardImage, slug ? styles.cardLink : undefined].join(' ')}
         src={images.thumbnail}
-        height="200"
+        height="250"
         onClick={slug ? handleNavigation : undefined}
       />
 
@@ -62,10 +53,7 @@ export const Card = ({ item, route, showTypeBadge }: CardProps) => {
 
         <Heading
           as="h3"
-          className={[
-            styles.cardHeading,
-            slug ? styles.cardLink : undefined,
-          ].join(' ')}
+          className={[styles.cardHeading, slug ? styles.cardLink : undefined].join(' ')}
           size="5"
           onClick={slug ? handleNavigation : undefined}
         >
@@ -73,20 +61,13 @@ export const Card = ({ item, route, showTypeBadge }: CardProps) => {
         </Heading>
 
         {speaker && (
-          <Flex gap="4" align="center">
-            <Avatar
-              src={speaker.image}
-              fallback="fallback-avatar.jpg"
-              alt={`${speaker.name} hosts '${title}'`}
-            />
+          <Flex gap="4" align="center" mb="4">
+            <Avatar src={speaker.image} fallback="fallback-avatar.jpg" alt={`${speaker.name} hosts '${title}'`} />
             <Heading
               as="h4"
               size="4"
               onClick={() =>
-                navigate(
-                  `/speakers/${speaker.name?.toLowerCase().replace(/ /g, '-')}`,
-                  { state: { speaker } },
-                )
+                navigate(`/speakers/${speaker.name?.toLowerCase().replace(/ /g, '-')}`, { state: { speaker } })
               }
               className={styles.cardLink}
             >
