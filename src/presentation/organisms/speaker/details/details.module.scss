@@ -20,7 +20,10 @@
 }
 
 .speakerText {
+  margin-top: 1.25rem;
   @include breakpoint-up(tablet-landscape) {
+    margin-top: 0;
+    margin-left: 1rem;
     width: 700px;
   }
 }

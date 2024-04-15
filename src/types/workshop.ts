@@ -8,9 +8,10 @@ export type Workshop = {
   time: Time
   title: string
   description: string
+  details: string
   speakerId: Speaker['id']
   slug: string
   url: string
   location: string
-  preparationSteps: string[]
+  preparationSteps?: string[]
 }

@@ -1,0 +1,119 @@
+.sliderWrapper {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  overflow: hidden;
+
+  .sliderImageContainer {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    display: flex;
+
+    .imageDescriptionContainer {
+      position: absolute;
+      display: flex;
+      flex-direction: column;
+      background-color: rgba(0, 0, 0, 0.3);
+      color: white;
+      transition: transform 300ms ease-in-out;
+      z-index: 10;
+      padding: 0.5rem;
+      bottom: 0;
+      border-top-right-radius: 10px;
+
+      @include breakpoint-up(tablet-portrait) {
+        width: 7rem;
+        padding: 1rem;
+        text-align: center;
+      }
+
+      .imageTitle {
+        font-size: 16px;
+        font-weight: bold;
+      }
+    }
+
+    .sliderImage {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      flex-shrink: 0;
+      flex-grow: 0;
+      transition: translate 300ms ease-in-out;
+    }
+  }
+
+  .video {
+    z-index: 0;
+    border: 0;
+  }
+
+  .dotButtonsContainer {
+    position: absolute;
+    bottom: 1rem;
+    left: 50%;
+    transform: translate(-50%);
+    display: flex;
+    gap: 0.5rem;
+  }
+
+  .sliderDotButton {
+    all: unset;
+    display: none;
+    cursor: pointer;
+    width: 2rem;
+    height: 2rem;
+    transition: transform 100ms ease-in-out;
+
+    @include breakpoint-up(tablet-portrait) {
+      display: block;
+    }
+  }
+
+  .sliderDotButton:hover,
+  .sliderDotButton:focus-visible {
+    transform: translateY(-0.2rem);
+  }
+
+  .sliderDotButton > * {
+    color: white;
+    stroke: white;
+    fill: white;
+    width: 2rem;
+    height: 2rem;
+  }
+
+  .sliderDotButton:focus-visible,
+  .sliderArrowButton:focus-visible {
+    outline: 2px solid white;
+  }
+
+  .skipLink {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    border: 0;
+    clip: rect(0 0 0 0);
+  }
+
+  .skipLink:focus-visible {
+    top: 0;
+    left: 0;
+    border: 1px solid black;
+    background-color: white;
+    padding: 0.5rem;
+    width: auto;
+    height: auto;
+    margin: 0;
+    clip: unset;
+    text-decoration: none;
+    color: black;
+    z-index: 100;
+  }
+}

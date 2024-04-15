@@ -7,10 +7,7 @@ import { Divider } from '~/presentation/atoms/divider/divider.tsx'
 function Venue() {
   return (
     // Todo: pick the used banner image based on screen size to have smaller image for mobile
-    <PageLayout
-      pageTitle="Venue"
-      pageBannerImage={'/venue/HighRes_Ordina_2.jpeg'}
-    >
+    <PageLayout pageTitle="Venue" pageBannerImage={'/venue/Ordina_Niewegein.jpeg'}>
       <Flex className={styles.venue}>
         <div className={styles.locationInfo}>
           <h2 className={styles.company}>Ordina</h2>
@@ -30,19 +27,16 @@ function Venue() {
               <div>
                 <p className={styles.directionType}>Car:</p>
                 <p>
-                  The Ordina office is centrally located in the Netherlands near
-                  A12 highway. From the highway, you can reach our location
-                  within 5 minutes. Free parking will be available during the
-                  event. Please note that there are no charging points available
-                  for electric cars in the parking lot.
+                  The Ordina office is centrally located in the Netherlands near A12 highway. From the highway, you can
+                  reach our location within 5 minutes. Free parking will be available during the event. Please note that
+                  there are no charging points available for electric cars in the parking lot.
                 </p>
               </div>
               <div>
                 <p className={styles.directionType}>Public transport:</p>
                 <p>
-                  At Utrecht Centraal, take BUS 65/74/77 or Tram 20,21, both
-                  stop at Westraven, from there it’s a 5-10 min walk to the
-                  Ordina office.
+                  At Utrecht Centraal, take BUS 65/74/77 or Tram 20,21, both stop at Westraven, from there it’s a 5-10
+                  min walk to the Ordina office.
                 </p>
               </div>
             </div>

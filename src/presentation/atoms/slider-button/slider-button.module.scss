@@ -1,0 +1,41 @@
+.sliderArrowButton {
+  all: unset;
+  display: block;
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  padding: 1rem;
+  cursor: pointer;
+  z-index: 10;
+}
+
+.sliderArrowButton > * {
+  color: white;
+  stroke: white;
+  fill: white;
+  width: 2rem;
+  height: 2rem;
+}
+
+.sliderArrowButton:hover > *,
+.sliderArrowButton:focus-visible > * {
+  animation: squish 200ms ease-in-out;
+}
+
+.sliderArrowButton:focus-visible {
+  outline: 2px solid white;
+}
+
+.left {
+  left: 0;
+}
+
+.right {
+  right: 0;
+}
+
+@keyframes squish {
+  50% {
+    scale: 1.4 0.6;
+  }
+}

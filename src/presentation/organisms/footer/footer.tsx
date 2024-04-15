@@ -29,13 +29,9 @@ export const Footer = () => {
           className={styles.footerLogos}
         >
           {partners.map((partner) => (
-            <ExternalLink
-              url={partner.url}
-              title={partner.name}
-              key={partner.name}
-              className={styles.footerLogosLink}
-            >
+            <ExternalLink url={partner.url} title={partner.name} key={partner.name} className={styles.footerLogosLink}>
               <img
+                alt={'Logo: ' + partner.name}
                 src={partner.image}
                 width={partner.name === 'Tobania' ? '75' : '150'}
               />

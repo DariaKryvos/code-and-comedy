@@ -10,7 +10,7 @@ type LinkButton = {
 export const LinkButton = ({ url, size = '2' }: LinkButton) => (
   <Button variant="solid" size={size} asChild>
     <ExternalLink url={url} className={styles.buttonCta}>
-      Join Event
+      Register
     </ExternalLink>
   </Button>
 )

@@ -1,28 +1,78 @@
 [
   {
     "id": 1,
-    "subtext": "This year's comedy act is",
-    "name": "Jan Jaap van der Wal",
-    "description": "Jan Jaap van der Wal is a renowned Dutch comedian celebrated for his sharp wit, observational humor, and charismatic stage presence. Jan Jaap has carved a distinctive niche in the comedy scene with his insightful commentary on contemporary culture and politics. With a career spanning over two decades, he is delighting audiences with his hilarious performances on stage, television, and radio. Jan Jaap's unique blend of satire and storytelling ensures that each of his shows is a captivating and unforgettable experience.",
-    "notes": "NB: Jan Jaap his comedy act on Code and Comedy will be in Dutch",
-    "image": "/jan_jaap_van_der_wal_0.jpg",
+    "subtext": "Come learn about technology strategy with",
+    "name": "Jan Depping",
+    "description": "For over 18 years, Jan has been assisting organizations in developing their technology strategy. In his role as a Technology Strategist, he is instrumental in Microsoft Azure cloud solutions and is involved in projects related to AI, ESG, GDPR/AVG, and business transformation. Jan can tell you everything about the latest developments in the cloud field and their impact on people and processes.",
+    "notes": "",
+    "image": "/jan-depping.jpg",
     "socials": []
   },
   {
     "id": 2,
-    "subtext": "Keynote speaker will be announced soon ...",
-    "name": "",
-    "image": "/fallback-avatar.jpg",
-    "description": "",
+    "subtext": "Come learn and laugh about AI with",
+    "name": "Jorrik Klijnsma",
+    "description": "Jorrik is a creative front-end developer at Ordina (a Sopra Steria company) with a passion for getting and sharing information. He focuses on new and inspiring topics. The moment AI ‘entered the chat’, it won his digital heart. His 8+ years of frontend experience is coming in at a close second.",
+    "notes": "",
+    "image": "/jorrik-klinsma.jpeg",
+    "socials": [
+      {
+        "iconName": "LinkedIn",
+        "url": "https://www.linkedin.com/in/jorrik-klijnsma/"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "subtext": "Come experience the magic of AI and unit testing with",
+    "name": "Rodney Wormsbecher",
+    "image": "/rodney-wormsbecher.jpeg",
+    "description": "Rodney is an experienced Senior Software Engineer, teacher, and JavaScript evangelist with nearly a decade of experience. He demonstrates a profound interest in solving complex problems focusing mainly on front-end and cloud technologies. In his spare times he spend most of his time with his kids, games, tinkering with the latest tech and observing modern user interfaces.",
     "notes": "",
     "socials": []
   },
   {
-    "id": 3,
-    "subtext": "Coming soon!",
-    "name": "",
-    "image": "/fallback-avatar.jpg",
-    "description": "",
+    "id": 4,
+    "subtext": "Come learn about Digital Enablement Platform with",
+    "name": "Ricky van Rijn",
+    "image": "/ricky-van-rijn.jpeg",
+    "description": "Ricky van Rijn, Practice Lead within Ordina a Sopra Steria company, has a background in software engineering and robotics. Specifically likes Open Source Software and the concept of the agile way of work. Likes physical sports and is a Martial Arts Instructor.",
+    "notes": "",
+    "socials": []
+  },
+  {
+    "id": 5,
+    "subtext": "Come find out how to save hours in your day with",
+    "name": "Bart Wullems",
+    "image": "/anonymous.jpg",
+    "description": "Bart is a passionate Solution Architect, who believes software will save the world. Bart has a strong focus on evolutionary design, reuse, automation and application lifecycle management. He is always looking for technical challenges.",
+    "notes": "",
+    "socials": []
+  },
+  {
+    "id": 6,
+    "subtext": "Come learn the ins and outs of large language models with",
+    "name": "Marten Koopmans",
+    "image": "/anonymous.jpg",
+    "description": "My PhD in computational physics sparked an interest in machine learning. After joining the data science & AI practice at Ordina, I started working as an MLOps engineer at the project team AI at the police. At this assignment, I implement large language models in various applications.",
+    "notes": "",
+    "socials": []
+  },
+  {
+    "id": 7,
+    "subtext": "Come learn the ins and outs of large language models with",
+    "name": "Sven Nederhoff",
+    "image": "/anonymous.jpg",
+    "description": "Hello, I'm Sven Nederhoff, a Expert in Cloud & Automation, currently working at Ordina, a Sopra Steria company. I'm an IT-nerd, Theater technician, and passionate automater of my home. Professionally, I specialize in Cloud and Platforms, And Thrive when everything is automated.",
+    "notes": "",
+    "socials": []
+  },
+  {
+    "id": 8,
+    "subtext": "Learn how to use AI to generate architectures with",
+    "name": "Mando van der Waarden",
+    "image": "/anonymous.jpg",
+    "description": "In an ongoing quest to automate that which is repetitive e.g. boring the speaker is now looking for means to generate meaningful target architectures. The speaker has a track record in applying generator technology in solving complex customer cases.",
     "notes": "",
     "socials": []
   }
