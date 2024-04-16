@@ -11,9 +11,7 @@ export const ProgramItemPage = () => {
   const navigate = useNavigate()
   const location = useLocation()
   const program: ProgramItemType = location?.state?.item
-  const speaker = program?.speakerId
-    ? getSpeakerById(program?.speakerId)
-    : undefined
+  const speaker = program?.speakerId ? getSpeakerById(program?.speakerId) : undefined
 
   useEffect(() => {
     if (!program) navigate('/')

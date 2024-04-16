@@ -20,12 +20,7 @@ export const SpeakerCard = ({ speaker }: SpeakerCardProps) => {
 
   return (
     <Card className={styles.card}>
-      <img
-        className={styles.cardImage}
-        src={speaker.image}
-        height="200"
-        alt={speaker.name}
-      />
+      <img className={styles.cardImage} src={speaker.image} height="200" alt={speaker.name} />
 
       <div className={styles.cardBody}>
         <Heading as="h2" size="4" className={styles.cardHeading}>

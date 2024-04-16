@@ -12,9 +12,7 @@ export default function ButtonSlider({ images }: Props) {
   const [imageIndex, setImageIndex] = useState(0)
 
   function navigateImage(direction: number) {
-    setImageIndex(
-      (index) => (index + direction + images.length) % images.length,
-    )
+    setImageIndex((index) => (index + direction + images.length) % images.length)
   }
 
   return (
@@ -25,9 +23,7 @@ export default function ButtonSlider({ images }: Props) {
       <div className={styles.sliderImageContainer}>
         <div className={styles.imageDescriptionContainer}>
           <span className={styles.imageTitle}>{images[imageIndex].header}</span>
-          <span className={styles.imageDescription}>
-            {images[imageIndex].year}
-          </span>
+          <span className={styles.imageDescription}>{images[imageIndex].year}</span>
         </div>
         {images.map((image, index) =>
           image.type === 'image' ? (
@@ -53,24 +49,13 @@ export default function ButtonSlider({ images }: Props) {
         )}
       </div>
 
-      <SliderButton
-        navigateImage={() => navigateImage(-1)}
-        align={'previous'}
-      />
+      <SliderButton navigateImage={() => navigateImage(-1)} align={'previous'} />
       <SliderButton navigateImage={() => navigateImage(1)} align={'next'} />
 
       <div className={styles.dotButtonsContainer}>
         {images.map((_, index) => (
-          <button
-            key={index}
-            onClick={() => setImageIndex(index)}
-            className={styles.sliderDotButton}
-          >
-            {index === imageIndex ? (
-              <GoDotFill aria-hidden />
-            ) : (
-              <GoDot aria-hidden />
-            )}
+          <button key={index} onClick={() => setImageIndex(index)} className={styles.sliderDotButton}>
+            {index === imageIndex ? <GoDotFill aria-hidden /> : <GoDot aria-hidden />}
           </button>
         ))}
       </div>

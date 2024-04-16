@@ -1,7 +1,7 @@
 import { Container } from '@radix-ui/themes'
 import { ReactNode } from 'react'
 import { PageHeader } from '~/presentation/atoms/page-header/page-header'
-import Header from '~/presentation/organisms/header/header.tsx'
+import Header from '~/presentation/organisms/Header/header'
 import { Footer } from '~/presentation/organisms/footer/footer'
 import styles from './page.module.scss'
 import RouteAnimation from '~/presentation/molecules/route-animation/route-animation.tsx'
@@ -13,17 +13,9 @@ type PageLayoutProps = {
   pageBannerImage?: string
 }
 
-export const PageLayout = ({
-  children,
-  pageTitle,
-  pageCountTitle,
-  pageBannerImage,
-}: PageLayoutProps) => (
+export const PageLayout = ({ children, pageTitle, pageCountTitle, pageBannerImage }: PageLayoutProps) => (
   <>
-    <Header
-      imageUrl={pageBannerImage ?? '/banners/Banner04.jpg'}
-      altText="Banner"
-    />
+    <Header imageUrl={pageBannerImage ?? '/banners/Banner04.jpg'} altText="Banner" />
 
     <Container size="4" className={styles.page}>
       <PageHeader title={pageTitle} countTitle={pageCountTitle} />

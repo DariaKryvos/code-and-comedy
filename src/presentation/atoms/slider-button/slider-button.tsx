@@ -17,11 +17,7 @@ export default function SliderButton(props: Props) {
       className={`${styles.sliderArrowButton} ${align === previous ? styles.left : styles.right}`}
       aria-label={`View ${align === previous ? 'Previous' : 'Next'} Image`}
     >
-      {align === previous ? (
-        <SlArrowLeft aria-hidden />
-      ) : (
-        <SlArrowRight aria-hidden />
-      )}
+      {align === previous ? <SlArrowLeft aria-hidden /> : <SlArrowRight aria-hidden />}
     </button>
   )
 }

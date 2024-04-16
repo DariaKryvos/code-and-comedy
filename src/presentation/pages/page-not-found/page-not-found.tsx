@@ -8,9 +8,7 @@ export default function PageNotFound() {
   /** For some reason external links are directing correctly out of the page. This (ugly) solution fixes the issue for the Google map links. */
   useEffect(() => {
     if (window.location.href.includes('https://maps.google.com/')) {
-      const url =
-        'https://maps.google.com/' +
-        window.location.href.split('https://maps.google.com/')[1]
+      const url = 'https://maps.google.com/' + window.location.href.split('https://maps.google.com/')[1]
       window.open(url, '_blank', 'noopener noreferrer')
       navigate('/venue')
     }

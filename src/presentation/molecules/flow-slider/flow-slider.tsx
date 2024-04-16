@@ -1,11 +1,6 @@
 import { useEffect, useState, useRef } from 'react'
 import styles from './flow-slider.module.scss'
-import {
-  PiPauseFill,
-  PiPlayFill,
-  PiArrowLeftFill,
-  PiArrowRightFill,
-} from 'react-icons/pi'
+import { PiPauseFill, PiPlayFill, PiArrowLeftFill, PiArrowRightFill } from 'react-icons/pi'
 import { PastEventImage } from '~/types/past-event-image.ts'
 import { Flex } from '@radix-ui/themes'
 
@@ -66,9 +61,7 @@ export default function FlowSlider({ images }: Props) {
     if (animationFrameRef.current) {
       cancelAnimationFrame(animationFrameRef.current)
     }
-    setTranslateX((current) =>
-      direction === 'left' ? current + 200 : current - 200,
-    )
+    setTranslateX((current) => (direction === 'left' ? current + 200 : current - 200))
   }
 
   return (
@@ -105,19 +98,13 @@ export default function FlowSlider({ images }: Props) {
         </Flex>
       </div>
       <Flex className={styles.sliderControls}>
-        <span
-          onClick={() => handleTranslateChange('left')}
-          className={styles.directionButton}
-        >
+        <span onClick={() => handleTranslateChange('left')} className={styles.directionButton}>
           <PiArrowLeftFill />
         </span>
         <span onClick={togglePlay} className={styles.pausePlayButton}>
           {isPlaying ? <PiPauseFill /> : <PiPlayFill />}
         </span>
-        <span
-          onClick={() => handleTranslateChange('right')}
-          className={styles.directionButton}
-        >
+        <span onClick={() => handleTranslateChange('right')} className={styles.directionButton}>
           <PiArrowRightFill />
         </span>
       </Flex>

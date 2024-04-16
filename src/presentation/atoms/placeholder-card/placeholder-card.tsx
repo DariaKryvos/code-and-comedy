@@ -5,9 +5,7 @@ type Props = {
   text?: string
 }
 
-export default function PlaceHolderCard({
-  text = 'Stay tuned for more...',
-}: Props) {
+export default function PlaceHolderCard({ text = 'Stay tuned for more...' }: Props) {
   return (
     <BaseCard>
       <Flex align={'center'} justify={'center'} height={'100%'}>

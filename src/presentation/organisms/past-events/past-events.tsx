@@ -24,11 +24,7 @@ export default function PastEvents({ images }: Props) {
           height: '20rem',
         }}
       >
-        {isSmallDevice ? (
-          <ButtonSlider images={images} />
-        ) : (
-          <FlowSlider images={images} />
-        )}
+        {isSmallDevice ? <ButtonSlider images={images} /> : <FlowSlider images={images} />}
       </div>
     </div>
   )

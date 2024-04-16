@@ -7,10 +7,12 @@
   &Button {
     display: block;
     margin-block-end: 2em;
+    top: 3.25rem;
 
     button {
       background-color: $white;
       color: $black;
+      margin-right: 2rem;
     }
   }
 }

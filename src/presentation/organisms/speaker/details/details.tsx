@@ -11,12 +11,7 @@ type SpeakerProps = {
 
 export const Details = ({ speaker, showSocials = false }: SpeakerProps) => (
   <section className={styles.speakerContainer}>
-    <img
-      src={speaker.image}
-      width="200"
-      className={styles.speakerImage}
-      alt={speaker.name}
-    />
+    <img src={speaker.image} width="200" className={styles.speakerImage} alt={speaker.name} />
 
     <div className={styles.speakerText}>
       <Heading as="h2" size="7" className={styles.speakerName}>

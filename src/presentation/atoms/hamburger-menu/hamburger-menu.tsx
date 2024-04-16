@@ -28,10 +28,7 @@ export const HamburgerMenu = () => {
           navigate(href)
         }
       } else {
-        if (
-          openRef.current &&
-          !openRef.current.contains(event.target as Node)
-        ) {
+        if (openRef.current && !openRef.current.contains(event.target as Node)) {
           closeMenu()
         }
       }
@@ -50,11 +47,9 @@ export const HamburgerMenu = () => {
     <>
       <div className={styles.HamburgerMenu}>
         {isSmallDevice && (
-          <div
-            className={`${styles.HamburgerMenuButton} ${isSmallDevice ? 'active' : ''}`}
-          >
+          <div className={`${styles.HamburgerMenuButton} ${isSmallDevice ? 'active' : ''}`}>
             <Button
-              size="4"
+              size="1"
               variant="soft"
               className={`${styles.HamburgerMenu} ${isOpen ? styles.open : ''}`}
               onClick={toggleMenu}

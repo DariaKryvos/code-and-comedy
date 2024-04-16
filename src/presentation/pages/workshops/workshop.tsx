@@ -24,18 +24,10 @@ export const WorkshopPage = () => {
     <div>
       <WorkshopDetailCard workshop={workshop} speaker={speaker} />
       {speaker && <Details speaker={speaker} />}
-      {workshop.details && (
-        <WorkshopDetails
-          details={workshop.details}
-          heading={'Workshop details'}
-        />
-      )}
+      {workshop.details && <WorkshopDetails details={workshop.details} heading={'Workshop details'} />}
       {workshop.preparationSteps && (
         <div className={styles.preparationWrapper}>
-          <WorkshopPrerequisites
-            steps={workshop.preparationSteps}
-            image={workshop.images.thumbnail}
-          />
+          <WorkshopPrerequisites steps={workshop.preparationSteps} image={workshop.images.thumbnail} />
         </div>
       )}
     </div>

@@ -53,12 +53,12 @@
   @include breakpoint-up(tablet-landscape) {
     gap: 3rem;
     font-size: 1.25rem;
-    padding: 1rem 5rem;
+    padding: 0.75rem 5rem;
   }
 
   @include breakpoint-up(desktop) {
     gap: 4rem;
-    padding: 1rem 6rem;
+    padding: 0.75rem 6rem;
   }
 
   a {
@@ -70,6 +70,24 @@
     &:hover,
     &.activeLink {
       color: $brand-color-primary;
+    }
+  }
+}
+.container {
+  &.sticky {
+    display: flex;
+    position: fixed;
+    width: 100%;
+    top: 4rem;
+    transform: translate3d(-50%, 50%, 0);
+    left: 50%;
+    justify-content: center;
+    z-index: 15;
+    .Navlinks {
+      background-color: transparent;
+      background-image: none;
+      backdrop-filter: none;
+      box-shadow: none;
     }
   }
 }

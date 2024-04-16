@@ -14,11 +14,7 @@ export const SpeakerPage = () => {
     if (!speaker) navigate('/speakers')
   })
 
-  const content = speaker ? (
-    <Details speaker={speaker} showSocials={true} />
-  ) : (
-    <h1>Sorry! No such speaker found.</h1>
-  )
+  const content = speaker ? <Details speaker={speaker} showSocials={true} /> : <h1>Sorry! No such speaker found.</h1>
 
   return <PageLayout pageTitle={''}>{content}</PageLayout>
 }

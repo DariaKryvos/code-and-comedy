@@ -25,15 +25,10 @@ export const Talk = () => {
     <div>
       <WorkshopDetailCard workshop={talk} speaker={speaker} />
       {speaker && <Details speaker={speaker} />}
-      {talk.details && (
-        <WorkshopDetails details={talk.details} heading={'Talk details'} />
-      )}
+      {talk.details && <WorkshopDetails details={talk.details} heading={'Talk details'} />}
       {talk.preparationSteps && (
         <div className={styles.preparationWrapper}>
-          <WorkshopPrerequisites
-            steps={talk.preparationSteps}
-            image={talk.images.thumbnail}
-          />
+          <WorkshopPrerequisites steps={talk.preparationSteps} image={talk.images.thumbnail} />
         </div>
       )}
       <PastEvents images={getPastEventImages()} />

@@ -12,8 +12,7 @@ import { Workshop } from '~/types/workshop'
 import { PastEventImage } from '~/types/past-event-image.ts'
 import { Talk } from '~/types/talk.ts'
 
-const isValidArray = <T>(data: unknown): data is T[] =>
-  Array.isArray(data) && data.length > 0
+const isValidArray = <T>(data: unknown): data is T[] => Array.isArray(data) && data.length > 0
 
 // TODO:LR - create a generic object validator
 export const getFullProgram = (): Program => program
@@ -24,8 +23,7 @@ export const getWorkshops = (): Workshop[] => {
   return workshops
 }
 
-export const getWorkshopById = (id: number) =>
-  workshops.find((workshop) => workshop.id === id)
+export const getWorkshopById = (id: number) => workshops.find((workshop) => workshop.id === id)
 
 export const getTalks = (): Talk[] => {
   if (!isValidArray<Talk>(talks)) throw new Error('Invalid data format')
@@ -41,8 +39,7 @@ export const getSpeakers = (): Speaker[] => {
   return speakers
 }
 
-export const getSpeakerById = (id: number) =>
-  speakers.find((speaker) => speaker.id === id)
+export const getSpeakerById = (id: number) => speakers.find((speaker) => speaker.id === id)
 
 export const getPartners = (): Partner[] => {
   if (!isValidArray<Partner>(partners)) throw new Error('Invalid data format')

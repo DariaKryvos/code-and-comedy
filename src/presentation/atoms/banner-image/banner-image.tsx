@@ -8,12 +8,7 @@ interface Props {
 export default function BannerImage(props: Props) {
   return (
     <div className={styles.imageWrapper}>
-      <img
-        loading="eager"
-        src={props.imageUrl}
-        alt={props.altText}
-        width="100%"
-      />
+      <img loading="eager" src={props.imageUrl} alt={props.altText} width="100%" />
     </div>
   )
 }

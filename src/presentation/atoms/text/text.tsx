@@ -31,9 +31,7 @@ export const Text = ({
       as={as}
       size={size}
       weight={weight}
-      className={[clampedText ? styles.textEllipsized : '', className].join(
-        ' ',
-      )}
+      className={[clampedText ? styles.textEllipsized : '', className].join(' ')}
       style={{ color }}
     >
       {parse(clampedText)}
