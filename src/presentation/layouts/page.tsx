@@ -1,7 +1,7 @@
 import { Container } from '@radix-ui/themes'
 import { ReactNode } from 'react'
 import { PageHeader } from '~/presentation/atoms/page-header/page-header'
-import Header from '~/presentation/organisms/Header/header'
+import Header from '~/presentation/organisms/header/header'
 import { Footer } from '~/presentation/organisms/footer/footer'
 import styles from './page.module.scss'
 import RouteAnimation from '~/presentation/molecules/route-animation/route-animation.tsx'
