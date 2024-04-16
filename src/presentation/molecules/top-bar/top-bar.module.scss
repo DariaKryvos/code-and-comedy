@@ -8,6 +8,6 @@
   align-items: center;
   justify-content: space-between;
   @include breakpoint-up(tablet-portrait) {
-    padding: 0 5rem 0 0;
+    padding-right: 4rem;
   }
 }
