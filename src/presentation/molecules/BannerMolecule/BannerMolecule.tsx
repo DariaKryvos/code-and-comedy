@@ -1,7 +1,7 @@
-import AnchorMenu from '../AnchorMenu/AnchorMenu'
-import BannerImage from '../../atoms/BannerImage/BannerImage'
+import AnchorMenu from '../anchor-menu/anchor-menu'
+import BannerImage from '../../atoms/banner-image/banner-image'
 import './BannerMolecule.scss'
-import BannerText from '../../atoms/BannerText/BannerText'
+import BannerText from '../../atoms/banner-text/banner-text'
 import { TopBarMolecule } from '../TopBar/TopBarMolecule'
 import { useRef } from 'react'
 interface Props {

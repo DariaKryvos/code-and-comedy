@@ -1,6 +1,6 @@
 import { Logo } from '../../atoms/logo/logo'
 import styles from './TopBarMolecule.module.scss'
-import { HamburgerMenu } from '../../atoms/HamburgerMenu/HamburgerMenu'
+import { HamburgerMenu } from '../../atoms/hamburger-menu/hamburger-menu'
 import { useMediaQuery } from '@uidotdev/usehooks'
 import { LinkButton } from '../../atoms/link-button/link-button'
 
