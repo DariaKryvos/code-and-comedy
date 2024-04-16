@@ -1,15 +1,15 @@
 [
   {
-    "id": 8,
-    "subtext": "This year's comedy act is",
-    "name": "Jan Jaap van der Wal",
-    "description": "<span>Jan Jaap van der Wal is a renowned Dutch comedian celebrated for his sharp wit, observational humor, and charismatic stage presence.</span> <span> Jan Jaap has carved a distinctive niche in the comedy scene with his insightful commentary on contemporary culture and politics. With a career spanning over two decades, he is delighting audiences with his hilarious performances on stage, television, and radio.</span> <span>Jan Jaap's unique blend of satire and storytelling ensures that each of his shows is a captivating and unforgettable experience.</span>",
-    "notes": "NB: Jan Jaap his comedy act on Code and Comedy will be in Dutch",
-    "image": "/jan_jaap_van_der_wal_0.jpg",
+    "id": 1,
+    "subtext": "Come learn about technology strategy with",
+    "name": "Jan Depping",
+    "description": "For over 18 years, Jan has been assisting organizations in developing their technology strategy. In his role as a Technology Strategist, he is instrumental in Microsoft Azure cloud solutions and is involved in projects related to AI, ESG, GDPR/AVG, and business transformation. Jan can tell you everything about the latest developments in the cloud field and their impact on people and processes.",
+    "notes": "",
+    "image": "/jan-depping.jpg",
     "socials": []
   },
   {
-    "id": 1,
+    "id": 2,
     "subtext": "Come learn and laugh about AI with",
     "name": "Jorrik Klijnsma",
     "description": "Jorrik is a creative front-end developer at Ordina (a Sopra Steria company) with a passion for getting and sharing information. He focuses on new and inspiring topics. The moment AI ‘entered the chat’, it won his digital heart. His 8+ years of frontend experience is coming in at a close second.",
@@ -23,7 +23,7 @@
     ]
   },
   {
-    "id": 2,
+    "id": 3,
     "subtext": "Come experience the magic of AI and unit testing with",
     "name": "Rodney Wormsbecher",
     "image": "/rodney-wormsbecher.jpeg",
@@ -32,7 +32,7 @@
     "socials": []
   },
   {
-    "id": 3,
+    "id": 4,
     "subtext": "Come learn about Digital Enablement Platform with",
     "name": "Ricky van Rijn",
     "image": "/ricky-van-rijn.jpeg",
@@ -41,7 +41,7 @@
     "socials": []
   },
   {
-    "id": 4,
+    "id": 5,
     "subtext": "Come find out how to save hours in your day with",
     "name": "Bart Wullems",
     "image": "/anonymous.jpg",
@@ -50,7 +50,7 @@
     "socials": []
   },
   {
-    "id": 5,
+    "id": 6,
     "subtext": "Come learn the ins and outs of large language models with",
     "name": "Marten Koopmans",
     "image": "/anonymous.jpg",
@@ -59,7 +59,7 @@
     "socials": []
   },
   {
-    "id": 6,
+    "id": 7,
     "subtext": "Come learn the ins and outs of large language models with",
     "name": "Sven Nederhoff",
     "image": "/anonymous.jpg",
@@ -68,7 +68,7 @@
     "socials": []
   },
   {
-    "id": 7,
+    "id": 8,
     "subtext": "Learn how to use AI to generate architectures with",
     "name": "Mando van der Waarden",
     "image": "/anonymous.jpg",
